@@ -1,0 +1,6047 @@
+{
+ "direct": {
+  "Emit.lean": "00fef109db13c53b2620d0e5ac3ad764d6e7abaa236b271fb13f9e03c9f5e078",
+  "EmitFour.lean": "62a4244143e7b340a0affff5386951173394f154d09bd47b58d7a2184dca216a",
+  "Contract.lean": "906d5f02f9fed6bf87865cf097e399519e664233406ae7a010273a3cce78e797",
+  "lean-toolchain": "8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205"
+ },
+ "modules": {
+  "MaxSim": {
+   "path": "MaxSim.lean",
+   "hash": "fcbdd650d3540bfc791cf7da64a7fad2a222483e34afccf3e6b00f53e1429df3",
+   "decls": [],
+   "imports": [
+    "MaxSim.Prices",
+    "MaxSim.ListBits",
+    "MaxSim.Adaptive",
+    "MaxSim.FiveCode",
+    "MaxSim.Boundary",
+    "MaxSim.Executable",
+    "MaxSim.Promise",
+    "MaxSim.Relax",
+    "MaxSim.Radical"
+   ]
+  },
+  "MaxSim.Adaptive": {
+   "path": "MaxSim/Adaptive.lean",
+   "hash": "7b401a5757b2f870c2babd493d5915fb6c6abf2150c50768c61a74b8c1c02960",
+   "decls": [
+    {
+     "name": "MaxSim.Cubic.Strategy",
+     "line": 10,
+     "kind": "inductive"
+    },
+    {
+     "name": "MaxSim.Cubic.Strategy.answer",
+     "line": 17,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.Strategy.looks",
+     "line": 21,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.Strategy.steps",
+     "line": 25,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.Strategy.transcript",
+     "line": 29,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.Strategy.distinct_le",
+     "line": 40,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.Strategy.readList",
+     "line": 47,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.Strategy.read_correct",
+     "line": 52,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.Strategy.read_steps",
+     "line": 67,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.wins",
+     "line": 79,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.alwaysCorrect",
+     "line": 81,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.within",
+     "line": 84,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.resetAt",
+     "line": 87,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.resetAt_valid",
+     "line": 90,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.distinguishing",
+     "line": 106,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.every_winning_path",
+     "line": 115,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.depth",
+     "line": 124,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.error",
+     "line": 152,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.probed",
+     "line": 155,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.charge_error",
+     "line": 158,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.randomized",
+     "line": 175,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.randomized_upper",
+     "line": 191,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Hardness"
+   ]
+  },
+  "MaxSim.Anchor": {
+   "path": "MaxSim/Anchor.lean",
+   "hash": "764b689b950e16c4825d169a97b68149255f6ac741f4bf45d3f56920a4f911fc",
+   "decls": [
+    {
+     "name": "MaxSim.Tracks.lane_unique",
+     "line": 12,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.crossed",
+     "line": 32,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.cost",
+     "line": 40,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.same_norm",
+     "line": 42,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.onto_anchor",
+     "line": 55,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.fibre_cost",
+     "line": 67,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.FiveReview",
+    "MaxSim.Two"
+   ]
+  },
+  "MaxSim.Arc": {
+   "path": "MaxSim/Arc.lean",
+   "hash": "c99f68fb1ea87ce991874368874507a4426fc41aad6692a1d6b150f92bdcb5cd",
+   "decls": [
+    {
+     "name": "MaxSim.Four.Space",
+     "line": 7,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Four.mk",
+     "line": 8,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.dot",
+     "line": 10,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.vector",
+     "line": 15,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.pole",
+     "line": 18,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.cosine",
+     "line": 20,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.sine",
+     "line": 21,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.arc",
+     "line": 22,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.posden",
+     "line": 24,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.pyth",
+     "line": 26,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.length",
+     "line": 31,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.pole_length",
+     "line": 37,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.arc_length",
+     "line": 38,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.proj",
+     "line": 40,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.cosine_deficit",
+     "line": 43,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.cosine_range",
+     "line": 48,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.acute",
+     "line": 54,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.mixed",
+     "line": 65,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Setup"
+   ]
+  },
+  "MaxSim.Body": {
+   "path": "MaxSim/Body.lean",
+   "hash": "96bef7e8ebebd70ea32b2356c2127a7073ce8cf832432f2c46bc16f376c38e10",
+   "decls": [
+    {
+     "name": "MaxSim.Body",
+     "line": 7,
+     "kind": "structure"
+    },
+    {
+     "name": "MaxSim.Body.translate",
+     "line": 17,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Body.translated",
+     "line": 26,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.exists_top",
+     "line": 29,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.top",
+     "line": 33,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Body.high",
+     "line": 34,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Body.top_mem",
+     "line": 36,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.bound",
+     "line": 38,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.high_eq",
+     "line": 41,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.translate_high",
+     "line": 44,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.interior_above",
+     "line": 53,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.step",
+     "line": 71,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.smooth",
+     "line": 81,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Body.smooth_translate",
+     "line": 85,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.transfer",
+     "line": 91,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Pivot"
+   ]
+  },
+  "MaxSim.Boundary": {
+   "path": "MaxSim/Boundary.lean",
+   "hash": "d37b1f9a325a2d65f471f0a733104ceab6e32967ea4cba2f6b93fbff5bbb45a1",
+   "decls": [
+    {
+     "name": "MaxSim.Body.pair",
+     "line": 11,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Body.pair_score",
+     "line": 15,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.common_face",
+     "line": 20,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.corner",
+     "line": 30,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.sharp",
+     "line": 93,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Body.normal_ray",
+     "line": 126,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Shape"
+   ]
+  },
+  "MaxSim.Branch": {
+   "path": "MaxSim/Branch.lean",
+   "hash": "0e176932ba4b119a04dd24491d1af2e3a879ec6638aee6810e4b6fae0655d7ea",
+   "decls": [
+    {
+     "name": "MaxSim.Branch.excess",
+     "line": 10,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Branch.small",
+     "line": 13,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Branch.trials",
+     "line": 16,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Branch.number",
+     "line": 19,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Branch.Mark",
+     "line": 27,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Branch.fixed",
+     "line": 29,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Branch.fill",
+     "line": 32,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Branch.matching",
+     "line": 38,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Branch.at_most_one",
+     "line": 47,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Branch.reconstruct",
+     "line": 61,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Branch.mark",
+     "line": 77,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Branch.edges",
+     "line": 80,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Branch.entry",
+     "line": 84,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Branch.fill_eq",
+     "line": 93,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Branch.encode",
+     "line": 107,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Branch.weight",
+     "line": 131,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Branch.recover_weight",
+     "line": 135,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Branch.assignment_iff",
+     "line": 147,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.weightedBid",
+     "line": 171,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.adequate",
+     "line": 174,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.amounts",
+     "line": 178,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.prefix_matching",
+     "line": 201,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Conditional"
+   ]
+  },
+  "MaxSim.Budget": {
+   "path": "MaxSim/Budget.lean",
+   "hash": "6cf1bdb45efc724665e3885f561887490245a2d656540c6bd20d620f3ad5d442",
+   "decls": [
+    {
+     "name": "MaxSim.Four.base",
+     "line": 9,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.singleLoss",
+     "line": 10,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.control",
+     "line": 12,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.nominal",
+     "line": 41,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.ideal",
+     "line": 42,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.drift",
+     "line": 43,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.axis",
+     "line": 44,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.rival",
+     "line": 45,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.threshold",
+     "line": 46,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.rival_score",
+     "line": 48,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.drift_bounds",
+     "line": 56,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.err_bounds",
+     "line": 65,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.axis_bounds",
+     "line": 76,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.rival_norm",
+     "line": 90,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.budget",
+     "line": 98,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Spacing"
+   ]
+  },
+  "MaxSim.CNF": {
+   "path": "MaxSim/CNF.lean",
+   "hash": "af19b80a6402cb574dc0c9048668bda3d4595e669142a3b88706ff3689d5c762",
+   "decls": [
+    {
+     "name": "MaxSim.SAT.CNF",
+     "line": 13,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.SAT.satisfiable",
+     "line": 15,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.Col",
+     "line": 18,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.SAT.Row",
+     "line": 19,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.SAT.next",
+     "line": 21,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.neg",
+     "line": 24,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.pos",
+     "line": 25,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.sign",
+     "line": 27,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.left",
+     "line": 31,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.right",
+     "line": 32,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.occurs",
+     "line": 35,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.hit",
+     "line": 38,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.cover",
+     "line": 41,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.occ_unique",
+     "line": 44,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.prev",
+     "line": 48,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.next_inj",
+     "line": 61,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.cycle_const",
+     "line": 67,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.hit_neg",
+     "line": 94,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.hit_pos",
+     "line": 104,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.hit_orig",
+     "line": 116,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.encode",
+     "line": 123,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.decode",
+     "line": 141,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.covered_iff",
+     "line": 174,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.has_row",
+     "line": 177,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.entries",
+     "line": 183,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.entries_iff",
+     "line": 187,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.degree_three",
+     "line": 190,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.count",
+     "line": 210,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.code",
+     "line": 212,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.card_row",
+     "line": 216,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.count_ge",
+     "line": 220,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.slot_lt",
+     "line": 225,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.code_lt",
+     "line": 231,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.code_inj",
+     "line": 239,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.consecutive",
+     "line": 267,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Setup"
+   ]
+  },
+  "MaxSim.Cap": {
+   "path": "MaxSim/Cap.lean",
+   "hash": "ddf8fb6346ed343d8edddbb7f1fb8fd45a9669874e652a3f94479758c5b084af",
+   "decls": [
+    {
+     "name": "MaxSim.Caps.Describes",
+     "line": 10,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Caps.attained",
+     "line": 15,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.blend",
+     "line": 22,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.ball_zero",
+     "line": 44,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.cut",
+     "line": 53,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Caps.nonempty_cut",
+     "line": 55,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.full_eq",
+     "line": 67,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.height",
+     "line": 78,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Caps.perp",
+     "line": 80,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Caps.sidePay",
+     "line": 82,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Caps.orth",
+     "line": 84,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.pyth",
+     "line": 88,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.face",
+     "line": 96,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.slice",
+     "line": 167,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.normal",
+     "line": 218,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Caps.offset",
+     "line": 219,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Caps.norm_normal",
+     "line": 221,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.coordinate",
+     "line": 225,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.allow",
+     "line": 232,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Caps.possible",
+     "line": 235,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Caps.can_iff",
+     "line": 238,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.amount",
+     "line": 251,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Caps.exactAt",
+     "line": 257,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Caps.translate",
+     "line": 260,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Caps.formula",
+     "line": 277,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Pivot"
+   ]
+  },
+  "MaxSim.Choices": {
+   "path": "MaxSim/Choices.lean",
+   "hash": "245e3c2d773217d58f102cc4e5dd152a4ed3d4fb178fb9bc66e1ddc2fa4ea7e1",
+   "decls": [
+    {
+     "name": "MaxSim.Four.Pos",
+     "line": 9,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Four.ix",
+     "line": 11,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.ix_inj",
+     "line": 13,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.lit",
+     "line": 22,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.clash",
+     "line": 24,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.clashDec",
+     "line": 27,
+     "kind": "instance"
+    },
+    {
+     "name": "MaxSim.Four.Edge",
+     "line": 29,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Four.free",
+     "line": 31,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.full",
+     "line": 34,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.unique",
+     "line": 36,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.from_choices",
+     "line": 46,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.choices",
+     "line": 64,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.CNF"
+   ]
+  },
+  "MaxSim.Circle": {
+   "path": "MaxSim/Circle.lean",
+   "hash": "f83fd8f2217c30d4cd9fee8d7107d27577d369679cc505149ef25d757896bdc1",
+   "decls": [
+    {
+     "name": "MaxSim.Tracks.W",
+     "line": 10,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Tracks.mk5",
+     "line": 11,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.dot5",
+     "line": 13,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.swap",
+     "line": 18,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.polar",
+     "line": 21,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.polar_norm",
+     "line": 23,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.opposite",
+     "line": 30,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.pole",
+     "line": 39,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.pole_norm",
+     "line": 42,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.pole_proj",
+     "line": 51,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.centre5",
+     "line": 56,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.centre5_norm",
+     "line": 59,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.same_lane",
+     "line": 68,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.other_lane",
+     "line": 72,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.size",
+     "line": 77,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Tracks.eta",
+     "line": 78,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.north",
+     "line": 79,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.width",
+     "line": 80,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.top",
+     "line": 81,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.loss",
+     "line": 82,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.threshold",
+     "line": 83,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.eta_bounds",
+     "line": 85,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.width_bounds",
+     "line": 91,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.wpos",
+     "line": 98,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.north_exact",
+     "line": 101,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.north_bound",
+     "line": 107,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.hemisphere",
+     "line": 112,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.loss_bounds",
+     "line": 118,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.loss_scale",
+     "line": 130,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.numeric_gap",
+     "line": 140,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Tracks"
+   ]
+  },
+  "MaxSim.Conditional": {
+   "path": "MaxSim/Conditional.lean",
+   "hash": "fcbdc9b92bab95ff9884984098b12e3d787f41264dbc09258aa230942543d5cb",
+   "decls": [
+    {
+     "name": "MaxSim.Model.arm",
+     "line": 15,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.bid",
+     "line": 17,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.attained",
+     "line": 20,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.possibleAll",
+     "line": 23,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.capped",
+     "line": 26,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.ceiling",
+     "line": 29,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.present",
+     "line": 32,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.pay",
+     "line": 35,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.cut_plan",
+     "line": 39,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.test_iff",
+     "line": 70,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Cap",
+    "MaxSim.Two"
+   ]
+  },
+  "MaxSim.Correct": {
+   "path": "MaxSim/Correct.lean",
+   "hash": "9d84faab3c2ab976dcc796188eded5ca108f91dfc7360073061f49a3afbeff87",
+   "decls": [
+    {
+     "name": "MaxSim.Four.two",
+     "line": 13,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.two_ok",
+     "line": 16,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.yes",
+     "line": 24,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.wins",
+     "line": 44,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.near",
+     "line": 51,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.compatible",
+     "line": 74,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.induced",
+     "line": 86,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.needed",
+     "line": 102,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.reset",
+     "line": 120,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.no",
+     "line": 129,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Degree"
+   ]
+  },
+  "MaxSim.Cubic": {
+   "path": "MaxSim/Cubic.lean",
+   "hash": "8088a686e7be97934a1707ea3fe67b67842d9997e1668b1d0e132df32b4993b3",
+   "decls": [
+    {
+     "name": "MaxSim.Cubic.C",
+     "line": 13,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Cubic.R",
+     "line": 14,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Cubic.shade",
+     "line": 16,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.filler",
+     "line": 20,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.hit3",
+     "line": 22,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.solves",
+     "line": 27,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.sat_iff",
+     "line": 30,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.number",
+     "line": 51,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.card_r",
+     "line": 58,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.card_c",
+     "line": 63,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.base_lt",
+     "line": 68,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.valid",
+     "line": 72,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.base_inj",
+     "line": 81,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.inj",
+     "line": 93,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.seam",
+     "line": 130,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.seam_none",
+     "line": 132,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.line_pair",
+     "line": 135,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.seam_pair",
+     "line": 144,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.third",
+     "line": 151,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.gadget",
+     "line": 157,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.raw_link",
+     "line": 177,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.link3",
+     "line": 192,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.has_link",
+     "line": 205,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.geometric",
+     "line": 211,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.paint",
+     "line": 215,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.anchor",
+     "line": 221,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.resolve",
+     "line": 226,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.resolves",
+     "line": 232,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.anchored",
+     "line": 254,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.three",
+     "line": 261,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.columns",
+     "line": 280,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.columns_iff",
+     "line": 284,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.thin_rows",
+     "line": 287,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.cubic_decision",
+     "line": 322,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.cubic_kills",
+     "line": 326,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.pivotal",
+     "line": 331,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Reduction",
+    "MaxSim.Encoding"
+   ]
+  },
+  "MaxSim.Curve": {
+   "path": "MaxSim/Curve.lean",
+   "hash": "77125617f85e352ba3b34fb9035a1f6181ee382682df5b06d6fc1cc532dce7b8",
+   "decls": [
+    {
+     "name": "MaxSim.Frame",
+     "line": 11,
+     "kind": "structure"
+    },
+    {
+     "name": "MaxSim.Frame.link",
+     "line": 25,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.step",
+     "line": 27,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.node",
+     "line": 29,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.eps",
+     "line": 31,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.gap",
+     "line": 33,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.barrier",
+     "line": 35,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.step_bounds",
+     "line": 39,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.node_bounds",
+     "line": 43,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.order",
+     "line": 49,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.apart",
+     "line": 55,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.side",
+     "line": 63,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.quartic",
+     "line": 81,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.eval",
+     "line": 83,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.zero",
+     "line": 87,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.off",
+     "line": 90,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.eps_small",
+     "line": 102,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.gap_bounds",
+     "line": 107,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.gap_scale",
+     "line": 114,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.eps_node",
+     "line": 121,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Setup"
+   ]
+  },
+  "MaxSim.Degree": {
+   "path": "MaxSim/Degree.lean",
+   "hash": "6003c66dadce87933acb8790707e648e83aabcc1563d162cbb25cdfcae2df300",
+   "decls": [
+    {
+     "name": "MaxSim.Four.row_degree",
+     "line": 10,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.column_degree",
+     "line": 18,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Screen"
+   ]
+  },
+  "MaxSim.Encoding": {
+   "path": "MaxSim/Encoding.lean",
+   "hash": "b1e16669f0367b8d2db14bfb2f5d47eb65bbf19034fb408257bacebe625afca5",
+   "decls": [
+    {
+     "name": "MaxSim.Frame.mag",
+     "line": 10,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.auxSq",
+     "line": 12,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.qDen",
+     "line": 14,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.qNum",
+     "line": 16,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.cDen",
+     "line": 23,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.cNum",
+     "line": 25,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.sizeBound",
+     "line": 33,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.decoded",
+     "line": 36,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.qDen_bounds",
+     "line": 39,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.cDen_bounds",
+     "line": 52,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.decoded_size",
+     "line": 57,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.scaled_node",
+     "line": 69,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.mag_pos",
+     "line": 72,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.bend_scale",
+     "line": 74,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.gamma_scale",
+     "line": 83,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.tail_scale",
+     "line": 92,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.q_decode",
+     "line": 108,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.c_decode",
+     "line": 123,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.gap_exact",
+     "line": 131,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.barrier_exact",
+     "line": 137,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.height",
+     "line": 147,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.query_bits",
+     "line": 150,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.centre_bits",
+     "line": 155,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.opp",
+     "line": 162,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.target",
+     "line": 165,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.opp_decode",
+     "line": 167,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.barrier_bounds",
+     "line": 177,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.opp_norm",
+     "line": 182,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.opp_bits",
+     "line": 197,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.opp_score",
+     "line": 208,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.target_bounds",
+     "line": 214,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Six"
+   ]
+  },
+  "MaxSim.Executable": {
+   "path": "MaxSim/Executable.lean",
+   "hash": "a4213582e3934e1afa3bea6b7caa7859bddf4dbded80ed39bd09f6eecbc2ae1d",
+   "decls": [
+    {
+     "name": "MaxSim.Cubic.Packet",
+     "line": 10,
+     "kind": "structure"
+    },
+    {
+     "name": "MaxSim.Cubic.Packet.correct",
+     "line": 14,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.rows",
+     "line": 17,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.queryPacket",
+     "line": 19,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.roots",
+     "line": 24,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.centrePacket",
+     "line": 31,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.rivalPacket",
+     "line": 36,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.roots_eq",
+     "line": 40,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.packet_of_le",
+     "line": 49,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.query_correct",
+     "line": 53,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.centre_correct",
+     "line": 62,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.rival_correct",
+     "line": 71,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Hardness"
+   ]
+  },
+  "MaxSim.Five": {
+   "path": "MaxSim/Five.lean",
+   "hash": "aff4200e4459931967a3248a758ceea44f0a6bcf17ec3791eb403c509cba76ba",
+   "decls": [
+    {
+     "name": "MaxSim.Tracks.centre",
+     "line": 10,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.Q",
+     "line": 14,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.instance5",
+     "line": 16,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.norm_q",
+     "line": 21,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.norm_c",
+     "line": 23,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.geom",
+     "line": 26,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.upper_hit",
+     "line": 72,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.upper_miss",
+     "line": 78,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.row_max",
+     "line": 84,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.hi_total",
+     "line": 95,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.screen",
+     "line": 99,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.degree",
+     "line": 108,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.degree_row",
+     "line": 117,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.near_pole",
+     "line": 125,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.incompatible",
+     "line": 133,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.yes",
+     "line": 140,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.near",
+     "line": 163,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.monochrome",
+     "line": 182,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.implies_sat",
+     "line": 193,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.no",
+     "line": 209,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.reset",
+     "line": 213,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Circle"
+   ]
+  },
+  "MaxSim.FiveCode": {
+   "path": "MaxSim/FiveCode.lean",
+   "hash": "9f185e214c207766a720ad2fbd159a8ec874c9568d35773eb8fb7ae7b2603e16",
+   "decls": [
+    {
+     "name": "MaxSim.Tracks.Packet5",
+     "line": 11,
+     "kind": "structure"
+    },
+    {
+     "name": "MaxSim.Tracks.dimRows",
+     "line": 15,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.place",
+     "line": 17,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.scale",
+     "line": 19,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.box",
+     "line": 21,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.slot",
+     "line": 23,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.emitQ",
+     "line": 26,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.pointPacket",
+     "line": 37,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.emitC",
+     "line": 47,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.emitR",
+     "line": 51,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.correct",
+     "line": 58,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.cert",
+     "line": 62,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.row_count",
+     "line": 73,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.rows_pos",
+     "line": 75,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.mag_ge",
+     "line": 77,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.place_pos",
+     "line": 82,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.place_bound",
+     "line": 84,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.q_limit",
+     "line": 89,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.c_limit",
+     "line": 100,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.r_limit",
+     "line": 111,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.north_int",
+     "line": 122,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.width_int",
+     "line": 133,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.grid_int",
+     "line": 144,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.trig_int",
+     "line": 149,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.config_int",
+     "line": 156,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.packet_query",
+     "line": 167,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.packet_point",
+     "line": 184,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.packet_centre",
+     "line": 200,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.rival_integer",
+     "line": 204,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.packet_rival",
+     "line": 220,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.five_reduction",
+     "line": 244,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Rival"
+   ]
+  },
+  "MaxSim.FiveLists": {
+   "path": "MaxSim/FiveLists.lean",
+   "hash": "aca13cf6d404656ca4851e12e2952a615849595ef13de52077f74ec43d324a49",
+   "decls": [
+    {
+     "name": "MaxSim.Tracks.atSign",
+     "line": 10,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.world",
+     "line": 12,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.allowed",
+     "line": 14,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.sign_project",
+     "line": 21,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.correct_dir",
+     "line": 32,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.upper_dir",
+     "line": 36,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.low_dir",
+     "line": 45,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.at_most",
+     "line": 54,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.world_score",
+     "line": 62,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.peak",
+     "line": 76,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.illegal",
+     "line": 82,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.discrete",
+     "line": 105,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.FiveCode"
+   ]
+  },
+  "MaxSim.FiveReview": {
+   "path": "MaxSim/FiveReview.lean",
+   "hash": "b83d12aa7cf69ba62fbe3a1efb2de97da72db5f0f251aa4ed88769d65315e6e7",
+   "decls": [
+    {
+     "name": "MaxSim.Tracks.discreteUpper",
+     "line": 11,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.discreteTop",
+     "line": 13,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.discreteEdge",
+     "line": 14,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.endpoint",
+     "line": 17,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.list_top",
+     "line": 30,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.list_screen",
+     "line": 43,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.assignment_perm",
+     "line": 55,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.resolve_inj",
+     "line": 63,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.perturb",
+     "line": 70,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.tieScale",
+     "line": 85,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.scale_ok",
+     "line": 87,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.exact_tie",
+     "line": 96,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.FiveLists"
+   ]
+  },
+  "MaxSim.Four": {
+   "path": "MaxSim/Four.lean",
+   "hash": "09a144c5dd7c73dcf60ef21a5c88e17783ae31b833af2eb6a73ca72c92a85da3",
+   "decls": [
+    {
+     "name": "MaxSim.Four.inputQ",
+     "line": 12,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.inputC",
+     "line": 13,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.inputY",
+     "line": 16,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.height_query",
+     "line": 18,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.height_center",
+     "line": 21,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.height_rival",
+     "line": 25,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.four_reduction",
+     "line": 28,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Packets"
+   ]
+  },
+  "MaxSim.Graph": {
+   "path": "MaxSim/Graph.lean",
+   "hash": "600e6a07d084b0b174d93ce42ed8b0d091873bf91e6fd4ad5518298ab9423ab0",
+   "decls": [
+    {
+     "name": "MaxSim.Four.Col",
+     "line": 9,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Four.Plus",
+     "line": 10,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Four.Minus",
+     "line": 11,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Four.Row",
+     "line": 12,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Four.colEq",
+     "line": 14,
+     "kind": "instance"
+    },
+    {
+     "name": "MaxSim.Four.term",
+     "line": 16,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.mark",
+     "line": 17,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.aux",
+     "line": 18,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.endpoint",
+     "line": 20,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.positive",
+     "line": 25,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.negative",
+     "line": 32,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.members",
+     "line": 37,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.sign",
+     "line": 41,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.legal",
+     "line": 45,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.rows",
+     "line": 48,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.Rules",
+     "line": 73,
+     "kind": "structure"
+    },
+    {
+     "name": "MaxSim.Four.legal_iff",
+     "line": 83,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Ring"
+   ]
+  },
+  "MaxSim.Hardness": {
+   "path": "MaxSim/Hardness.lean",
+   "hash": "1e0742f44bd0027644ae8bc38813e14180e14d9ce947ea35d915910fb340c3eb",
+   "decls": [
+    {
+     "name": "MaxSim.Frame.link_strong",
+     "line": 13,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.off_strong",
+     "line": 33,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.target_edge",
+     "line": 41,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.reset_actual",
+     "line": 53,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.target_incidence",
+     "line": 64,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.target_degree",
+     "line": 68,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.target_rows",
+     "line": 77,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.target_yes",
+     "line": 86,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.target_no",
+     "line": 92,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.determines",
+     "line": 101,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.all_or_nothing",
+     "line": 106,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.delta",
+     "line": 139,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Cubic.delta_eq",
+     "line": 141,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Cubic.reduction",
+     "line": 152,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Cubic"
+   ]
+  },
+  "MaxSim.Incidence": {
+   "path": "MaxSim/Incidence.lean",
+   "hash": "689e5613a842e7717e542828832cc962ab8df31cd1e961abfc326bff428edd17",
+   "decls": [
+    {
+     "name": "MaxSim.Four.mid",
+     "line": 7,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.rim",
+     "line": 8,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.duo",
+     "line": 10,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.single",
+     "line": 21,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.minus_link",
+     "line": 26,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.plus_link",
+     "line": 43,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Logic"
+   ]
+  },
+  "MaxSim.ListBits": {
+   "path": "MaxSim/ListBits.lean",
+   "hash": "0976cbeaaf40fbbd25df8bbcca8f88e6349b5a5171219ebacfa5a1b71096fccb",
+   "decls": [
+    {
+     "name": "MaxSim.Four.shifts",
+     "line": 7,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.list_bound",
+     "line": 14,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.listed",
+     "line": 34,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.inputList",
+     "line": 63,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.height_list",
+     "line": 67,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Slide"
+   ]
+  },
+  "MaxSim.Lists": {
+   "path": "MaxSim/Lists.lean",
+   "hash": "d530beedd8a458337062492c828f3b229f6f0372acc6ab9b4b9eb5f51ebc6fee",
+   "decls": [
+    {
+     "name": "MaxSim.Four.choice",
+     "line": 12,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.binUpper",
+     "line": 15,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.binBest",
+     "line": 19,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.binEdge",
+     "line": 21,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.sign_hit",
+     "line": 25,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.opposite",
+     "line": 35,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.adjusted",
+     "line": 42,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.best_adjusted",
+     "line": 58,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.same_screen",
+     "line": 69,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.binary_necessary",
+     "line": 82,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.flip_loses",
+     "line": 92,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Correct"
+   ]
+  },
+  "MaxSim.Logic": {
+   "path": "MaxSim/Logic.lean",
+   "hash": "e5420b7038ce6b17bbd9bd6a893747e56ce2f465cb8a5f46db120c97b399d721",
+   "decls": [
+    {
+     "name": "MaxSim.Four.chosen",
+     "line": 8,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.Rules.read",
+     "line": 11,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.Rules.other",
+     "line": 20,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.Rules.avoid_all",
+     "line": 30,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.Rules.forced",
+     "line": 38,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.Rules.sat",
+     "line": 45,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.Rules.one",
+     "line": 51,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.assign",
+     "line": 55,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.existence",
+     "line": 60,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.Rules.pad_op",
+     "line": 77,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.isolated",
+     "line": 83,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Graph"
+   ]
+  },
+  "MaxSim.Optimum": {
+   "path": "MaxSim/Optimum.lean",
+   "hash": "898eac6e0fa171b7fd7a818b1e4423f81bf197f2e2e4bf4b9763d33bf13e96af",
+   "decls": [
+    {
+     "name": "MaxSim.Tracks.valueYes",
+     "line": 11,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.group_count",
+     "line": 14,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.value_high",
+     "line": 19,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.enclose",
+     "line": 38,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.optimal",
+     "line": 49,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Anchor"
+   ]
+  },
+  "MaxSim.Order": {
+   "path": "MaxSim/Order.lean",
+   "hash": "b2eac65f043630072ff4dd6ca086f5ae132923b629f4204dfd0adb1b43c1d0cf",
+   "decls": [
+    {
+     "name": "MaxSim.Four.place",
+     "line": 9,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.decode",
+     "line": 16,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.place_ok",
+     "line": 28,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.number_rows",
+     "line": 35,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.number_cols",
+     "line": 41,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.prior",
+     "line": 46,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.label",
+     "line": 49,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.label_strict",
+     "line": 51,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.label_inj",
+     "line": 61,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.label_lt",
+     "line": 69,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.order",
+     "line": 75,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.order_inj",
+     "line": 77,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.order_lt",
+     "line": 85,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.consecutive",
+     "line": 93,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.num",
+     "line": 101,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.num_lt",
+     "line": 105,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.sep",
+     "line": 114,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Incidence"
+   ]
+  },
+  "MaxSim.Packets": {
+   "path": "MaxSim/Packets.lean",
+   "hash": "4a380a916ff058225cf077bfff6bfc46a999426b62fa98f0346be9873fc8e3b5",
+   "decls": [
+    {
+     "name": "MaxSim.Four.Packet",
+     "line": 8,
+     "kind": "structure"
+    },
+    {
+     "name": "MaxSim.Four.scale",
+     "line": 12,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.width",
+     "line": 13,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.bound",
+     "line": 14,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.emitQ",
+     "line": 16,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.emitC",
+     "line": 22,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.emitY",
+     "line": 31,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.Represents",
+     "line": 34,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.verified",
+     "line": 40,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.wide",
+     "line": 51,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.q_bound",
+     "line": 56,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.c_bound",
+     "line": 65,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.y_bound",
+     "line": 76,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.scale_inv",
+     "line": 82,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.grid_div",
+     "line": 88,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.trig",
+     "line": 93,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.query_packet",
+     "line": 106,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.offsets",
+     "line": 118,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.point_packet",
+     "line": 131,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.squares",
+     "line": 150,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.price",
+     "line": 153,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.price_int",
+     "line": 166,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.rival_packet",
+     "line": 176,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Lists"
+   ]
+  },
+  "MaxSim.Pivot": {
+   "path": "MaxSim/Pivot.lean",
+   "hash": "eb525d2a6b9341438dc4b5b451c274d295d4392e64c004963549f52ac5841253",
+   "decls": [
+    {
+     "name": "MaxSim.Model.needed",
+     "line": 13,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.room",
+     "line": 18,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.needed_room",
+     "line": 22,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.vary",
+     "line": 41,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.interior",
+     "line": 49,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.shift",
+     "line": 62,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.room_needed",
+     "line": 80,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.aligned",
+     "line": 136,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.transfer",
+     "line": 147,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.prefixTest",
+     "line": 176,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.prefix_mono",
+     "line": 180,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.choose_other",
+     "line": 185,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.move_fibres",
+     "line": 199,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.needed_iff",
+     "line": 248,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Setup"
+   ]
+  },
+  "MaxSim.Prices": {
+   "path": "MaxSim/Prices.lean",
+   "hash": "d5229e3d9a8bfa2fbb6f6eafe21b43f6c9733379e8aee1027b5e9761318ab306",
+   "decls": [
+    {
+     "name": "MaxSim.Reads.Accept",
+     "line": 13,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Reads.Binary",
+     "line": 14,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Reads.price",
+     "line": 16,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Reads.five_price",
+     "line": 63,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Reads.four_price",
+     "line": 82,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Reads",
+    "MaxSim.Four",
+    "MaxSim.Optimum"
+   ]
+  },
+  "MaxSim.Promise": {
+   "path": "MaxSim/Promise.lean",
+   "hash": "51d448887738adb3c9052e03c9c3b9c1f6dc53cc3d44ed591ffcd8bfed5c88e0",
+   "decls": [
+    {
+     "name": "MaxSim.Model.eitherSide",
+     "line": 12,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.filterScore",
+     "line": 16,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.screen",
+     "line": 18,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.screen_sub",
+     "line": 21,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.screen_keep",
+     "line": 28,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.rounded_threshold",
+     "line": 38,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.rounded_offers",
+     "line": 74,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.promised_matching",
+     "line": 101,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Branch"
+   ]
+  },
+  "MaxSim.Radical": {
+   "path": "MaxSim/Radical.lean",
+   "hash": "ddde2eb3ebfadbf90dc2e52cde96ad18392013cbf55fd217a991239e10530519",
+   "decls": [
+    {
+     "name": "MaxSim.Radical.part",
+     "line": 9,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Radical.digit",
+     "line": 12,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.expand",
+     "line": 20,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.Aux",
+     "line": 29,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Radical.Space",
+     "line": 30,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Radical.code",
+     "line": 35,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Radical.energy",
+     "line": 37,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.P",
+     "line": 43,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Radical.W",
+     "line": 47,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Radical.pp",
+     "line": 53,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.ww",
+     "line": 61,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.pw",
+     "line": 68,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.q",
+     "line": 72,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Radical.unit",
+     "line": 75,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.amp",
+     "line": 90,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Radical.base",
+     "line": 92,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Radical.radius",
+     "line": 94,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Radical.problem",
+     "line": 96,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Radical.base_eq",
+     "line": 101,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.Y",
+     "line": 108,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Radical.point_score",
+     "line": 111,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.bound",
+     "line": 123,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Radical.rival_score",
+     "line": 127,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.base_pos",
+     "line": 136,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.rpos",
+     "line": 141,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.budget",
+     "line": 147,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.upper_eq",
+     "line": 155,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.hi_eq",
+     "line": 162,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.edge_iff",
+     "line": 173,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.fibre_eq",
+     "line": 197,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.deg_two",
+     "line": 202,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.pqnorm",
+     "line": 214,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.sum_value",
+     "line": 230,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.centre_norm",
+     "line": 249,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.rival_norm",
+     "line": 265,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.compare_roots",
+     "line": 289,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Radical.coord_size",
+     "line": 323,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Two"
+   ]
+  },
+  "MaxSim.Ranking": {
+   "path": "MaxSim/Ranking.lean",
+   "hash": "c3bef07e34adc7e21795d101927a56b8423735dc9b5f90690d8a4d47c7b00dde",
+   "decls": [
+    {
+     "name": "MaxSim.Ranking.key",
+     "line": 16,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Ranking.key_mono",
+     "line": 19,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Ranking.higher",
+     "line": 25,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Ranking.higher_iff",
+     "line": 29,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Ranking.pass",
+     "line": 34,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Ranking.pass_mono",
+     "line": 36,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Ranking.output",
+     "line": 44,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Ranking.output_some",
+     "line": 48,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Ranking.dominates",
+     "line": 53,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Ranking.keep",
+     "line": 61,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Ranking.stable",
+     "line": 75,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.minimum",
+     "line": 93,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.agree_on_needed",
+     "line": 115,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Ranking.floors",
+     "line": 171,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Ranking.floors_exist",
+     "line": 176,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Ranking.scores",
+     "line": 181,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Ranking.sufficient",
+     "line": 184,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Ranking.required",
+     "line": 189,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Ranking.suff_of_need",
+     "line": 193,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Ranking.need_of_suff",
+     "line": 206,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Ranking.least_iff",
+     "line": 252,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Ranking.exact_batch",
+     "line": 268,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Pivot"
+   ]
+  },
+  "MaxSim.Reads": {
+   "path": "MaxSim/Reads.lean",
+   "hash": "f9d5936fcffcded938d079478523767d94d1c334fb22f51e3171acb17c53b547",
+   "decls": [
+    {
+     "name": "MaxSim.Reads.Strategy",
+     "line": 9,
+     "kind": "inductive"
+    },
+    {
+     "name": "MaxSim.Reads.Strategy.answer",
+     "line": 16,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Reads.Strategy.looks",
+     "line": 20,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Reads.Strategy.steps",
+     "line": 24,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Reads.Strategy.transcript",
+     "line": 28,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Reads.Strategy.distinct_le",
+     "line": 39,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Reads.Strategy.readList",
+     "line": 46,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Reads.Strategy.read_correct",
+     "line": 51,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Reads.Strategy.read_steps",
+     "line": 66,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Reads.error",
+     "line": 78,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Reads.probed",
+     "line": 81,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Reads.charge",
+     "line": 84,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Reads.Sensitive",
+     "line": 96,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Reads.Within",
+     "line": 101,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Reads.lower",
+     "line": 106,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Reads.cost_iff",
+     "line": 121,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Setup"
+   ]
+  },
+  "MaxSim.Realize": {
+   "path": "MaxSim/Realize.lean",
+   "hash": "e6a9f3e6e6bba5975e46d3c2c7fb20e165e4f819e5743980469b177a72de843f",
+   "decls": [
+    {
+     "name": "MaxSim.Frame.colourable",
+     "line": 13,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.anchors",
+     "line": 17,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.high_cap",
+     "line": 22,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.hi_total",
+     "line": 25,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.edge_exact",
+     "line": 31,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.complete",
+     "line": 58,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.each_high",
+     "line": 79,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.close_row",
+     "line": 89,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.compatible",
+     "line": 105,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.sound",
+     "line": 118,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.win_iff",
+     "line": 133,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.reset",
+     "line": 145,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.idPivot",
+     "line": 163,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.id_iff",
+     "line": 167,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.needed_iff",
+     "line": 189,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Six",
+    "MaxSim.Pivot",
+    "MaxSim.Two"
+   ]
+  },
+  "MaxSim.Reduction": {
+   "path": "MaxSim/Reduction.lean",
+   "hash": "e4969a61102f6be9583f1ca8824e6ee2f178b9d583b0b423331b16194815b837",
+   "decls": [
+    {
+     "name": "MaxSim.SAT.original?",
+     "line": 12,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.orig_iff",
+     "line": 18,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.median",
+     "line": 32,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.finalRoot",
+     "line": 37,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.data",
+     "line": 42,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.SAT.data_link",
+     "line": 56,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.data_paint",
+     "line": 61,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.data_anchor",
+     "line": 67,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.active_iff",
+     "line": 85,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.degree",
+     "line": 92,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.decision",
+     "line": 101,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.robust_yes",
+     "line": 106,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.robust_no",
+     "line": 111,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.kills",
+     "line": 117,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.pivotal",
+     "line": 122,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.SAT.mustRead",
+     "line": 125,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.CNF",
+    "MaxSim.Realize",
+    "MaxSim.Ranking"
+   ]
+  },
+  "MaxSim.Relax": {
+   "path": "MaxSim/Relax.lean",
+   "hash": "d1225bf8c5c46a10e7b38034298b7bda605037cc08925391c94f3fd7e83842bf",
+   "decls": [
+    {
+     "name": "MaxSim.rad",
+     "line": 8,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.penalty",
+     "line": 10,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.cap_concave",
+     "line": 12,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.marginal",
+     "line": 42,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.correlation",
+     "line": 54,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.rad_upper",
+     "line": 57,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.valid_rad",
+     "line": 82,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.penalty_lower",
+     "line": 89,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.relaxed",
+     "line": 100,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.relaxed_screen",
+     "line": 106,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Two"
+   ]
+  },
+  "MaxSim.Ring": {
+   "path": "MaxSim/Ring.lean",
+   "hash": "afb76079a7191e4ee50e685441c0f4410a44e2d79e8bcda97fe6b7b26a275201",
+   "decls": [
+    {
+     "name": "MaxSim.Four.periodic",
+     "line": 8,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.enumOrder",
+     "line": 20,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Four.enumAll",
+     "line": 23,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.enum_nodup",
+     "line": 27,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.enum_mem",
+     "line": 31,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.splice",
+     "line": 35,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.join_cycles",
+     "line": 40,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.Cycle",
+     "line": 85,
+     "kind": "structure"
+    },
+    {
+     "name": "MaxSim.Four.cycles",
+     "line": 91,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.Port",
+     "line": 103,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Four.Block",
+     "line": 104,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Four.Ends",
+     "line": 105,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Four.owner",
+     "line": 107,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.Wiring",
+     "line": 111,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Four.wire",
+     "line": 113,
+     "kind": "def"
+    }
+   ],
+   "imports": [
+    "MaxSim.Choices"
+   ]
+  },
+  "MaxSim.Rival": {
+   "path": "MaxSim/Rival.lean",
+   "hash": "86ea62f3d9b8ce0adc8aee6b143452b1d731bb0b0de6c79d2fd8595b272aa843",
+   "decls": [
+    {
+     "name": "MaxSim.Tracks.surplus",
+     "line": 11,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.balance",
+     "line": 13,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.length",
+     "line": 27,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.opponent",
+     "line": 29,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.sur_pos",
+     "line": 31,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.north_pos",
+     "line": 34,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.score_rival",
+     "line": 36,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.gap_pos",
+     "line": 48,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.small_shift",
+     "line": 53,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.surplus_balance",
+     "line": 61,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.length_le",
+     "line": 67,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.norm_rival",
+     "line": 81,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.knows",
+     "line": 91,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.all_needed",
+     "line": 96,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.necessary",
+     "line": 127,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.prefix_sat",
+     "line": 150,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Five"
+   ]
+  },
+  "MaxSim.Screen": {
+   "path": "MaxSim/Screen.lean",
+   "hash": "c37c82539ee75a4cf5deab5bbbf530e369c30f69cdad1f91d7539daa9860e300",
+   "decls": [
+    {
+     "name": "MaxSim.Four.param",
+     "line": 14,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.inside",
+     "line": 15,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.query",
+     "line": 17,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.center",
+     "line": 18,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.model",
+     "line": 22,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.cutoff",
+     "line": 27,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.unit",
+     "line": 29,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.score_rival",
+     "line": 30,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.size_pos",
+     "line": 35,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.center_bound",
+     "line": 37,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.opening",
+     "line": 40,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.actual",
+     "line": 43,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.best",
+     "line": 80,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.total",
+     "line": 90,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.screen",
+     "line": 93,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Order",
+    "MaxSim.Budget"
+   ]
+  },
+  "MaxSim.Setup": {
+   "path": "MaxSim/Setup.lean",
+   "hash": "e804c0e0ff238d046fd3c8ddf912de5e92b6493f4fe32930954e3cbc44e52a8c",
+   "decls": [
+    {
+     "name": "MaxSim.Model",
+     "line": 19,
+     "kind": "structure"
+    },
+    {
+     "name": "MaxSim.Model.feasible",
+     "line": 29,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.upper",
+     "line": 31,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.row",
+     "line": 35,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.rowHi",
+     "line": 37,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.le_row",
+     "line": 39,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.le_high",
+     "line": 42,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.row_winner",
+     "line": 45,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.inner_cap",
+     "line": 49,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.le_upper",
+     "line": 56,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.row_le_hi",
+     "line": 59,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.score",
+     "line": 65,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.totalHi",
+     "line": 67,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.edge",
+     "line": 70,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.winner_edge",
+     "line": 73,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.tip",
+     "line": 85,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.tip_in",
+     "line": 87,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.tip_eq",
+     "line": 94,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "Mathlib.Analysis.InnerProductSpace.PiL2",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.GCongr"
+   ]
+  },
+  "MaxSim.Shape": {
+   "path": "MaxSim/Shape.lean",
+   "hash": "4d5b0eb6a835d921be94022170e2b8ba299be877e3ab72d7838d684907d784cb",
+   "decls": [
+    {
+     "name": "MaxSim.Body.interior_strict",
+     "line": 9,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Shape",
+     "line": 19,
+     "kind": "structure"
+    },
+    {
+     "name": "MaxSim.Shape.feasible",
+     "line": 26,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Shape.upper",
+     "line": 28,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Shape.le_upper",
+     "line": 30,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Shape.row",
+     "line": 35,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Shape.score",
+     "line": 37,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Shape.le_row",
+     "line": 40,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Shape.row_winner",
+     "line": 44,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Shape.needed",
+     "line": 49,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Shape.room",
+     "line": 54,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Shape.needed_room",
+     "line": 58,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Shape.vary",
+     "line": 77,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Shape.room_needed",
+     "line": 86,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Shape.prefixTest",
+     "line": 142,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Shape.prefix_mono",
+     "line": 146,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Shape.choose_other",
+     "line": 151,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Shape.move_fibres",
+     "line": 165,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Shape.smooth_iff",
+     "line": 216,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Shape.strict_iff",
+     "line": 230,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Body"
+   ]
+  },
+  "MaxSim.Six": {
+   "path": "MaxSim/Six.lean",
+   "hash": "185b760b694c64a3949ac20fdfd15af3cda3375ac4e1c2c138145303cf2f57a3",
+   "decls": [
+    {
+     "name": "MaxSim.Frame.V",
+     "line": 9,
+     "kind": "abbrev"
+    },
+    {
+     "name": "MaxSim.Frame.vec",
+     "line": 11,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.dot",
+     "line": 13,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.sg",
+     "line": 19,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.sg_sq",
+     "line": 21,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.poly",
+     "line": 23,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.bend",
+     "line": 25,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.gamma",
+     "line": 27,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.query",
+     "line": 29,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.direction",
+     "line": 35,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.bend_nonneg",
+     "line": 37,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.bend_le",
+     "line": 39,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.norm_one_of_sq",
+     "line": 47,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.query_norm",
+     "line": 51,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.dir_norm",
+     "line": 59,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.dot_dir",
+     "line": 65,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.b0",
+     "line": 69,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.b1",
+     "line": 70,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.b2",
+     "line": 71,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.b3",
+     "line": 72,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.centre",
+     "line": 74,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.quartic_expansion",
+     "line": 78,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.centre_dot",
+     "line": 83,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.b0_bound",
+     "line": 89,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.centre_norm",
+     "line": 96,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.model",
+     "line": 127,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Frame.unit",
+     "line": 132,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.small_centre",
+     "line": 136,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.dot_formula",
+     "line": 144,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.gamma_bounds",
+     "line": 150,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.close",
+     "line": 165,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.mixed",
+     "line": 173,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.coeff",
+     "line": 188,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.inside",
+     "line": 201,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.outside",
+     "line": 211,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.margin",
+     "line": 229,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.upper_eq",
+     "line": 239,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.cap",
+     "line": 245,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.sum_cap",
+     "line": 252,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Frame.dir_score",
+     "line": 257,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Curve"
+   ]
+  },
+  "MaxSim.Slide": {
+   "path": "MaxSim/Slide.lean",
+   "hash": "0063768894783181fc600ae546eea3f503aed0afdab50376cf3bea58298bf949",
+   "decls": [
+    {
+     "name": "MaxSim.Four.interpolate",
+     "line": 13,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.in_ball",
+     "line": 16,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.row_projection",
+     "line": 25,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.limit_list",
+     "line": 31,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.total_list",
+     "line": 35,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.sum_cosine",
+     "line": 39,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.interpolate_score",
+     "line": 45,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.attained_list",
+     "line": 79,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.fraction",
+     "line": 86,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.fraction_ok",
+     "line": 89,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.tie_world",
+     "line": 98,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.list_margins",
+     "line": 110,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.illegal_loss",
+     "line": 117,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Strong"
+   ]
+  },
+  "MaxSim.Spacing": {
+   "path": "MaxSim/Spacing.lean",
+   "hash": "7c77d28f1d56103b64ada87e241f63268608b49f4e8505379273ca6e7750172b",
+   "decls": [
+    {
+     "name": "MaxSim.Four.step",
+     "line": 6,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.eps",
+     "line": 7,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.gap",
+     "line": 8,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.grid",
+     "line": 9,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.step_range",
+     "line": 13,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.eps_range",
+     "line": 17,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.g_range",
+     "line": 23,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.g_closed",
+     "line": 30,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.scales",
+     "line": 35,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.node_bounds",
+     "line": 41,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.close",
+     "line": 48,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.spaced",
+     "line": 53,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.apart",
+     "line": 58,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.hit",
+     "line": 74,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.separated",
+     "line": 78,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Tangents"
+   ]
+  },
+  "MaxSim.Strong": {
+   "path": "MaxSim/Strong.lean",
+   "hash": "adf02fc39e9284da39fbf8977723a6e4fbddcfe2316931fdb18c81d9ab82ae72",
+   "decls": [
+    {
+     "name": "MaxSim.Four.strong",
+     "line": 13,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.row_cost",
+     "line": 19,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.strong_hit",
+     "line": 29,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.strong_agree",
+     "line": 42,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.extension",
+     "line": 53,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.unique_strong",
+     "line": 73,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.decisive",
+     "line": 103,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.no_sharp",
+     "line": 121,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.reset_sharp",
+     "line": 127,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Four"
+   ]
+  },
+  "MaxSim.Tangents": {
+   "path": "MaxSim/Tangents.lean",
+   "hash": "c46395e3fc6785736046ecc749c4dceb7f07c2e7b283047e3d3773670727c213",
+   "decls": [
+    {
+     "name": "MaxSim.Four.unitSeg",
+     "line": 8,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.offset",
+     "line": 10,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.slope",
+     "line": 11,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.curve",
+     "line": 12,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.delta",
+     "line": 13,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.make",
+     "line": 15,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.point",
+     "line": 17,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Four.projection",
+     "line": 20,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.denominator",
+     "line": 24,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.coord",
+     "line": 31,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.point_norm",
+     "line": 44,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.interpolation",
+     "line": 61,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Four.deficit",
+     "line": 69,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Arc"
+   ]
+  },
+  "MaxSim.Tracks": {
+   "path": "MaxSim/Tracks.lean",
+   "hash": "0f6288b7d3597a507021afb73a8055067305d1f5c0eda198dea39f9d6c1e2910",
+   "decls": [
+    {
+     "name": "MaxSim.Tracks.lane",
+     "line": 11,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.key",
+     "line": 16,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.mark",
+     "line": 21,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.loc",
+     "line": 25,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.mark_one",
+     "line": 28,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.loc_lt",
+     "line": 31,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.back",
+     "line": 38,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.recover",
+     "line": 42,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.loc_inj",
+     "line": 50,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.pair",
+     "line": 63,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.pair_graph",
+     "line": 70,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.pair_structure",
+     "line": 85,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.X",
+     "line": 113,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.Y",
+     "line": 114,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.A1",
+     "line": 115,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.A2",
+     "line": 116,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.product",
+     "line": 117,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.unit",
+     "line": 119,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.deficit",
+     "line": 125,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.chord_norm",
+     "line": 133,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.delta0",
+     "line": 144,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.z",
+     "line": 145,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.dist_pos",
+     "line": 147,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.in_grid",
+     "line": 149,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.sep",
+     "line": 156,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.neighbours",
+     "line": 161,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Tracks.distance",
+     "line": 164,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.circle_on",
+     "line": 185,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Tracks.circle_off",
+     "line": 190,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Cubic"
+   ]
+  },
+  "MaxSim.Two": {
+   "path": "MaxSim/Two.lean",
+   "hash": "c54b62c02bd04ff3587e596c689e612c69e9a7e88bba0eded914484d558cb0b4",
+   "decls": [
+    {
+     "name": "MaxSim.Model.neighbours",
+     "line": 13,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.mem_neighbours",
+     "line": 17,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.light",
+     "line": 20,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.loss",
+     "line": 23,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.loss_nn",
+     "line": 27,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.loss_small",
+     "line": 31,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.loss_pair",
+     "line": 38,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.fibre",
+     "line": 44,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.value",
+     "line": 46,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.group_sum",
+     "line": 50,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.value_ub",
+     "line": 59,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.value_lb",
+     "line": 64,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.active_assignment_iff",
+     "line": 75,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.value_decomposition",
+     "line": 90,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.charge",
+     "line": 102,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.price_lower",
+     "line": 106,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.slot_choice",
+     "line": 123,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.fibre_sub",
+     "line": 139,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.routing",
+     "line": 146,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.cost",
+     "line": 149,
+     "kind": "def"
+    },
+    {
+     "name": "MaxSim.Model.cost_fibres",
+     "line": 153,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.cheapest_slots",
+     "line": 163,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.routing_cost",
+     "line": 180,
+     "kind": "theorem"
+    },
+    {
+     "name": "MaxSim.Model.two_slots",
+     "line": 192,
+     "kind": "theorem"
+    }
+   ],
+   "imports": [
+    "MaxSim.Setup"
+   ]
+  }
+ },
+ "must": {
+  "MaxSim.Cubic.depth": "MaxSim.Adaptive",
+  "MaxSim.Cubic.every_winning_path": "MaxSim.Adaptive",
+  "MaxSim.Cubic.randomized": "MaxSim.Adaptive",
+  "MaxSim.Cubic.randomized_upper": "MaxSim.Adaptive",
+  "MaxSim.Tracks.lane_unique": "MaxSim.Anchor",
+  "MaxSim.Tracks.crossed": "MaxSim.Anchor",
+  "MaxSim.Tracks.onto_anchor": "MaxSim.Anchor",
+  "MaxSim.Tracks.fibre_cost": "MaxSim.Anchor",
+  "MaxSim.Four.arc_length": "MaxSim.Arc",
+  "MaxSim.Four.acute": "MaxSim.Arc",
+  "MaxSim.Four.mixed": "MaxSim.Arc",
+  "MaxSim.Body.transfer": "MaxSim.Body",
+  "MaxSim.Body.sharp": "MaxSim.Boundary",
+  "MaxSim.Body.normal_ray": "MaxSim.Boundary",
+  "MaxSim.Body.corner": "MaxSim.Boundary",
+  "MaxSim.Model.prefix_matching": "MaxSim.Branch",
+  "MaxSim.Branch.assignment_iff": "MaxSim.Branch",
+  "MaxSim.Branch.number": "MaxSim.Branch",
+  "MaxSim.Four.drift_bounds": "MaxSim.Budget",
+  "MaxSim.Four.rival_score": "MaxSim.Budget",
+  "MaxSim.Four.rival_norm": "MaxSim.Budget",
+  "MaxSim.Four.budget": "MaxSim.Budget",
+  "MaxSim.SAT.covered_iff": "MaxSim.CNF",
+  "MaxSim.SAT.degree_three": "MaxSim.CNF",
+  "MaxSim.SAT.consecutive": "MaxSim.CNF",
+  "MaxSim.Caps.formula": "MaxSim.Cap",
+  "MaxSim.Caps.can_iff": "MaxSim.Cap",
+  "MaxSim.Caps.slice": "MaxSim.Cap",
+  "MaxSim.Four.unique": "MaxSim.Choices",
+  "MaxSim.Four.from_choices": "MaxSim.Choices",
+  "MaxSim.Four.choices": "MaxSim.Choices",
+  "MaxSim.Tracks.pole_norm": "MaxSim.Circle",
+  "MaxSim.Tracks.centre5_norm": "MaxSim.Circle",
+  "MaxSim.Tracks.loss_scale": "MaxSim.Circle",
+  "MaxSim.Tracks.numeric_gap": "MaxSim.Circle",
+  "MaxSim.Model.test_iff": "MaxSim.Conditional",
+  "MaxSim.Four.two_ok": "MaxSim.Correct",
+  "MaxSim.Four.compatible": "MaxSim.Correct",
+  "MaxSim.Four.needed": "MaxSim.Correct",
+  "MaxSim.Four.yes": "MaxSim.Correct",
+  "MaxSim.Four.no": "MaxSim.Correct",
+  "MaxSim.Four.reset": "MaxSim.Correct",
+  "MaxSim.Cubic.pivotal": "MaxSim.Cubic",
+  "MaxSim.Cubic.thin_rows": "MaxSim.Cubic",
+  "MaxSim.Cubic.three": "MaxSim.Cubic",
+  "MaxSim.Cubic.cubic_decision": "MaxSim.Cubic",
+  "MaxSim.Frame.off": "MaxSim.Curve",
+  "MaxSim.Frame.gap_scale": "MaxSim.Curve",
+  "MaxSim.Four.row_degree": "MaxSim.Degree",
+  "MaxSim.Four.column_degree": "MaxSim.Degree",
+  "MaxSim.Frame.query_bits": "MaxSim.Encoding",
+  "MaxSim.Frame.centre_bits": "MaxSim.Encoding",
+  "MaxSim.Frame.target_bounds": "MaxSim.Encoding",
+  "MaxSim.Frame.opp_bits": "MaxSim.Encoding",
+  "MaxSim.Cubic.query_correct": "MaxSim.Executable",
+  "MaxSim.Cubic.centre_correct": "MaxSim.Executable",
+  "MaxSim.Cubic.rival_correct": "MaxSim.Executable",
+  "MaxSim.Tracks.geom": "MaxSim.Five",
+  "MaxSim.Tracks.screen": "MaxSim.Five",
+  "MaxSim.Tracks.degree": "MaxSim.Five",
+  "MaxSim.Tracks.degree_row": "MaxSim.Five",
+  "MaxSim.Tracks.yes": "MaxSim.Five",
+  "MaxSim.Tracks.no": "MaxSim.Five",
+  "MaxSim.Tracks.reset": "MaxSim.Five",
+  "MaxSim.Tracks.packet_query": "MaxSim.FiveCode",
+  "MaxSim.Tracks.packet_centre": "MaxSim.FiveCode",
+  "MaxSim.Tracks.packet_rival": "MaxSim.FiveCode",
+  "MaxSim.Tracks.five_reduction": "MaxSim.FiveCode",
+  "MaxSim.Tracks.world_score": "MaxSim.FiveLists",
+  "MaxSim.Tracks.peak": "MaxSim.FiveLists",
+  "MaxSim.Tracks.illegal": "MaxSim.FiveLists",
+  "MaxSim.Tracks.discrete": "MaxSim.FiveLists",
+  "MaxSim.Tracks.list_screen": "MaxSim.FiveReview",
+  "MaxSim.Tracks.assignment_perm": "MaxSim.FiveReview",
+  "MaxSim.Tracks.perturb": "MaxSim.FiveReview",
+  "MaxSim.Tracks.scale_ok": "MaxSim.FiveReview",
+  "MaxSim.Tracks.exact_tie": "MaxSim.FiveReview",
+  "MaxSim.Four.height_query": "MaxSim.Four",
+  "MaxSim.Four.height_center": "MaxSim.Four",
+  "MaxSim.Four.height_rival": "MaxSim.Four",
+  "MaxSim.Four.four_reduction": "MaxSim.Four",
+  "MaxSim.Four.rows": "MaxSim.Graph",
+  "MaxSim.Four.legal_iff": "MaxSim.Graph",
+  "MaxSim.Cubic.reduction": "MaxSim.Hardness",
+  "MaxSim.Cubic.all_or_nothing": "MaxSim.Hardness",
+  "MaxSim.Cubic.target_degree": "MaxSim.Hardness",
+  "MaxSim.Four.minus_link": "MaxSim.Incidence",
+  "MaxSim.Four.plus_link": "MaxSim.Incidence",
+  "MaxSim.Four.list_bound": "MaxSim.ListBits",
+  "MaxSim.Four.listed": "MaxSim.ListBits",
+  "MaxSim.Four.height_list": "MaxSim.ListBits",
+  "MaxSim.Four.adjusted": "MaxSim.Lists",
+  "MaxSim.Four.same_screen": "MaxSim.Lists",
+  "MaxSim.Four.binary_necessary": "MaxSim.Lists",
+  "MaxSim.Four.flip_loses": "MaxSim.Lists",
+  "MaxSim.Four.Rules.one": "MaxSim.Logic",
+  "MaxSim.Four.existence": "MaxSim.Logic",
+  "MaxSim.Four.isolated": "MaxSim.Logic",
+  "MaxSim.Tracks.group_count": "MaxSim.Optimum",
+  "MaxSim.Tracks.value_high": "MaxSim.Optimum",
+  "MaxSim.Tracks.enclose": "MaxSim.Optimum",
+  "MaxSim.Tracks.optimal": "MaxSim.Optimum",
+  "MaxSim.Four.number_rows": "MaxSim.Order",
+  "MaxSim.Four.number_cols": "MaxSim.Order",
+  "MaxSim.Four.label_inj": "MaxSim.Order",
+  "MaxSim.Four.order_inj": "MaxSim.Order",
+  "MaxSim.Four.consecutive": "MaxSim.Order",
+  "MaxSim.Four.num_lt": "MaxSim.Order",
+  "MaxSim.Four.sep": "MaxSim.Order",
+  "MaxSim.Four.query_packet": "MaxSim.Packets",
+  "MaxSim.Four.point_packet": "MaxSim.Packets",
+  "MaxSim.Four.price_int": "MaxSim.Packets",
+  "MaxSim.Four.rival_packet": "MaxSim.Packets",
+  "MaxSim.Model.needed_iff": "MaxSim.Pivot",
+  "MaxSim.Model.prefix_mono": "MaxSim.Pivot",
+  "MaxSim.Reads.price": "MaxSim.Prices",
+  "MaxSim.Reads.five_price": "MaxSim.Prices",
+  "MaxSim.Reads.four_price": "MaxSim.Prices",
+  "MaxSim.Model.promised_matching": "MaxSim.Promise",
+  "MaxSim.Model.screen_keep": "MaxSim.Promise",
+  "MaxSim.Radical.compare_roots": "MaxSim.Radical",
+  "MaxSim.Radical.sum_value": "MaxSim.Radical",
+  "MaxSim.Radical.edge_iff": "MaxSim.Radical",
+  "MaxSim.Radical.coord_size": "MaxSim.Radical",
+  "MaxSim.Radical.expand": "MaxSim.Radical",
+  "MaxSim.Ranking.exact_batch": "MaxSim.Ranking",
+  "MaxSim.Ranking.least_iff": "MaxSim.Ranking",
+  "MaxSim.Ranking.floors_exist": "MaxSim.Ranking",
+  "MaxSim.Reads.Strategy.transcript": "MaxSim.Reads",
+  "MaxSim.Reads.charge": "MaxSim.Reads",
+  "MaxSim.Reads.lower": "MaxSim.Reads",
+  "MaxSim.Reads.cost_iff": "MaxSim.Reads",
+  "MaxSim.Frame.complete": "MaxSim.Realize",
+  "MaxSim.Frame.sound": "MaxSim.Realize",
+  "MaxSim.Frame.reset": "MaxSim.Realize",
+  "MaxSim.SAT.decision": "MaxSim.Reduction",
+  "MaxSim.SAT.active_iff": "MaxSim.Reduction",
+  "MaxSim.SAT.kills": "MaxSim.Reduction",
+  "MaxSim.SAT.mustRead": "MaxSim.Reduction",
+  "MaxSim.Model.relaxed_screen": "MaxSim.Relax",
+  "MaxSim.Model.penalty_lower": "MaxSim.Relax",
+  "MaxSim.marginal": "MaxSim.Relax",
+  "MaxSim.Four.periodic": "MaxSim.Ring",
+  "MaxSim.Four.join_cycles": "MaxSim.Ring",
+  "MaxSim.Four.enum_mem": "MaxSim.Ring",
+  "MaxSim.Four.enum_nodup": "MaxSim.Ring",
+  "MaxSim.Tracks.balance": "MaxSim.Rival",
+  "MaxSim.Tracks.norm_rival": "MaxSim.Rival",
+  "MaxSim.Tracks.score_rival": "MaxSim.Rival",
+  "MaxSim.Tracks.all_needed": "MaxSim.Rival",
+  "MaxSim.Tracks.necessary": "MaxSim.Rival",
+  "MaxSim.Tracks.prefix_sat": "MaxSim.Rival",
+  "MaxSim.Four.actual": "MaxSim.Screen",
+  "MaxSim.Four.opening": "MaxSim.Screen",
+  "MaxSim.Four.screen": "MaxSim.Screen",
+  "MaxSim.Model.winner_edge": "MaxSim.Setup",
+  "MaxSim.Shape.smooth_iff": "MaxSim.Shape",
+  "MaxSim.Shape.strict_iff": "MaxSim.Shape",
+  "MaxSim.Frame.query_norm": "MaxSim.Six",
+  "MaxSim.Frame.mixed": "MaxSim.Six",
+  "MaxSim.Frame.inside": "MaxSim.Six",
+  "MaxSim.Frame.outside": "MaxSim.Six",
+  "MaxSim.Four.interpolate_score": "MaxSim.Slide",
+  "MaxSim.Four.attained_list": "MaxSim.Slide",
+  "MaxSim.Four.fraction_ok": "MaxSim.Slide",
+  "MaxSim.Four.tie_world": "MaxSim.Slide",
+  "MaxSim.Four.list_margins": "MaxSim.Slide",
+  "MaxSim.Four.illegal_loss": "MaxSim.Slide",
+  "MaxSim.Four.separated": "MaxSim.Spacing",
+  "MaxSim.Four.scales": "MaxSim.Spacing",
+  "MaxSim.Four.g_closed": "MaxSim.Spacing",
+  "MaxSim.Four.strong_hit": "MaxSim.Strong",
+  "MaxSim.Four.strong_agree": "MaxSim.Strong",
+  "MaxSim.Four.extension": "MaxSim.Strong",
+  "MaxSim.Four.unique_strong": "MaxSim.Strong",
+  "MaxSim.Four.decisive": "MaxSim.Strong",
+  "MaxSim.Four.no_sharp": "MaxSim.Strong",
+  "MaxSim.Four.reset_sharp": "MaxSim.Strong",
+  "MaxSim.Four.point_norm": "MaxSim.Tangents",
+  "MaxSim.Four.interpolation": "MaxSim.Tangents",
+  "MaxSim.Four.deficit": "MaxSim.Tangents",
+  "MaxSim.Tracks.loc_inj": "MaxSim.Tracks",
+  "MaxSim.Tracks.pair_structure": "MaxSim.Tracks",
+  "MaxSim.Tracks.pair_graph": "MaxSim.Tracks",
+  "MaxSim.Tracks.circle_off": "MaxSim.Tracks",
+  "MaxSim.Model.two_slots": "MaxSim.Two",
+  "MaxSim.Model.active_assignment_iff": "MaxSim.Two",
+  "MaxSim.Model.value_decomposition": "MaxSim.Two"
+ },
+ "decls": [
+  "MaxSim.Cubic.Strategy",
+  "MaxSim.Cubic.Strategy.answer",
+  "MaxSim.Cubic.Strategy.looks",
+  "MaxSim.Cubic.Strategy.steps",
+  "MaxSim.Cubic.Strategy.transcript",
+  "MaxSim.Cubic.Strategy.distinct_le",
+  "MaxSim.Cubic.Strategy.readList",
+  "MaxSim.Cubic.Strategy.read_correct",
+  "MaxSim.Cubic.Strategy.read_steps",
+  "MaxSim.Cubic.wins",
+  "MaxSim.Cubic.alwaysCorrect",
+  "MaxSim.Cubic.within",
+  "MaxSim.Cubic.resetAt",
+  "MaxSim.Cubic.resetAt_valid",
+  "MaxSim.Cubic.distinguishing",
+  "MaxSim.Cubic.every_winning_path",
+  "MaxSim.Cubic.depth",
+  "MaxSim.Cubic.error",
+  "MaxSim.Cubic.probed",
+  "MaxSim.Cubic.charge_error",
+  "MaxSim.Cubic.randomized",
+  "MaxSim.Cubic.randomized_upper",
+  "MaxSim.Tracks.lane_unique",
+  "MaxSim.Tracks.crossed",
+  "MaxSim.Tracks.cost",
+  "MaxSim.Tracks.same_norm",
+  "MaxSim.Tracks.onto_anchor",
+  "MaxSim.Tracks.fibre_cost",
+  "MaxSim.Four.Space",
+  "MaxSim.Four.mk",
+  "MaxSim.Four.dot",
+  "MaxSim.Four.vector",
+  "MaxSim.Four.pole",
+  "MaxSim.Four.cosine",
+  "MaxSim.Four.sine",
+  "MaxSim.Four.arc",
+  "MaxSim.Four.posden",
+  "MaxSim.Four.pyth",
+  "MaxSim.Four.length",
+  "MaxSim.Four.pole_length",
+  "MaxSim.Four.arc_length",
+  "MaxSim.Four.proj",
+  "MaxSim.Four.cosine_deficit",
+  "MaxSim.Four.cosine_range",
+  "MaxSim.Four.acute",
+  "MaxSim.Four.mixed",
+  "MaxSim.Body",
+  "MaxSim.Body.translate",
+  "MaxSim.Body.translated",
+  "MaxSim.Body.exists_top",
+  "MaxSim.Body.top",
+  "MaxSim.Body.high",
+  "MaxSim.Body.top_mem",
+  "MaxSim.Body.bound",
+  "MaxSim.Body.high_eq",
+  "MaxSim.Body.translate_high",
+  "MaxSim.Body.interior_above",
+  "MaxSim.Body.step",
+  "MaxSim.Body.smooth",
+  "MaxSim.Body.smooth_translate",
+  "MaxSim.Body.transfer",
+  "MaxSim.Body.pair",
+  "MaxSim.Body.pair_score",
+  "MaxSim.Body.common_face",
+  "MaxSim.Body.corner",
+  "MaxSim.Body.sharp",
+  "MaxSim.Body.normal_ray",
+  "MaxSim.Branch.excess",
+  "MaxSim.Branch.small",
+  "MaxSim.Branch.trials",
+  "MaxSim.Branch.number",
+  "MaxSim.Branch.Mark",
+  "MaxSim.Branch.fixed",
+  "MaxSim.Branch.fill",
+  "MaxSim.Branch.matching",
+  "MaxSim.Branch.at_most_one",
+  "MaxSim.Branch.reconstruct",
+  "MaxSim.Branch.mark",
+  "MaxSim.Branch.edges",
+  "MaxSim.Branch.entry",
+  "MaxSim.Branch.fill_eq",
+  "MaxSim.Branch.encode",
+  "MaxSim.Branch.weight",
+  "MaxSim.Branch.recover_weight",
+  "MaxSim.Branch.assignment_iff",
+  "MaxSim.Model.weightedBid",
+  "MaxSim.Model.adequate",
+  "MaxSim.Model.amounts",
+  "MaxSim.Model.prefix_matching",
+  "MaxSim.Four.base",
+  "MaxSim.Four.singleLoss",
+  "MaxSim.Four.control",
+  "MaxSim.Four.nominal",
+  "MaxSim.Four.ideal",
+  "MaxSim.Four.drift",
+  "MaxSim.Four.axis",
+  "MaxSim.Four.rival",
+  "MaxSim.Four.threshold",
+  "MaxSim.Four.rival_score",
+  "MaxSim.Four.drift_bounds",
+  "MaxSim.Four.err_bounds",
+  "MaxSim.Four.axis_bounds",
+  "MaxSim.Four.rival_norm",
+  "MaxSim.Four.budget",
+  "MaxSim.SAT.CNF",
+  "MaxSim.SAT.satisfiable",
+  "MaxSim.SAT.Col",
+  "MaxSim.SAT.Row",
+  "MaxSim.SAT.next",
+  "MaxSim.SAT.neg",
+  "MaxSim.SAT.pos",
+  "MaxSim.SAT.sign",
+  "MaxSim.SAT.left",
+  "MaxSim.SAT.right",
+  "MaxSim.SAT.occurs",
+  "MaxSim.SAT.hit",
+  "MaxSim.SAT.cover",
+  "MaxSim.SAT.occ_unique",
+  "MaxSim.SAT.prev",
+  "MaxSim.SAT.next_inj",
+  "MaxSim.SAT.cycle_const",
+  "MaxSim.SAT.hit_neg",
+  "MaxSim.SAT.hit_pos",
+  "MaxSim.SAT.hit_orig",
+  "MaxSim.SAT.encode",
+  "MaxSim.SAT.decode",
+  "MaxSim.SAT.covered_iff",
+  "MaxSim.SAT.has_row",
+  "MaxSim.SAT.entries",
+  "MaxSim.SAT.entries_iff",
+  "MaxSim.SAT.degree_three",
+  "MaxSim.SAT.count",
+  "MaxSim.SAT.code",
+  "MaxSim.SAT.card_row",
+  "MaxSim.SAT.count_ge",
+  "MaxSim.SAT.slot_lt",
+  "MaxSim.SAT.code_lt",
+  "MaxSim.SAT.code_inj",
+  "MaxSim.SAT.consecutive",
+  "MaxSim.Caps.Describes",
+  "MaxSim.Caps.attained",
+  "MaxSim.Caps.blend",
+  "MaxSim.Caps.ball_zero",
+  "MaxSim.Caps.cut",
+  "MaxSim.Caps.nonempty_cut",
+  "MaxSim.Caps.full_eq",
+  "MaxSim.Caps.height",
+  "MaxSim.Caps.perp",
+  "MaxSim.Caps.sidePay",
+  "MaxSim.Caps.orth",
+  "MaxSim.Caps.pyth",
+  "MaxSim.Caps.face",
+  "MaxSim.Caps.slice",
+  "MaxSim.Caps.normal",
+  "MaxSim.Caps.offset",
+  "MaxSim.Caps.norm_normal",
+  "MaxSim.Caps.coordinate",
+  "MaxSim.Caps.allow",
+  "MaxSim.Caps.possible",
+  "MaxSim.Caps.can_iff",
+  "MaxSim.Caps.amount",
+  "MaxSim.Caps.exactAt",
+  "MaxSim.Caps.translate",
+  "MaxSim.Caps.formula",
+  "MaxSim.Four.Pos",
+  "MaxSim.Four.ix",
+  "MaxSim.Four.ix_inj",
+  "MaxSim.Four.lit",
+  "MaxSim.Four.clash",
+  "MaxSim.Four.clashDec",
+  "MaxSim.Four.Edge",
+  "MaxSim.Four.free",
+  "MaxSim.Four.full",
+  "MaxSim.Four.unique",
+  "MaxSim.Four.from_choices",
+  "MaxSim.Four.choices",
+  "MaxSim.Tracks.W",
+  "MaxSim.Tracks.mk5",
+  "MaxSim.Tracks.dot5",
+  "MaxSim.Tracks.swap",
+  "MaxSim.Tracks.polar",
+  "MaxSim.Tracks.polar_norm",
+  "MaxSim.Tracks.opposite",
+  "MaxSim.Tracks.pole",
+  "MaxSim.Tracks.pole_norm",
+  "MaxSim.Tracks.pole_proj",
+  "MaxSim.Tracks.centre5",
+  "MaxSim.Tracks.centre5_norm",
+  "MaxSim.Tracks.same_lane",
+  "MaxSim.Tracks.other_lane",
+  "MaxSim.Tracks.size",
+  "MaxSim.Tracks.eta",
+  "MaxSim.Tracks.north",
+  "MaxSim.Tracks.width",
+  "MaxSim.Tracks.top",
+  "MaxSim.Tracks.loss",
+  "MaxSim.Tracks.threshold",
+  "MaxSim.Tracks.eta_bounds",
+  "MaxSim.Tracks.width_bounds",
+  "MaxSim.Tracks.wpos",
+  "MaxSim.Tracks.north_exact",
+  "MaxSim.Tracks.north_bound",
+  "MaxSim.Tracks.hemisphere",
+  "MaxSim.Tracks.loss_bounds",
+  "MaxSim.Tracks.loss_scale",
+  "MaxSim.Tracks.numeric_gap",
+  "MaxSim.Model.arm",
+  "MaxSim.Model.bid",
+  "MaxSim.Model.attained",
+  "MaxSim.Model.possibleAll",
+  "MaxSim.Model.capped",
+  "MaxSim.Model.ceiling",
+  "MaxSim.Model.present",
+  "MaxSim.Model.pay",
+  "MaxSim.Model.cut_plan",
+  "MaxSim.Model.test_iff",
+  "MaxSim.Four.two",
+  "MaxSim.Four.two_ok",
+  "MaxSim.Four.yes",
+  "MaxSim.Four.wins",
+  "MaxSim.Four.near",
+  "MaxSim.Four.compatible",
+  "MaxSim.Four.induced",
+  "MaxSim.Four.needed",
+  "MaxSim.Four.reset",
+  "MaxSim.Four.no",
+  "MaxSim.Cubic.C",
+  "MaxSim.Cubic.R",
+  "MaxSim.Cubic.shade",
+  "MaxSim.Cubic.filler",
+  "MaxSim.Cubic.hit3",
+  "MaxSim.Cubic.solves",
+  "MaxSim.Cubic.sat_iff",
+  "MaxSim.Cubic.number",
+  "MaxSim.Cubic.card_r",
+  "MaxSim.Cubic.card_c",
+  "MaxSim.Cubic.base_lt",
+  "MaxSim.Cubic.valid",
+  "MaxSim.Cubic.base_inj",
+  "MaxSim.Cubic.inj",
+  "MaxSim.Cubic.seam",
+  "MaxSim.Cubic.seam_none",
+  "MaxSim.Cubic.line_pair",
+  "MaxSim.Cubic.seam_pair",
+  "MaxSim.Cubic.third",
+  "MaxSim.Cubic.gadget",
+  "MaxSim.Cubic.raw_link",
+  "MaxSim.Cubic.link3",
+  "MaxSim.Cubic.has_link",
+  "MaxSim.Cubic.geometric",
+  "MaxSim.Cubic.paint",
+  "MaxSim.Cubic.anchor",
+  "MaxSim.Cubic.resolve",
+  "MaxSim.Cubic.resolves",
+  "MaxSim.Cubic.anchored",
+  "MaxSim.Cubic.three",
+  "MaxSim.Cubic.columns",
+  "MaxSim.Cubic.columns_iff",
+  "MaxSim.Cubic.thin_rows",
+  "MaxSim.Cubic.cubic_decision",
+  "MaxSim.Cubic.cubic_kills",
+  "MaxSim.Cubic.pivotal",
+  "MaxSim.Frame",
+  "MaxSim.Frame.link",
+  "MaxSim.Frame.step",
+  "MaxSim.Frame.node",
+  "MaxSim.Frame.eps",
+  "MaxSim.Frame.gap",
+  "MaxSim.Frame.barrier",
+  "MaxSim.Frame.step_bounds",
+  "MaxSim.Frame.node_bounds",
+  "MaxSim.Frame.order",
+  "MaxSim.Frame.apart",
+  "MaxSim.Frame.side",
+  "MaxSim.Frame.quartic",
+  "MaxSim.Frame.eval",
+  "MaxSim.Frame.zero",
+  "MaxSim.Frame.off",
+  "MaxSim.Frame.eps_small",
+  "MaxSim.Frame.gap_bounds",
+  "MaxSim.Frame.gap_scale",
+  "MaxSim.Frame.eps_node",
+  "MaxSim.Four.row_degree",
+  "MaxSim.Four.column_degree",
+  "MaxSim.Frame.mag",
+  "MaxSim.Frame.auxSq",
+  "MaxSim.Frame.qDen",
+  "MaxSim.Frame.qNum",
+  "MaxSim.Frame.cDen",
+  "MaxSim.Frame.cNum",
+  "MaxSim.Frame.sizeBound",
+  "MaxSim.Frame.decoded",
+  "MaxSim.Frame.qDen_bounds",
+  "MaxSim.Frame.cDen_bounds",
+  "MaxSim.Frame.decoded_size",
+  "MaxSim.Frame.scaled_node",
+  "MaxSim.Frame.mag_pos",
+  "MaxSim.Frame.bend_scale",
+  "MaxSim.Frame.gamma_scale",
+  "MaxSim.Frame.tail_scale",
+  "MaxSim.Frame.q_decode",
+  "MaxSim.Frame.c_decode",
+  "MaxSim.Frame.gap_exact",
+  "MaxSim.Frame.barrier_exact",
+  "MaxSim.Frame.height",
+  "MaxSim.Frame.query_bits",
+  "MaxSim.Frame.centre_bits",
+  "MaxSim.Frame.opp",
+  "MaxSim.Frame.target",
+  "MaxSim.Frame.opp_decode",
+  "MaxSim.Frame.barrier_bounds",
+  "MaxSim.Frame.opp_norm",
+  "MaxSim.Frame.opp_bits",
+  "MaxSim.Frame.opp_score",
+  "MaxSim.Frame.target_bounds",
+  "MaxSim.Cubic.Packet",
+  "MaxSim.Cubic.Packet.correct",
+  "MaxSim.Cubic.rows",
+  "MaxSim.Cubic.queryPacket",
+  "MaxSim.Cubic.roots",
+  "MaxSim.Cubic.centrePacket",
+  "MaxSim.Cubic.rivalPacket",
+  "MaxSim.Cubic.roots_eq",
+  "MaxSim.Cubic.packet_of_le",
+  "MaxSim.Cubic.query_correct",
+  "MaxSim.Cubic.centre_correct",
+  "MaxSim.Cubic.rival_correct",
+  "MaxSim.Tracks.centre",
+  "MaxSim.Tracks.Q",
+  "MaxSim.Tracks.instance5",
+  "MaxSim.Tracks.norm_q",
+  "MaxSim.Tracks.norm_c",
+  "MaxSim.Tracks.geom",
+  "MaxSim.Tracks.upper_hit",
+  "MaxSim.Tracks.upper_miss",
+  "MaxSim.Tracks.row_max",
+  "MaxSim.Tracks.hi_total",
+  "MaxSim.Tracks.screen",
+  "MaxSim.Tracks.degree",
+  "MaxSim.Tracks.degree_row",
+  "MaxSim.Tracks.near_pole",
+  "MaxSim.Tracks.incompatible",
+  "MaxSim.Tracks.yes",
+  "MaxSim.Tracks.near",
+  "MaxSim.Tracks.monochrome",
+  "MaxSim.Tracks.implies_sat",
+  "MaxSim.Tracks.no",
+  "MaxSim.Tracks.reset",
+  "MaxSim.Tracks.Packet5",
+  "MaxSim.Tracks.dimRows",
+  "MaxSim.Tracks.place",
+  "MaxSim.Tracks.scale",
+  "MaxSim.Tracks.box",
+  "MaxSim.Tracks.slot",
+  "MaxSim.Tracks.emitQ",
+  "MaxSim.Tracks.pointPacket",
+  "MaxSim.Tracks.emitC",
+  "MaxSim.Tracks.emitR",
+  "MaxSim.Tracks.correct",
+  "MaxSim.Tracks.cert",
+  "MaxSim.Tracks.row_count",
+  "MaxSim.Tracks.rows_pos",
+  "MaxSim.Tracks.mag_ge",
+  "MaxSim.Tracks.place_pos",
+  "MaxSim.Tracks.place_bound",
+  "MaxSim.Tracks.q_limit",
+  "MaxSim.Tracks.c_limit",
+  "MaxSim.Tracks.r_limit",
+  "MaxSim.Tracks.north_int",
+  "MaxSim.Tracks.width_int",
+  "MaxSim.Tracks.grid_int",
+  "MaxSim.Tracks.trig_int",
+  "MaxSim.Tracks.config_int",
+  "MaxSim.Tracks.packet_query",
+  "MaxSim.Tracks.packet_point",
+  "MaxSim.Tracks.packet_centre",
+  "MaxSim.Tracks.rival_integer",
+  "MaxSim.Tracks.packet_rival",
+  "MaxSim.Tracks.five_reduction",
+  "MaxSim.Tracks.atSign",
+  "MaxSim.Tracks.world",
+  "MaxSim.Tracks.allowed",
+  "MaxSim.Tracks.sign_project",
+  "MaxSim.Tracks.correct_dir",
+  "MaxSim.Tracks.upper_dir",
+  "MaxSim.Tracks.low_dir",
+  "MaxSim.Tracks.at_most",
+  "MaxSim.Tracks.world_score",
+  "MaxSim.Tracks.peak",
+  "MaxSim.Tracks.illegal",
+  "MaxSim.Tracks.discrete",
+  "MaxSim.Tracks.discreteUpper",
+  "MaxSim.Tracks.discreteTop",
+  "MaxSim.Tracks.discreteEdge",
+  "MaxSim.Tracks.endpoint",
+  "MaxSim.Tracks.list_top",
+  "MaxSim.Tracks.list_screen",
+  "MaxSim.Tracks.assignment_perm",
+  "MaxSim.Tracks.resolve_inj",
+  "MaxSim.Tracks.perturb",
+  "MaxSim.Tracks.tieScale",
+  "MaxSim.Tracks.scale_ok",
+  "MaxSim.Tracks.exact_tie",
+  "MaxSim.Four.inputQ",
+  "MaxSim.Four.inputC",
+  "MaxSim.Four.inputY",
+  "MaxSim.Four.height_query",
+  "MaxSim.Four.height_center",
+  "MaxSim.Four.height_rival",
+  "MaxSim.Four.four_reduction",
+  "MaxSim.Four.Col",
+  "MaxSim.Four.Plus",
+  "MaxSim.Four.Minus",
+  "MaxSim.Four.Row",
+  "MaxSim.Four.colEq",
+  "MaxSim.Four.term",
+  "MaxSim.Four.mark",
+  "MaxSim.Four.aux",
+  "MaxSim.Four.endpoint",
+  "MaxSim.Four.positive",
+  "MaxSim.Four.negative",
+  "MaxSim.Four.members",
+  "MaxSim.Four.sign",
+  "MaxSim.Four.legal",
+  "MaxSim.Four.rows",
+  "MaxSim.Four.Rules",
+  "MaxSim.Four.legal_iff",
+  "MaxSim.Frame.link_strong",
+  "MaxSim.Frame.off_strong",
+  "MaxSim.Frame.target_edge",
+  "MaxSim.Frame.reset_actual",
+  "MaxSim.Cubic.target_incidence",
+  "MaxSim.Cubic.target_degree",
+  "MaxSim.Cubic.target_rows",
+  "MaxSim.Cubic.target_yes",
+  "MaxSim.Cubic.target_no",
+  "MaxSim.Cubic.determines",
+  "MaxSim.Cubic.all_or_nothing",
+  "MaxSim.Cubic.delta",
+  "MaxSim.Cubic.delta_eq",
+  "MaxSim.Cubic.reduction",
+  "MaxSim.Four.mid",
+  "MaxSim.Four.rim",
+  "MaxSim.Four.duo",
+  "MaxSim.Four.single",
+  "MaxSim.Four.minus_link",
+  "MaxSim.Four.plus_link",
+  "MaxSim.Four.shifts",
+  "MaxSim.Four.list_bound",
+  "MaxSim.Four.listed",
+  "MaxSim.Four.inputList",
+  "MaxSim.Four.height_list",
+  "MaxSim.Four.choice",
+  "MaxSim.Four.binUpper",
+  "MaxSim.Four.binBest",
+  "MaxSim.Four.binEdge",
+  "MaxSim.Four.sign_hit",
+  "MaxSim.Four.opposite",
+  "MaxSim.Four.adjusted",
+  "MaxSim.Four.best_adjusted",
+  "MaxSim.Four.same_screen",
+  "MaxSim.Four.binary_necessary",
+  "MaxSim.Four.flip_loses",
+  "MaxSim.Four.chosen",
+  "MaxSim.Four.Rules.read",
+  "MaxSim.Four.Rules.other",
+  "MaxSim.Four.Rules.avoid_all",
+  "MaxSim.Four.Rules.forced",
+  "MaxSim.Four.Rules.sat",
+  "MaxSim.Four.Rules.one",
+  "MaxSim.Four.assign",
+  "MaxSim.Four.existence",
+  "MaxSim.Four.Rules.pad_op",
+  "MaxSim.Four.isolated",
+  "MaxSim.Tracks.valueYes",
+  "MaxSim.Tracks.group_count",
+  "MaxSim.Tracks.value_high",
+  "MaxSim.Tracks.enclose",
+  "MaxSim.Tracks.optimal",
+  "MaxSim.Four.place",
+  "MaxSim.Four.decode",
+  "MaxSim.Four.place_ok",
+  "MaxSim.Four.number_rows",
+  "MaxSim.Four.number_cols",
+  "MaxSim.Four.prior",
+  "MaxSim.Four.label",
+  "MaxSim.Four.label_strict",
+  "MaxSim.Four.label_inj",
+  "MaxSim.Four.label_lt",
+  "MaxSim.Four.order",
+  "MaxSim.Four.order_inj",
+  "MaxSim.Four.order_lt",
+  "MaxSim.Four.consecutive",
+  "MaxSim.Four.num",
+  "MaxSim.Four.num_lt",
+  "MaxSim.Four.sep",
+  "MaxSim.Four.Packet",
+  "MaxSim.Four.scale",
+  "MaxSim.Four.width",
+  "MaxSim.Four.bound",
+  "MaxSim.Four.emitQ",
+  "MaxSim.Four.emitC",
+  "MaxSim.Four.emitY",
+  "MaxSim.Four.Represents",
+  "MaxSim.Four.verified",
+  "MaxSim.Four.wide",
+  "MaxSim.Four.q_bound",
+  "MaxSim.Four.c_bound",
+  "MaxSim.Four.y_bound",
+  "MaxSim.Four.scale_inv",
+  "MaxSim.Four.grid_div",
+  "MaxSim.Four.trig",
+  "MaxSim.Four.query_packet",
+  "MaxSim.Four.offsets",
+  "MaxSim.Four.point_packet",
+  "MaxSim.Four.squares",
+  "MaxSim.Four.price",
+  "MaxSim.Four.price_int",
+  "MaxSim.Four.rival_packet",
+  "MaxSim.Model.needed",
+  "MaxSim.Model.room",
+  "MaxSim.Model.needed_room",
+  "MaxSim.Model.vary",
+  "MaxSim.Model.interior",
+  "MaxSim.Model.shift",
+  "MaxSim.Model.room_needed",
+  "MaxSim.Model.aligned",
+  "MaxSim.Model.transfer",
+  "MaxSim.Model.prefixTest",
+  "MaxSim.Model.prefix_mono",
+  "MaxSim.Model.choose_other",
+  "MaxSim.Model.move_fibres",
+  "MaxSim.Model.needed_iff",
+  "MaxSim.Reads.Accept",
+  "MaxSim.Reads.Binary",
+  "MaxSim.Reads.price",
+  "MaxSim.Reads.five_price",
+  "MaxSim.Reads.four_price",
+  "MaxSim.Model.eitherSide",
+  "MaxSim.Model.filterScore",
+  "MaxSim.Model.screen",
+  "MaxSim.Model.screen_sub",
+  "MaxSim.Model.screen_keep",
+  "MaxSim.Model.rounded_threshold",
+  "MaxSim.Model.rounded_offers",
+  "MaxSim.Model.promised_matching",
+  "MaxSim.Radical.part",
+  "MaxSim.Radical.digit",
+  "MaxSim.Radical.expand",
+  "MaxSim.Radical.Aux",
+  "MaxSim.Radical.Space",
+  "MaxSim.Radical.code",
+  "MaxSim.Radical.energy",
+  "MaxSim.Radical.P",
+  "MaxSim.Radical.W",
+  "MaxSim.Radical.pp",
+  "MaxSim.Radical.ww",
+  "MaxSim.Radical.pw",
+  "MaxSim.Radical.q",
+  "MaxSim.Radical.unit",
+  "MaxSim.Radical.amp",
+  "MaxSim.Radical.base",
+  "MaxSim.Radical.radius",
+  "MaxSim.Radical.problem",
+  "MaxSim.Radical.base_eq",
+  "MaxSim.Radical.Y",
+  "MaxSim.Radical.point_score",
+  "MaxSim.Radical.bound",
+  "MaxSim.Radical.rival_score",
+  "MaxSim.Radical.base_pos",
+  "MaxSim.Radical.rpos",
+  "MaxSim.Radical.budget",
+  "MaxSim.Radical.upper_eq",
+  "MaxSim.Radical.hi_eq",
+  "MaxSim.Radical.edge_iff",
+  "MaxSim.Radical.fibre_eq",
+  "MaxSim.Radical.deg_two",
+  "MaxSim.Radical.pqnorm",
+  "MaxSim.Radical.sum_value",
+  "MaxSim.Radical.centre_norm",
+  "MaxSim.Radical.rival_norm",
+  "MaxSim.Radical.compare_roots",
+  "MaxSim.Radical.coord_size",
+  "MaxSim.Ranking.key",
+  "MaxSim.Ranking.key_mono",
+  "MaxSim.Ranking.higher",
+  "MaxSim.Ranking.higher_iff",
+  "MaxSim.Ranking.pass",
+  "MaxSim.Ranking.pass_mono",
+  "MaxSim.Ranking.output",
+  "MaxSim.Ranking.output_some",
+  "MaxSim.Ranking.dominates",
+  "MaxSim.Ranking.keep",
+  "MaxSim.Ranking.stable",
+  "MaxSim.Model.minimum",
+  "MaxSim.Model.agree_on_needed",
+  "MaxSim.Ranking.floors",
+  "MaxSim.Ranking.floors_exist",
+  "MaxSim.Ranking.scores",
+  "MaxSim.Ranking.sufficient",
+  "MaxSim.Ranking.required",
+  "MaxSim.Ranking.suff_of_need",
+  "MaxSim.Ranking.need_of_suff",
+  "MaxSim.Ranking.least_iff",
+  "MaxSim.Ranking.exact_batch",
+  "MaxSim.Reads.Strategy",
+  "MaxSim.Reads.Strategy.answer",
+  "MaxSim.Reads.Strategy.looks",
+  "MaxSim.Reads.Strategy.steps",
+  "MaxSim.Reads.Strategy.transcript",
+  "MaxSim.Reads.Strategy.distinct_le",
+  "MaxSim.Reads.Strategy.readList",
+  "MaxSim.Reads.Strategy.read_correct",
+  "MaxSim.Reads.Strategy.read_steps",
+  "MaxSim.Reads.error",
+  "MaxSim.Reads.probed",
+  "MaxSim.Reads.charge",
+  "MaxSim.Reads.Sensitive",
+  "MaxSim.Reads.Within",
+  "MaxSim.Reads.lower",
+  "MaxSim.Reads.cost_iff",
+  "MaxSim.Frame.colourable",
+  "MaxSim.Frame.anchors",
+  "MaxSim.Frame.high_cap",
+  "MaxSim.Frame.hi_total",
+  "MaxSim.Frame.edge_exact",
+  "MaxSim.Frame.complete",
+  "MaxSim.Frame.each_high",
+  "MaxSim.Frame.close_row",
+  "MaxSim.Frame.compatible",
+  "MaxSim.Frame.sound",
+  "MaxSim.Frame.win_iff",
+  "MaxSim.Frame.reset",
+  "MaxSim.Frame.idPivot",
+  "MaxSim.Frame.id_iff",
+  "MaxSim.Frame.needed_iff",
+  "MaxSim.SAT.original?",
+  "MaxSim.SAT.orig_iff",
+  "MaxSim.SAT.median",
+  "MaxSim.SAT.finalRoot",
+  "MaxSim.SAT.data",
+  "MaxSim.SAT.data_link",
+  "MaxSim.SAT.data_paint",
+  "MaxSim.SAT.data_anchor",
+  "MaxSim.SAT.active_iff",
+  "MaxSim.SAT.degree",
+  "MaxSim.SAT.decision",
+  "MaxSim.SAT.robust_yes",
+  "MaxSim.SAT.robust_no",
+  "MaxSim.SAT.kills",
+  "MaxSim.SAT.pivotal",
+  "MaxSim.SAT.mustRead",
+  "MaxSim.rad",
+  "MaxSim.penalty",
+  "MaxSim.cap_concave",
+  "MaxSim.marginal",
+  "MaxSim.Model.correlation",
+  "MaxSim.Model.rad_upper",
+  "MaxSim.Model.valid_rad",
+  "MaxSim.Model.penalty_lower",
+  "MaxSim.Model.relaxed",
+  "MaxSim.Model.relaxed_screen",
+  "MaxSim.Four.periodic",
+  "MaxSim.Four.enumOrder",
+  "MaxSim.Four.enumAll",
+  "MaxSim.Four.enum_nodup",
+  "MaxSim.Four.enum_mem",
+  "MaxSim.Four.splice",
+  "MaxSim.Four.join_cycles",
+  "MaxSim.Four.Cycle",
+  "MaxSim.Four.cycles",
+  "MaxSim.Four.Port",
+  "MaxSim.Four.Block",
+  "MaxSim.Four.Ends",
+  "MaxSim.Four.owner",
+  "MaxSim.Four.Wiring",
+  "MaxSim.Four.wire",
+  "MaxSim.Tracks.surplus",
+  "MaxSim.Tracks.balance",
+  "MaxSim.Tracks.length",
+  "MaxSim.Tracks.opponent",
+  "MaxSim.Tracks.sur_pos",
+  "MaxSim.Tracks.north_pos",
+  "MaxSim.Tracks.score_rival",
+  "MaxSim.Tracks.gap_pos",
+  "MaxSim.Tracks.small_shift",
+  "MaxSim.Tracks.surplus_balance",
+  "MaxSim.Tracks.length_le",
+  "MaxSim.Tracks.norm_rival",
+  "MaxSim.Tracks.knows",
+  "MaxSim.Tracks.all_needed",
+  "MaxSim.Tracks.necessary",
+  "MaxSim.Tracks.prefix_sat",
+  "MaxSim.Four.param",
+  "MaxSim.Four.inside",
+  "MaxSim.Four.query",
+  "MaxSim.Four.center",
+  "MaxSim.Four.model",
+  "MaxSim.Four.cutoff",
+  "MaxSim.Four.unit",
+  "MaxSim.Four.score_rival",
+  "MaxSim.Four.size_pos",
+  "MaxSim.Four.center_bound",
+  "MaxSim.Four.opening",
+  "MaxSim.Four.actual",
+  "MaxSim.Four.best",
+  "MaxSim.Four.total",
+  "MaxSim.Four.screen",
+  "MaxSim.Model",
+  "MaxSim.Model.feasible",
+  "MaxSim.Model.upper",
+  "MaxSim.Model.row",
+  "MaxSim.Model.rowHi",
+  "MaxSim.Model.le_row",
+  "MaxSim.Model.le_high",
+  "MaxSim.Model.row_winner",
+  "MaxSim.Model.inner_cap",
+  "MaxSim.Model.le_upper",
+  "MaxSim.Model.row_le_hi",
+  "MaxSim.Model.score",
+  "MaxSim.Model.totalHi",
+  "MaxSim.Model.edge",
+  "MaxSim.Model.winner_edge",
+  "MaxSim.tip",
+  "MaxSim.tip_in",
+  "MaxSim.tip_eq",
+  "MaxSim.Body.interior_strict",
+  "MaxSim.Shape",
+  "MaxSim.Shape.feasible",
+  "MaxSim.Shape.upper",
+  "MaxSim.Shape.le_upper",
+  "MaxSim.Shape.row",
+  "MaxSim.Shape.score",
+  "MaxSim.Shape.le_row",
+  "MaxSim.Shape.row_winner",
+  "MaxSim.Shape.needed",
+  "MaxSim.Shape.room",
+  "MaxSim.Shape.needed_room",
+  "MaxSim.Shape.vary",
+  "MaxSim.Shape.room_needed",
+  "MaxSim.Shape.prefixTest",
+  "MaxSim.Shape.prefix_mono",
+  "MaxSim.Shape.choose_other",
+  "MaxSim.Shape.move_fibres",
+  "MaxSim.Shape.smooth_iff",
+  "MaxSim.Shape.strict_iff",
+  "MaxSim.Frame.V",
+  "MaxSim.Frame.vec",
+  "MaxSim.Frame.dot",
+  "MaxSim.Frame.sg",
+  "MaxSim.Frame.sg_sq",
+  "MaxSim.Frame.poly",
+  "MaxSim.Frame.bend",
+  "MaxSim.Frame.gamma",
+  "MaxSim.Frame.query",
+  "MaxSim.Frame.direction",
+  "MaxSim.Frame.bend_nonneg",
+  "MaxSim.Frame.bend_le",
+  "MaxSim.Frame.norm_one_of_sq",
+  "MaxSim.Frame.query_norm",
+  "MaxSim.Frame.dir_norm",
+  "MaxSim.Frame.dot_dir",
+  "MaxSim.Frame.b0",
+  "MaxSim.Frame.b1",
+  "MaxSim.Frame.b2",
+  "MaxSim.Frame.b3",
+  "MaxSim.Frame.centre",
+  "MaxSim.Frame.quartic_expansion",
+  "MaxSim.Frame.centre_dot",
+  "MaxSim.Frame.b0_bound",
+  "MaxSim.Frame.centre_norm",
+  "MaxSim.Frame.model",
+  "MaxSim.Frame.unit",
+  "MaxSim.Frame.small_centre",
+  "MaxSim.Frame.dot_formula",
+  "MaxSim.Frame.gamma_bounds",
+  "MaxSim.Frame.close",
+  "MaxSim.Frame.mixed",
+  "MaxSim.Frame.coeff",
+  "MaxSim.Frame.inside",
+  "MaxSim.Frame.outside",
+  "MaxSim.Frame.margin",
+  "MaxSim.Frame.upper_eq",
+  "MaxSim.Frame.cap",
+  "MaxSim.Frame.sum_cap",
+  "MaxSim.Frame.dir_score",
+  "MaxSim.Four.interpolate",
+  "MaxSim.Four.in_ball",
+  "MaxSim.Four.row_projection",
+  "MaxSim.Four.limit_list",
+  "MaxSim.Four.total_list",
+  "MaxSim.Four.sum_cosine",
+  "MaxSim.Four.interpolate_score",
+  "MaxSim.Four.attained_list",
+  "MaxSim.Four.fraction",
+  "MaxSim.Four.fraction_ok",
+  "MaxSim.Four.tie_world",
+  "MaxSim.Four.list_margins",
+  "MaxSim.Four.illegal_loss",
+  "MaxSim.Four.step",
+  "MaxSim.Four.eps",
+  "MaxSim.Four.gap",
+  "MaxSim.Four.grid",
+  "MaxSim.Four.step_range",
+  "MaxSim.Four.eps_range",
+  "MaxSim.Four.g_range",
+  "MaxSim.Four.g_closed",
+  "MaxSim.Four.scales",
+  "MaxSim.Four.node_bounds",
+  "MaxSim.Four.close",
+  "MaxSim.Four.spaced",
+  "MaxSim.Four.apart",
+  "MaxSim.Four.hit",
+  "MaxSim.Four.separated",
+  "MaxSim.Four.strong",
+  "MaxSim.Four.row_cost",
+  "MaxSim.Four.strong_hit",
+  "MaxSim.Four.strong_agree",
+  "MaxSim.Four.extension",
+  "MaxSim.Four.unique_strong",
+  "MaxSim.Four.decisive",
+  "MaxSim.Four.no_sharp",
+  "MaxSim.Four.reset_sharp",
+  "MaxSim.Four.unitSeg",
+  "MaxSim.Four.offset",
+  "MaxSim.Four.slope",
+  "MaxSim.Four.curve",
+  "MaxSim.Four.delta",
+  "MaxSim.Four.make",
+  "MaxSim.Four.point",
+  "MaxSim.Four.projection",
+  "MaxSim.Four.denominator",
+  "MaxSim.Four.coord",
+  "MaxSim.Four.point_norm",
+  "MaxSim.Four.interpolation",
+  "MaxSim.Four.deficit",
+  "MaxSim.Tracks.lane",
+  "MaxSim.Tracks.key",
+  "MaxSim.Tracks.mark",
+  "MaxSim.Tracks.loc",
+  "MaxSim.Tracks.mark_one",
+  "MaxSim.Tracks.loc_lt",
+  "MaxSim.Tracks.back",
+  "MaxSim.Tracks.recover",
+  "MaxSim.Tracks.loc_inj",
+  "MaxSim.Tracks.pair",
+  "MaxSim.Tracks.pair_graph",
+  "MaxSim.Tracks.pair_structure",
+  "MaxSim.Tracks.X",
+  "MaxSim.Tracks.Y",
+  "MaxSim.Tracks.A1",
+  "MaxSim.Tracks.A2",
+  "MaxSim.Tracks.product",
+  "MaxSim.Tracks.unit",
+  "MaxSim.Tracks.deficit",
+  "MaxSim.Tracks.chord_norm",
+  "MaxSim.Tracks.delta0",
+  "MaxSim.Tracks.z",
+  "MaxSim.Tracks.dist_pos",
+  "MaxSim.Tracks.in_grid",
+  "MaxSim.Tracks.sep",
+  "MaxSim.Tracks.neighbours",
+  "MaxSim.Tracks.distance",
+  "MaxSim.Tracks.circle_on",
+  "MaxSim.Tracks.circle_off",
+  "MaxSim.Model.neighbours",
+  "MaxSim.Model.mem_neighbours",
+  "MaxSim.Model.light",
+  "MaxSim.Model.loss",
+  "MaxSim.Model.loss_nn",
+  "MaxSim.Model.loss_small",
+  "MaxSim.Model.loss_pair",
+  "MaxSim.Model.fibre",
+  "MaxSim.Model.value",
+  "MaxSim.Model.group_sum",
+  "MaxSim.Model.value_ub",
+  "MaxSim.Model.value_lb",
+  "MaxSim.Model.active_assignment_iff",
+  "MaxSim.Model.value_decomposition",
+  "MaxSim.Model.charge",
+  "MaxSim.Model.price_lower",
+  "MaxSim.Model.slot_choice",
+  "MaxSim.Model.fibre_sub",
+  "MaxSim.Model.routing",
+  "MaxSim.Model.cost",
+  "MaxSim.Model.cost_fibres",
+  "MaxSim.Model.cheapest_slots",
+  "MaxSim.Model.routing_cost",
+  "MaxSim.Model.two_slots"
+ ]
+}

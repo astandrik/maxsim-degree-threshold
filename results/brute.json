@@ -1,0 +1,92 @@
+[
+ {
+  "case": [
+   1,
+   1,
+   "grid"
+  ],
+  "no_screen_dp": 4,
+  "yes": 4,
+  "products": 80,
+  "checks": 4
+ },
+ {
+  "case": [
+   1,
+   2,
+   "grid"
+  ],
+  "no_screen_dp": 10,
+  "yes": 9,
+  "products": 480,
+  "checks": 10,
+  "no": 1
+ },
+ {
+  "case": [
+   2,
+   1,
+   "grid"
+  ],
+  "no_screen_dp": 20,
+  "yes": 20,
+  "products": 1440,
+  "checks": 20
+ },
+ {
+  "case": [
+   1,
+   1,
+   "thin"
+  ],
+  "no_screen_dp": 4,
+  "yes": 4,
+  "products": 168,
+  "checks": 4
+ },
+ {
+  "case": [
+   2,
+   1,
+   "thin"
+  ],
+  "no_screen_dp": 20,
+  "yes": 20,
+  "products": 840,
+  "checks": 20
+ },
+ {
+  "case": [
+   1,
+   3,
+   "grid"
+  ],
+  "no_screen_dp": 20,
+  "yes": 16,
+  "products": 1760,
+  "checks": 20,
+  "no": 4
+ },
+ {
+  "case": [
+   2,
+   2,
+   "thin"
+  ],
+  "yes": 208,
+  "products": 35280,
+  "checks": 210,
+  "no": 2
+ },
+ {
+  "case": [
+   2,
+   2,
+   "grid"
+  ],
+  "yes": 208,
+  "products": 35280,
+  "checks": 210,
+  "no": 2
+ }
+]

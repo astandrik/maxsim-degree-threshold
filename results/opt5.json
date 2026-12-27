@@ -1,0 +1,66 @@
+{
+  "rejected_mutations": 1,
+  "results": [
+    {
+      "M": 17,
+      "N": 12,
+      "admissible_assignments": 221184,
+      "degree_pairs": 36,
+      "dp_largest_table": 6,
+      "filtered_score_hi": 1446200203145355786659067367743813159416,
+      "filtered_score_lo": 1446200203145355786659067367743813159399,
+      "resets": 12,
+      "sat": true,
+      "tie_scale": "8436691850571/8436691850581"
+    },
+    {
+      "M": 17,
+      "N": 12,
+      "admissible_assignments": 294912,
+      "degree_pairs": 36,
+      "dp_largest_table": 8,
+      "filtered_score_hi": 1446200203145355786659067367743813159416,
+      "filtered_score_lo": 1446200203145355786659067367743813159399,
+      "resets": 12,
+      "sat": true,
+      "tie_scale": "8436691850571/8436691850581"
+    },
+    {
+      "M": 26,
+      "N": 18,
+      "admissible_assignments": 84934656,
+      "degree_pairs": 54,
+      "dp_largest_table": 6,
+      "filtered_score_hi": 2041694281877239089962067967635828081879,
+      "filtered_score_lo": 2041694281877239089962067967635828081853,
+      "resets": 0,
+      "sat": false,
+      "tie_scale": null
+    },
+    {
+      "M": 50,
+      "N": 36,
+      "admissible_assignments": 28855583159353344,
+      "degree_pairs": 108,
+      "dp_largest_table": 8,
+      "filtered_score_hi": 4253529603127080595219317951099050425614,
+      "filtered_score_lo": 4253529603127080595219317951099050425564,
+      "resets": 36,
+      "sat": true,
+      "tie_scale": "5461333333333323/5461333333333333"
+    },
+    {
+      "M": 99,
+      "N": 72,
+      "admissible_assignments": 936725264399650852836666274480128,
+      "degree_pairs": 216,
+      "dp_largest_table": 54,
+      "filtered_score_hi": 8421988585531404179439214755558003455913,
+      "filtered_score_lo": 8421988585531404179439214755558003455814,
+      "resets": 72,
+      "sat": true,
+      "tie_scale": "197442697827660589/197442697827660595"
+    }
+  ],
+  "scale": 340282366920938463463374607431768211456
+}

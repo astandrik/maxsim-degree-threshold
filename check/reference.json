@@ -1,0 +1,4318 @@
+{
+ "axioms": {
+  "MaxSim.Cubic.Strategy": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.Strategy.answer": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.Strategy.looks": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.Strategy.steps": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.Strategy.transcript": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.Strategy.distinct_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.Strategy.readList": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.Strategy.read_correct": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.Strategy.read_steps": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.wins": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.alwaysCorrect": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.within": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.resetAt": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.resetAt_valid": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.distinguishing": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.every_winning_path": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.depth": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.error": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.probed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.charge_error": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.randomized": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.randomized_upper": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.lane_unique": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.crossed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.cost": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.same_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.onto_anchor": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.fibre_cost": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Space": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.mk": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.dot": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.vector": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.pole": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.cosine": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.sine": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.arc": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.posden": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.pyth": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.length": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.pole_length": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.arc_length": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.proj": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.cosine_deficit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.cosine_range": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.acute": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.mixed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.translate": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.translated": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.exists_top": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.top": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.high": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.top_mem": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.high_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.translate_high": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.interior_above": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.step": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.smooth": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.smooth_translate": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.transfer": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.pair": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.pair_score": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.common_face": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.corner": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.sharp": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.normal_ray": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.excess": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.small": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.trials": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.number": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.Mark": [
+   "propext",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.fixed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.fill": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.matching": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.at_most_one": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.reconstruct": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.mark": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.edges": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.entry": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.fill_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.encode": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.weight": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.recover_weight": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Branch.assignment_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.weightedBid": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.adequate": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.amounts": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.prefix_matching": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.base": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.singleLoss": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.control": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.nominal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.ideal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.drift": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.axis": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.rival": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.threshold": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.rival_score": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.drift_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.err_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.axis_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.rival_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.budget": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.CNF": [],
+  "MaxSim.SAT.satisfiable": [],
+  "MaxSim.SAT.Col": [],
+  "MaxSim.SAT.Row": [],
+  "MaxSim.SAT.next": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.neg": [],
+  "MaxSim.SAT.pos": [],
+  "MaxSim.SAT.sign": [],
+  "MaxSim.SAT.left": [],
+  "MaxSim.SAT.right": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.occurs": [],
+  "MaxSim.SAT.hit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.cover": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.occ_unique": [],
+  "MaxSim.SAT.prev": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.next_inj": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.cycle_const": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.hit_neg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.hit_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.hit_orig": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.encode": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.decode": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.covered_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.has_row": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.entries": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.entries_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.degree_three": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.count": [],
+  "MaxSim.SAT.code": [],
+  "MaxSim.SAT.card_row": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.count_ge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.slot_lt": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.code_lt": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.code_inj": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.consecutive": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.Describes": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.attained": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.blend": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.ball_zero": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.cut": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.nonempty_cut": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.full_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.height": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.perp": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.sidePay": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.orth": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.pyth": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.face": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.slice": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.normal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.offset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.norm_normal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.coordinate": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.allow": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.possible": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.can_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.amount": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.exactAt": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.translate": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Caps.formula": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Pos": [],
+  "MaxSim.Four.ix": [],
+  "MaxSim.Four.ix_inj": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.lit": [],
+  "MaxSim.Four.clash": [],
+  "MaxSim.Four.clashDec": [],
+  "MaxSim.Four.Edge": [],
+  "MaxSim.Four.free": [],
+  "MaxSim.Four.full": [],
+  "MaxSim.Four.unique": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.from_choices": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.choices": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.W": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.mk5": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.dot5": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.swap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.polar": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.polar_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.opposite": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.pole": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.pole_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.pole_proj": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.centre5": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.centre5_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.same_lane": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.other_lane": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.size": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.eta": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.north": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.width": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.top": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.loss": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.threshold": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.eta_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.width_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.wpos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.north_exact": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.north_bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.hemisphere": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.loss_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.loss_scale": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.numeric_gap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.arm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.bid": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.attained": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.possibleAll": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.capped": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.ceiling": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.present": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.pay": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.cut_plan": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.test_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.two": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.two_ok": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.yes": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.wins": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.near": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.compatible": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.induced": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.needed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.reset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.no": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.C": [],
+  "MaxSim.Cubic.R": [],
+  "MaxSim.Cubic.shade": [
+   "propext"
+  ],
+  "MaxSim.Cubic.filler": [
+   "propext"
+  ],
+  "MaxSim.Cubic.hit3": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.solves": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.sat_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.number": [],
+  "MaxSim.Cubic.card_r": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.card_c": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.base_lt": [],
+  "MaxSim.Cubic.valid": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.base_inj": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.inj": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.seam": [],
+  "MaxSim.Cubic.seam_none": [
+   "propext",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.line_pair": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.seam_pair": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.third": [
+   "propext",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.gadget": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.raw_link": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.link3": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.has_link": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.geometric": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.paint": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.anchor": [
+   "propext"
+  ],
+  "MaxSim.Cubic.resolve": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.resolves": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.anchored": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.three": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.columns": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.columns_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.thin_rows": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.cubic_decision": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.cubic_kills": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.pivotal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.link": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.step": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.node": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.eps": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.gap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.barrier": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.step_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.node_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.order": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.apart": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.side": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.quartic": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.eval": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.zero": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.off": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.eps_small": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.gap_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.gap_scale": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.eps_node": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.row_degree": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.column_degree": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.mag": [
+   "propext"
+  ],
+  "MaxSim.Frame.auxSq": [
+   "propext"
+  ],
+  "MaxSim.Frame.qDen": [
+   "propext"
+  ],
+  "MaxSim.Frame.qNum": [
+   "propext"
+  ],
+  "MaxSim.Frame.cDen": [
+   "propext"
+  ],
+  "MaxSim.Frame.cNum": [
+   "propext"
+  ],
+  "MaxSim.Frame.sizeBound": [
+   "propext"
+  ],
+  "MaxSim.Frame.decoded": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.qDen_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.cDen_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.decoded_size": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.scaled_node": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.mag_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.bend_scale": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.gamma_scale": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.tail_scale": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.q_decode": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.c_decode": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.gap_exact": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.barrier_exact": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.height": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.query_bits": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.centre_bits": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.opp": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.target": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.opp_decode": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.barrier_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.opp_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.opp_bits": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.opp_score": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.target_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.Packet": [],
+  "MaxSim.Cubic.Packet.correct": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.rows": [],
+  "MaxSim.Cubic.queryPacket": [
+   "propext"
+  ],
+  "MaxSim.Cubic.roots": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.centrePacket": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.rivalPacket": [
+   "propext"
+  ],
+  "MaxSim.Cubic.roots_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.packet_of_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.query_correct": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.centre_correct": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.rival_correct": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.centre": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.Q": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.instance5": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.norm_q": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.norm_c": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.geom": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.upper_hit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.upper_miss": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.row_max": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.hi_total": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.screen": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.degree": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.degree_row": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.near_pole": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.incompatible": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.yes": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.near": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.monochrome": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.implies_sat": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.no": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.reset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.Packet5": [],
+  "MaxSim.Tracks.dimRows": [],
+  "MaxSim.Tracks.place": [],
+  "MaxSim.Tracks.scale": [
+   "propext"
+  ],
+  "MaxSim.Tracks.box": [
+   "propext"
+  ],
+  "MaxSim.Tracks.slot": [
+   "propext"
+  ],
+  "MaxSim.Tracks.emitQ": [
+   "propext",
+   "Classical.choice"
+  ],
+  "MaxSim.Tracks.pointPacket": [
+   "propext"
+  ],
+  "MaxSim.Tracks.emitC": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.emitR": [
+   "propext"
+  ],
+  "MaxSim.Tracks.correct": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.cert": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.row_count": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.rows_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.mag_ge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.place_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.place_bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.q_limit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.c_limit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.r_limit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.north_int": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.width_int": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.grid_int": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.trig_int": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.config_int": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.packet_query": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.packet_point": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.packet_centre": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.rival_integer": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.packet_rival": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.five_reduction": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.atSign": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.world": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.allowed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.sign_project": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.correct_dir": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.upper_dir": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.low_dir": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.at_most": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.world_score": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.peak": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.illegal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.discrete": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.discreteUpper": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.discreteTop": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.discreteEdge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.endpoint": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.list_top": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.list_screen": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.assignment_perm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.resolve_inj": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.perturb": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.tieScale": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.scale_ok": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.exact_tie": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.inputQ": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.inputC": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.inputY": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.height_query": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.height_center": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.height_rival": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.four_reduction": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Col": [],
+  "MaxSim.Four.Plus": [],
+  "MaxSim.Four.Minus": [],
+  "MaxSim.Four.Row": [],
+  "MaxSim.Four.colEq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.term": [],
+  "MaxSim.Four.mark": [],
+  "MaxSim.Four.aux": [],
+  "MaxSim.Four.endpoint": [],
+  "MaxSim.Four.positive": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.negative": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.members": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.sign": [],
+  "MaxSim.Four.legal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.rows": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Rules": [
+   "Quot.sound"
+  ],
+  "MaxSim.Four.legal_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.link_strong": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.off_strong": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.target_edge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.reset_actual": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.target_incidence": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.target_degree": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.target_rows": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.target_yes": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.target_no": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.determines": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.all_or_nothing": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.delta": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.delta_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Cubic.reduction": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.mid": [],
+  "MaxSim.Four.rim": [],
+  "MaxSim.Four.duo": [],
+  "MaxSim.Four.single": [
+   "Quot.sound"
+  ],
+  "MaxSim.Four.minus_link": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.plus_link": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.shifts": [
+   "propext"
+  ],
+  "MaxSim.Four.list_bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.listed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.inputList": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.height_list": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.choice": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.binUpper": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.binBest": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.binEdge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.sign_hit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.opposite": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.adjusted": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.best_adjusted": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.same_screen": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.binary_necessary": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.flip_loses": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.chosen": [],
+  "MaxSim.Four.Rules.read": [
+   "propext",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Rules.other": [
+   "propext",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Rules.avoid_all": [
+   "propext",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Rules.forced": [
+   "propext",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Rules.sat": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Rules.one": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.assign": [],
+  "MaxSim.Four.existence": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Rules.pad_op": [
+   "propext",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.isolated": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.valueYes": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.group_count": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.value_high": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.enclose": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.optimal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.place": [],
+  "MaxSim.Four.decode": [
+   "propext",
+   "Classical.choice"
+  ],
+  "MaxSim.Four.place_ok": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.number_rows": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.number_cols": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.prior": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.label": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.label_strict": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.label_inj": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.label_lt": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.order": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.order_inj": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.order_lt": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.consecutive": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.num": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.num_lt": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.sep": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Packet": [],
+  "MaxSim.Four.scale": [
+   "propext"
+  ],
+  "MaxSim.Four.width": [
+   "propext"
+  ],
+  "MaxSim.Four.bound": [
+   "propext"
+  ],
+  "MaxSim.Four.emitQ": [
+   "propext"
+  ],
+  "MaxSim.Four.emitC": [
+   "propext"
+  ],
+  "MaxSim.Four.emitY": [
+   "propext"
+  ],
+  "MaxSim.Four.Represents": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.verified": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.wide": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.q_bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.c_bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.y_bound": [
+   "propext"
+  ],
+  "MaxSim.Four.scale_inv": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.grid_div": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.trig": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.query_packet": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.offsets": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.point_packet": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.squares": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.price": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.price_int": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.rival_packet": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.needed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.room": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.needed_room": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.vary": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.interior": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.shift": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.room_needed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.aligned": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.transfer": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.prefixTest": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.prefix_mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.choose_other": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.move_fibres": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.needed_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.Accept": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.Binary": [],
+  "MaxSim.Reads.price": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.five_price": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.four_price": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.eitherSide": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.filterScore": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.screen": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.screen_sub": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.screen_keep": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.rounded_threshold": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.rounded_offers": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.promised_matching": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.part": [
+   "propext"
+  ],
+  "MaxSim.Radical.digit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.expand": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.Aux": [],
+  "MaxSim.Radical.Space": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.code": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.energy": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.P": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.W": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.pp": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.ww": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.pw": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.q": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.unit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.amp": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.base": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.radius": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.problem": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.base_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.Y": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.point_score": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.rival_score": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.base_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.rpos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.budget": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.upper_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.hi_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.edge_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.fibre_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.deg_two": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.pqnorm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.sum_value": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.centre_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.rival_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.compare_roots": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Radical.coord_size": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.key": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.key_mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.higher": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.higher_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.pass": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.pass_mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.output": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.output_some": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.dominates": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.keep": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.stable": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.minimum": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.agree_on_needed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.floors": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.floors_exist": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.scores": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.sufficient": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.required": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.suff_of_need": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.need_of_suff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.least_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Ranking.exact_batch": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.Strategy": [],
+  "MaxSim.Reads.Strategy.answer": [],
+  "MaxSim.Reads.Strategy.looks": [
+   "propext",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.Strategy.steps": [],
+  "MaxSim.Reads.Strategy.transcript": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.Strategy.distinct_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.Strategy.readList": [],
+  "MaxSim.Reads.Strategy.read_correct": [
+   "propext",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.Strategy.read_steps": [
+   "propext"
+  ],
+  "MaxSim.Reads.error": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.probed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.charge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.Sensitive": [],
+  "MaxSim.Reads.Within": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.lower": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Reads.cost_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.colourable": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.anchors": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.high_cap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.hi_total": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.edge_exact": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.complete": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.each_high": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.close_row": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.compatible": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.sound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.win_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.reset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.idPivot": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.id_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.needed_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.original?": [
+   "propext",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.orig_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.median": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.finalRoot": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.data": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.data_link": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.data_paint": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.data_anchor": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.active_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.degree": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.decision": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.robust_yes": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.robust_no": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.kills": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.pivotal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.SAT.mustRead": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.rad": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.penalty": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.cap_concave": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.marginal": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.correlation": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.rad_upper": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.valid_rad": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.penalty_lower": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.relaxed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.relaxed_screen": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.periodic": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.enumOrder": [
+   "propext"
+  ],
+  "MaxSim.Four.enumAll": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.enum_nodup": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.enum_mem": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.splice": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.join_cycles": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Cycle": [
+   "Quot.sound"
+  ],
+  "MaxSim.Four.cycles": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.Port": [],
+  "MaxSim.Four.Block": [],
+  "MaxSim.Four.Ends": [],
+  "MaxSim.Four.owner": [],
+  "MaxSim.Four.Wiring": [
+   "Quot.sound"
+  ],
+  "MaxSim.Four.wire": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.surplus": [],
+  "MaxSim.Tracks.balance": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.length": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.opponent": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.sur_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.north_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.score_rival": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.gap_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.small_shift": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.surplus_balance": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.length_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.norm_rival": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.knows": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.all_needed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.necessary": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.prefix_sat": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.param": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.inside": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.query": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.center": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.model": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.cutoff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.unit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.score_rival": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.size_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.center_bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.opening": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.actual": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.best": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.total": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.screen": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.feasible": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.upper": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.row": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.rowHi": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.le_row": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.le_high": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.row_winner": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.inner_cap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.le_upper": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.row_le_hi": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.score": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.totalHi": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.edge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.winner_edge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.tip": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.tip_in": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.tip_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Body.interior_strict": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.feasible": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.upper": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.le_upper": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.row": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.score": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.le_row": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.row_winner": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.needed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.room": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.needed_room": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.vary": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.room_needed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.prefixTest": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.prefix_mono": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.choose_other": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.move_fibres": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.smooth_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Shape.strict_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.V": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.vec": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.dot": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.sg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.sg_sq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.poly": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.bend": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.gamma": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.query": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.direction": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.bend_nonneg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.bend_le": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.norm_one_of_sq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.query_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.dir_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.dot_dir": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.b0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.b1": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.b2": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.b3": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.centre": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.quartic_expansion": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.centre_dot": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.b0_bound": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.centre_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.model": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.unit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.small_centre": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.dot_formula": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.gamma_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.close": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.mixed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.coeff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.inside": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.outside": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.margin": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.upper_eq": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.cap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.sum_cap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Frame.dir_score": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.interpolate": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.in_ball": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.row_projection": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.limit_list": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.total_list": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.sum_cosine": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.interpolate_score": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.attained_list": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.fraction": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.fraction_ok": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.tie_world": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.list_margins": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.illegal_loss": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.step": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.eps": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.gap": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.grid": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.step_range": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.eps_range": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.g_range": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.g_closed": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.scales": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.node_bounds": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.close": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.spaced": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.apart": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.hit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.separated": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.strong": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.row_cost": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.strong_hit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.strong_agree": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.extension": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.unique_strong": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.decisive": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.no_sharp": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.reset_sharp": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.unitSeg": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.offset": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.slope": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.curve": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.delta": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.make": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.point": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.projection": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.denominator": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.coord": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.point_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.interpolation": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Four.deficit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.lane": [
+   "propext"
+  ],
+  "MaxSim.Tracks.key": [],
+  "MaxSim.Tracks.mark": [
+   "propext",
+   "Classical.choice"
+  ],
+  "MaxSim.Tracks.loc": [
+   "propext",
+   "Classical.choice"
+  ],
+  "MaxSim.Tracks.mark_one": [
+   "propext",
+   "Classical.choice"
+  ],
+  "MaxSim.Tracks.loc_lt": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.back": [
+   "propext",
+   "Classical.choice"
+  ],
+  "MaxSim.Tracks.recover": [
+   "propext",
+   "Classical.choice"
+  ],
+  "MaxSim.Tracks.loc_inj": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.pair": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.pair_graph": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.pair_structure": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.X": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.Y": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.A1": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.A2": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.product": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.unit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.deficit": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.chord_norm": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.delta0": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.z": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.dist_pos": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.in_grid": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.sep": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.neighbours": [
+   "propext",
+   "Classical.choice"
+  ],
+  "MaxSim.Tracks.distance": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.circle_on": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Tracks.circle_off": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.neighbours": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.mem_neighbours": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.light": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.loss": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.loss_nn": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.loss_small": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.loss_pair": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.fibre": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.value": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.group_sum": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.value_ub": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.value_lb": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.active_assignment_iff": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.value_decomposition": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.charge": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.price_lower": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.slot_choice": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.fibre_sub": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.routing": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.cost": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.cost_fibres": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.cheapest_slots": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.routing_cost": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "MaxSim.Model.two_slots": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ]
+ },
+ "types": {
+  "MaxSim.Cubic.depth": "@MaxSim.Cubic.depth : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (b : ℕ),\n  MaxSim.Cubic.within A b ↔ MaxSim.SAT.satisfiable A → LE.le.{0} (Fintype.card.{0} (MaxSim.Cubic.C n m)) b",
+  "MaxSim.Cubic.every_winning_path": "@MaxSim.Cubic.every_winning_path : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m)\n  {s : MaxSim.Cubic.Strategy (MaxSim.Cubic.C n m)},\n  MaxSim.Cubic.alwaysCorrect A s →\n    ∀ {X : MaxSim.Cubic.C n m → MaxSim.Frame.V},\n      (MaxSim.Cubic.gadget A).model.feasible X →\n        MaxSim.Cubic.wins A X → Eq.{1} (MaxSim.Cubic.Strategy.looks X s) Finset.univ.{0}",
+  "MaxSim.Cubic.randomized": "@MaxSim.Cubic.randomized : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {Ω : Type} [inst : Fintype.{0} Ω] (w : Ω → ℝ),\n  (∀ (t : Ω), LE.le.{0} 0 (w t)) →\n    Eq.{1} (∑ t, w t) 1 →\n      ∀ (s : Ω → MaxSim.Cubic.Strategy (MaxSim.Cubic.C n m)) (δ : ℝ),\n        (∀ (X : MaxSim.Cubic.C n m → MaxSim.Frame.V),\n            (MaxSim.Cubic.gadget A).model.feasible X →\n              LE.le.{0} (∑ t, HMul.hMul.{0, 0, 0} (w t) (MaxSim.Cubic.error A X (s t))) δ) →\n          ∀ {X : MaxSim.Cubic.C n m → MaxSim.Frame.V},\n            (MaxSim.Cubic.gadget A).model.feasible X →\n              MaxSim.Cubic.wins A X →\n                LE.le.{0}\n                  (HMul.hMul.{0, 0, 0} (HSub.hSub.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} 2 δ))\n                    ↑(Fintype.card.{0} (MaxSim.Cubic.C n m)))\n                  (∑ t, HMul.hMul.{0, 0, 0} (w t) ↑(Finset.card.{0} (MaxSim.Cubic.Strategy.looks X (s t))))",
+  "MaxSim.Cubic.randomized_upper": "@MaxSim.Cubic.randomized_upper : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (δ : ℝ),\n  LE.le.{0} 0 δ →\n    LE.le.{0} δ (1 / 2) →\n      ∃ w s,\n        (∀ (t : Fin 3), LE.le.{0} 0 (w t)) ∧\n          Eq.{1} (∑ t, w t) 1 ∧\n            (∀ (X : MaxSim.Cubic.C n m → MaxSim.Frame.V),\n                Eq.{1} (∑ t, HMul.hMul.{0, 0, 0} (w t) (MaxSim.Cubic.error A X (s t))) δ) ∧\n              ∀ (X : MaxSim.Cubic.C n m → MaxSim.Frame.V),\n                Eq.{1} (∑ t, HMul.hMul.{0, 0, 0} (w t) ↑(MaxSim.Cubic.Strategy.steps X (s t)))\n                  (HMul.hMul.{0, 0, 0} (HSub.hSub.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} 2 δ))\n                    ↑(Fintype.card.{0} (MaxSim.Cubic.C n m)))",
+  "MaxSim.Tracks.lane_unique": "@MaxSim.Tracks.lane_unique : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (p : MaxSim.Cubic.C n m) (i k : MaxSim.Cubic.R n m),\n  MaxSim.Cubic.hit3 A i p →\n    MaxSim.Cubic.hit3 A k p →\n      Eq.{1} (MaxSim.Cubic.shade i) (MaxSim.Cubic.shade k) →\n        Eq.{1} (MaxSim.Tracks.lane i) (MaxSim.Tracks.lane k) → Eq.{1} i k",
+  "MaxSim.Tracks.crossed": "@MaxSim.Tracks.crossed : ∀ {n m : ℕ} {i k : MaxSim.Cubic.R n m},\n  Eq.{1} (MaxSim.Cubic.shade i) (MaxSim.Cubic.shade k) →\n    Ne.{1} (MaxSim.Tracks.lane i) (MaxSim.Tracks.lane k) →\n      Eq.{1} (inner.{0, 0} ℝ (MaxSim.Tracks.Q i) (MaxSim.Tracks.Q k)) (HPow.hPow.{0, 0, 0} (MaxSim.Tracks.north n m) 2)",
+  "MaxSim.Tracks.onto_anchor": "@MaxSim.Tracks.onto_anchor : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {X : MaxSim.Cubic.C n m → MaxSim.Tracks.W}\n  {f : MaxSim.Cubic.R n m → MaxSim.Cubic.C n m},\n  (MaxSim.Tracks.instance5 A).feasible X →\n    LE.le.{0} (HSub.hSub.{0, 0, 0} (MaxSim.Tracks.threshold n m) (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.loss n m) 4))\n        ((MaxSim.Tracks.instance5 A).score X) →\n      (∀ (i : MaxSim.Cubic.R n m),\n          Eq.{1} ((MaxSim.Tracks.instance5 A).row X i) (inner.{0, 0} ℝ (MaxSim.Tracks.Q i) (X (f i)))) →\n        Function.Surjective.{1, 1} fun j => f (MaxSim.Cubic.anchor j)",
+  "MaxSim.Tracks.fibre_cost": "@MaxSim.Tracks.fibre_cost : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {X : MaxSim.Cubic.C n m → MaxSim.Tracks.W}\n  {f : MaxSim.Cubic.R n m → MaxSim.Cubic.C n m},\n  (MaxSim.Tracks.instance5 A).feasible X →\n    LE.le.{0} (HSub.hSub.{0, 0, 0} (MaxSim.Tracks.threshold n m) (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.loss n m) 4))\n        ((MaxSim.Tracks.instance5 A).score X) →\n      (∀ (i : MaxSim.Cubic.R n m),\n          Eq.{1} ((MaxSim.Tracks.instance5 A).row X i) (inner.{0, 0} ℝ (MaxSim.Tracks.Q i) (X (f i)))) →\n        ∀ (p : MaxSim.Cubic.C n m),\n          Eq.{1} ((MaxSim.Tracks.instance5 A).loss p (MaxSim.Model.fibre f p))\n            (HMul.hMul.{0, 0, 0} (HSub.hSub.{0, 0, 0} (↑(Finset.card.{0} (MaxSim.Model.fibre f p))) 1)\n              (MaxSim.Tracks.cost n m))",
+  "MaxSim.Four.arc_length": "MaxSim.Four.arc_length : ∀ (s : Bool) (z : ℝ), Eq.{1} (norm.{0} (MaxSim.Four.arc s z)) 1",
+  "MaxSim.Four.acute": "MaxSim.Four.acute : ∀ (s t : Bool) {x y : ℝ},\n  LE.le.{0} 0 x ∧ LE.le.{0} x (1 / 100) →\n    LE.le.{0} 0 y ∧ LE.le.{0} y (1 / 100) →\n      LT.lt.{0} (1 / 4) (inner.{0, 0} ℝ (MaxSim.Four.arc s x) (MaxSim.Four.arc t y))",
+  "MaxSim.Four.mixed": "@MaxSim.Four.mixed : ∀ {s t : Bool} {x y : ℝ},\n  Ne.{1} s t →\n    LE.le.{0} 0 x ∧ LE.le.{0} x (1 / 100) →\n      LE.le.{0} 0 y ∧ LE.le.{0} y (1 / 100) →\n        LE.le.{0} (norm.{0} (HAdd.hAdd.{0, 0, 0} (MaxSim.Four.arc s x) (MaxSim.Four.arc t y))) (8 / 5)",
+  "MaxSim.Body.transfer": "@MaxSim.Body.transfer : ∀ {E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  (K : MaxSim.Body E),\n  K.smooth →\n    ∀ {q x w : E},\n      Ne.{1} q 0 →\n        Membership.mem.{0, 0} K.dom x →\n          Eq.{1} (inner.{0, 0} ℝ q w) (K.high q) →\n            ∀ (v : E),\n              LE.le.{0} (inner.{0, 0} ℝ v x) (inner.{0, 0} ℝ v w) ∨\n                ∃ z,\n                  Membership.mem.{0, 0} K.dom z ∧\n                    LT.lt.{0} (inner.{0, 0} ℝ q z) (inner.{0, 0} ℝ q w) ∧\n                      LE.le.{0} (inner.{0, 0} ℝ v x) (inner.{0, 0} ℝ v z)",
+  "MaxSim.Body.sharp": "@MaxSim.Body.sharp : ∀ {E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  (K : MaxSim.Body E),\n  K.smooth ↔\n    ∀ (q v d : E),\n      Ne.{1} q 0 →\n        Ne.{1} v 0 →\n          ∀ (T : ℝ),\n            have M := K.pair q v d;\n            M.needed (fun x => LE.le.{0} T x) true ↔ ∃ i, M.prefixTest (fun x => LE.le.{0} T x) i (M.upper i true)",
+  "MaxSim.Body.normal_ray": "@MaxSim.Body.normal_ray : ∀ {E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  (K : MaxSim.Body E),\n  K.smooth ↔\n    ∀ (x : E),\n      Membership.mem.{0, 0} K.dom x →\n        ∀ (q v : E),\n          Ne.{1} q 0 →\n            Ne.{1} v 0 →\n              Eq.{1} (inner.{0, 0} ℝ q x) (K.high q) →\n                Eq.{1} (inner.{0, 0} ℝ v x) (K.high v) → ∃ t, LT.lt.{0} 0 t ∧ Eq.{1} v (HSMul.hSMul.{0, 0, 0} t q)",
+  "MaxSim.Body.corner": "@MaxSim.Body.corner : ∀ {E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  (K : MaxSim.Body E) {q w d : E},\n  Eq.{1} (K.high (HAdd.hAdd.{0, 0, 0} q w)) (HAdd.hAdd.{0, 0, 0} (K.high q) (K.high w)) →\n    Eq.{1} (inner.{0, 0} ℝ q d) 0 →\n      LT.lt.{0} (inner.{0, 0} ℝ w d) 0 →\n        have M := K.pair q (HAdd.hAdd.{0, 0, 0} q w) d;\n        have T := HAdd.hAdd.{0, 0, 0} (K.high q) (K.high (HAdd.hAdd.{0, 0, 0} q w));\n        M.prefixTest (fun x => LE.le.{0} T x) false (M.upper false true) ∧ ¬M.needed (fun x => LE.le.{0} T x) true",
+  "MaxSim.Model.prefix_matching": "@MaxSim.Model.prefix_matching : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E]\n  [inst_1 : InnerProductSpace.{0, 0} ℝ E] [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} J] [inst_4 : Nonempty.{1} J]\n  [inst_5 : DecidableEq.{1} I] [inst_6 : DecidableEq.{1} J] (M : MaxSim.Model I J E) {i : I} {t T : ℝ}\n  {pass : ℝ → Prop},\n  Ne.{1} (M.q i) 0 →\n    (∀ (j : J), LT.lt.{0} 0 (M.r j)) →\n      (∀ (z : ℝ), LT.lt.{0} T z → pass z) →\n        (∀ (z : ℝ), pass z → LE.le.{0} T z) →\n          ∃ H,\n            MaxSim.Branch.small (M.neighbours T) H ∧\n              Eq.{1} (Finset.card.{0} (MaxSim.Branch.trials H))\n                  (HPow.hPow.{0, 0, 0} 2 (MaxSim.Branch.excess (M.neighbours T))) ∧\n                (M.prefixTest pass i t ↔\n                  M.possibleAll i t ∧\n                    ∃ A P,\n                      MaxSim.Branch.matching (M.neighbours T) H A P ∧\n                        MaxSim.Model.adequate pass T (MaxSim.Branch.weight (M.weightedBid i t) A P))",
+  "MaxSim.Branch.assignment_iff": "@MaxSim.Branch.assignment_iff : ∀ {I J : Type} [inst : Fintype.{0} I] [inst_1 : Fintype.{0} J]\n  [inst_2 : DecidableEq.{1} I] [inst_3 : DecidableEq.{1} J] {G H : J → Finset.{0} I} {W : Type}\n  [inst_4 : AddCommGroup.{0} W] (v : J → Finset.{0} I → W) (good : W → Prop),\n  MaxSim.Branch.small G H →\n    ((∃ f, (∀ (i : I), Membership.mem.{0, 0} (G (f i)) i) ∧ good (∑ j, v j (MaxSim.Model.fibre f j))) ↔\n      ∃ A P, MaxSim.Branch.matching G H A P ∧ good (MaxSim.Branch.weight v A P))",
+  "MaxSim.Branch.number": "@MaxSim.Branch.number : ∀ {I J : Type} [inst : Fintype.{0} J] [inst_1 : DecidableEq.{1} I] (G : J → Finset.{0} I),\n  ∃ H,\n    MaxSim.Branch.small G H ∧\n      Eq.{1} (Finset.card.{0} (MaxSim.Branch.trials H)) (HPow.hPow.{0, 0, 0} 2 (MaxSim.Branch.excess G))",
+  "MaxSim.Four.drift_bounds": "@MaxSim.Four.drift_bounds : ∀ {I : Type} [inst : Fintype.{0} I] (t : I → ℝ) [Nonempty.{1} I],\n  (∀ (i : I), MaxSim.Four.unitSeg (t i)) →\n    LE.le.{0} 0 (MaxSim.Four.drift t) ∧\n      LE.le.{0} (MaxSim.Four.drift t) (HDiv.hDiv.{0, 0, 0} (MaxSim.Four.gap (Fintype.card.{0} I)) 16)",
+  "MaxSim.Four.rival_score": "@MaxSim.Four.rival_score : ∀ {I : Type} [inst : Fintype.{0} I] (t : I → ℝ) (sgn : I → Bool),\n  Eq.{1}\n    (∑ i,\n      inner.{0, 0} ℝ (MaxSim.Four.arc (sgn i) (HMul.hMul.{0, 0, 0} (MaxSim.Four.eps (Fintype.card.{0} I)) (t i)))\n        (MaxSim.Four.rival t))\n    (MaxSim.Four.threshold t)",
+  "MaxSim.Four.rival_norm": "@MaxSim.Four.rival_norm : ∀ {I : Type} [inst : Fintype.{0} I] (t : I → ℝ) [Nonempty.{1} I],\n  (∀ (i : I), MaxSim.Four.unitSeg (t i)) → LE.le.{0} (norm.{0} (MaxSim.Four.rival t)) 1",
+  "MaxSim.Four.budget": "@MaxSim.Four.budget : ∀ {I : Type} [inst : Fintype.{0} I] (t : I → ℝ) [Nonempty.{1} I],\n  (∀ (i : I), MaxSim.Four.unitSeg (t i)) →\n    LE.le.{0} (HDiv.hDiv.{0, 0, 0} (HMul.hMul.{0, 0, 0} 7 (MaxSim.Four.gap (Fintype.card.{0} I))) 16)\n        (HSub.hSub.{0, 0, 0} (MaxSim.Four.ideal t) (MaxSim.Four.threshold t)) ∧\n      LE.le.{0} (HSub.hSub.{0, 0, 0} (MaxSim.Four.ideal t) (MaxSim.Four.threshold t))\n        (HDiv.hDiv.{0, 0, 0} (HMul.hMul.{0, 0, 0} 9 (MaxSim.Four.gap (Fintype.card.{0} I))) 16)",
+  "MaxSim.SAT.covered_iff": "@MaxSim.SAT.covered_iff : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m), (∃ b, MaxSim.SAT.cover A b) ↔ MaxSim.SAT.satisfiable A",
+  "MaxSim.SAT.degree_three": "@MaxSim.SAT.degree_three : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (j : MaxSim.SAT.Col n m),\n  LE.le.{0} (Finset.card.{0} (MaxSim.SAT.entries A j)) 3",
+  "MaxSim.SAT.consecutive": "@MaxSim.SAT.consecutive : ∀ {n m : ℕ} {A : MaxSim.SAT.CNF n m} {j : MaxSim.SAT.Col n m} {c : Fin m},\n  MaxSim.SAT.occurs A j c →\n    Eq.{1} (HAdd.hAdd.{0, 0, 0} (MaxSim.SAT.code (MaxSim.SAT.left j)) 1) (MaxSim.SAT.code (MaxSim.SAT.right j)) ∨\n      Eq.{1} (HAdd.hAdd.{0, 0, 0} (MaxSim.SAT.code (MaxSim.SAT.right j)) 1) (MaxSim.SAT.code (MaxSim.SAT.left j))",
+  "MaxSim.Caps.formula": "@MaxSim.Caps.formula : ∀ {E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E] {q c : E}\n  {r t : ℝ},\n  Ne.{1} q 0 →\n    LT.lt.{0} 0 r →\n      MaxSim.Caps.possible q c r t →\n        ∀ (v : E),\n          MaxSim.Caps.Describes (MaxSim.Caps.allow q c r t) v (MaxSim.Caps.amount q c r t v)\n            (MaxSim.Caps.exactAt q c r t v)",
+  "MaxSim.Caps.can_iff": "@MaxSim.Caps.can_iff : ∀ {E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E] {q c : E}\n  {r t : ℝ}, Ne.{1} q 0 → LT.lt.{0} 0 r → ((∃ x, MaxSim.Caps.allow q c r t x) ↔ MaxSim.Caps.possible q c r t)",
+  "MaxSim.Caps.slice": "@MaxSim.Caps.slice : ∀ {E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E] {e : E}\n  {r d : ℝ},\n  Eq.{1} (norm.{0} e) 1 →\n    LT.lt.{0} (Neg.neg.{0} r) d →\n      LT.lt.{0} d r →\n        ∀ (v : E),\n          MaxSim.Caps.Describes (MaxSim.Caps.cut e r d) v\n            (ite.{1} (LE.le.{0} (MaxSim.Caps.height e v r) d) (HMul.hMul.{0, 0, 0} r (norm.{0} v))\n              (MaxSim.Caps.sidePay e v r d))\n            (Eq.{1} v 0 ∨ LT.lt.{0} (MaxSim.Caps.height e v r) d)",
+  "MaxSim.Four.unique": "@MaxSim.Four.unique : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {b : MaxSim.Four.Pos m → Bool},\n  MaxSim.Four.free A b →\n    ∀ {u v : MaxSim.Four.Pos m}, Eq.{1} (b u) true → Eq.{1} (b v) true → MaxSim.Four.clash A u v → Eq.{1} u v",
+  "MaxSim.Four.from_choices": "@MaxSim.Four.from_choices : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {b : MaxSim.Four.Pos m → Bool},\n  MaxSim.Four.free A b → MaxSim.Four.full b → MaxSim.SAT.satisfiable A",
+  "MaxSim.Four.choices": "@MaxSim.Four.choices : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m),\n  (∃ b, MaxSim.Four.free A b ∧ MaxSim.Four.full b) ↔ MaxSim.SAT.satisfiable A",
+  "MaxSim.Tracks.pole_norm": "@MaxSim.Tracks.pole_norm : ∀ {γ β : ℝ},\n  Eq.{1} (HAdd.hAdd.{0, 0, 0} (HPow.hPow.{0, 0, 0} γ 2) (HPow.hPow.{0, 0, 0} β 2)) 1 →\n    ∀ (s k : Bool) (x : ℝ), Eq.{1} (norm.{0} (MaxSim.Tracks.pole γ β s k x)) 1",
+  "MaxSim.Tracks.centre5_norm": "@MaxSim.Tracks.centre5_norm : ∀ {a b c : ℝ} (k : Bool),\n  LT.lt.{0} 0 a ∧ LE.le.{0} a 1 →\n    LT.lt.{0} 0 b ∧ LE.le.{0} b 1 →\n      LT.lt.{0} 0 c ∧ LE.le.{0} c 1 → LE.le.{0} (norm.{0} (MaxSim.Tracks.centre5 k a b c)) (1 / 4)",
+  "MaxSim.Tracks.loss_scale": "MaxSim.Tracks.loss_scale : ∀ (n m : ℕ),\n  Eq.{1}\n    (HDiv.hDiv.{0, 0, 0}\n      (HMul.hMul.{0, 0, 0} (↑(MaxSim.Tracks.size n m)) (HSub.hSub.{0, 0, 0} 1 (MaxSim.Tracks.north n m))) 4)\n    (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.loss n m) 32)",
+  "MaxSim.Tracks.numeric_gap": "MaxSim.Tracks.numeric_gap : ∀ (n m : ℕ),\n  LE.le.{0} (HDiv.hDiv.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} 524288 (HPow.hPow.{0, 0, 0} (↑(MaxSim.Tracks.size n m)) 5)))\n    (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.loss n m) 4)",
+  "MaxSim.Model.test_iff": "@MaxSim.Model.test_iff : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} J] [inst_4 : Nonempty.{1} J] [inst_5 : DecidableEq.{1} J]\n  (M : MaxSim.Model I J E) {i : I} {t T : ℝ} {pass : ℝ → Prop},\n  Ne.{1} (M.q i) 0 →\n    (∀ (j : J), LT.lt.{0} 0 (M.r j)) →\n      (∀ (z : ℝ), LT.lt.{0} T z → pass z) →\n        (∀ (z : ℝ), pass z → LE.le.{0} T z) →\n          (M.prefixTest pass i t ↔\n            M.possibleAll i t ∧\n              ∃ f,\n                (∀ (l : I), M.edge T l (f l)) ∧\n                  (LT.lt.{0} T (M.ceiling i t f) ∨ Eq.{1} T (M.ceiling i t f) ∧ pass T ∧ M.present i t f))",
+  "MaxSim.Four.two_ok": "@MaxSim.Four.two_ok : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) (b : MaxSim.Four.Col A → Bool),\n  (MaxSim.Four.model A w).feasible (MaxSim.Four.two A w b)",
+  "MaxSim.Four.compatible": "@MaxSim.Four.compatible : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {X : MaxSim.Four.Col A → MaxSim.Four.Space},\n  (MaxSim.Four.model A w).feasible X →\n    LE.le.{0}\n        (HSub.hSub.{0, 0, 0} (MaxSim.Four.cutoff A)\n          (HDiv.hDiv.{0, 0, 0} (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))) 4))\n        ((MaxSim.Four.model A w).score X) →\n      ∀ (i k : MaxSim.Four.Row A) (j : MaxSim.Four.Col A),\n        MaxSim.Four.wins A w X i j → MaxSim.Four.wins A w X k j → Eq.{1} (MaxSim.Four.sign A i) (MaxSim.Four.sign A k)",
+  "MaxSim.Four.needed": "@MaxSim.Four.needed : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {X : MaxSim.Four.Col A → MaxSim.Four.Space},\n  (MaxSim.Four.model A w).feasible X →\n    LE.le.{0}\n        (HSub.hSub.{0, 0, 0} (MaxSim.Four.cutoff A)\n          (HDiv.hDiv.{0, 0, 0} (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))) 4))\n        ((MaxSim.Four.model A w).score X) →\n      ∀ (p : MaxSim.Four.Col A), ∃ i, MaxSim.Four.wins A w X i p",
+  "MaxSim.Four.yes": "@MaxSim.Four.yes : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {b : MaxSim.Four.Col A → Bool},\n  MaxSim.Four.legal A w b →\n    LT.lt.{0}\n      (HAdd.hAdd.{0, 0, 0} (MaxSim.Four.cutoff A)\n        (HDiv.hDiv.{0, 0, 0} (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))) 4))\n      ((MaxSim.Four.model A w).score (MaxSim.Four.two A w b))",
+  "MaxSim.Four.no": "@MaxSim.Four.no : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {X : MaxSim.Four.Col A → MaxSim.Four.Space},\n  (MaxSim.Four.model A w).feasible X →\n    ¬MaxSim.SAT.satisfiable A →\n      LT.lt.{0} ((MaxSim.Four.model A w).score X)\n        (HSub.hSub.{0, 0, 0} (MaxSim.Four.cutoff A)\n          (HDiv.hDiv.{0, 0, 0} (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))) 4))",
+  "MaxSim.Four.reset": "@MaxSim.Four.reset : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {X : MaxSim.Four.Col A → MaxSim.Four.Space},\n  (MaxSim.Four.model A w).feasible X →\n    ∀ (p : MaxSim.Four.Col A),\n      Eq.{1} (X p) (MaxSim.Four.center A w p) →\n        LT.lt.{0} ((MaxSim.Four.model A w).score X)\n          (HSub.hSub.{0, 0, 0} (MaxSim.Four.cutoff A)\n            (HDiv.hDiv.{0, 0, 0} (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))) 4))",
+  "MaxSim.Cubic.pivotal": "@MaxSim.Cubic.pivotal : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (p : MaxSim.Cubic.C n m),\n  (MaxSim.Cubic.gadget A).idPivot p ↔ MaxSim.SAT.satisfiable A",
+  "MaxSim.Cubic.thin_rows": "@MaxSim.Cubic.thin_rows : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (i : MaxSim.Cubic.R n m),\n  LE.le.{0} (Finset.card.{0} (MaxSim.Cubic.columns A i)) 3",
+  "MaxSim.Cubic.three": "@MaxSim.Cubic.three : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (p : MaxSim.Cubic.C n m),\n  Eq.{1} (Finset.card.{0} ((MaxSim.Cubic.gadget A).model.neighbours (MaxSim.Frame.barrier (MaxSim.Cubic.R n m)) p)) 3",
+  "MaxSim.Cubic.cubic_decision": "@MaxSim.Cubic.cubic_decision : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m),\n  (∃ X,\n      (MaxSim.Cubic.gadget A).model.feasible X ∧\n        LE.le.{0} (MaxSim.Frame.barrier (MaxSim.Cubic.R n m)) ((MaxSim.Cubic.gadget A).model.score X)) ↔\n    MaxSim.SAT.satisfiable A",
+  "MaxSim.Frame.off": "@MaxSim.Frame.off : ∀ {I J : Type} [inst : Fintype.{0} I] (F : MaxSim.Frame I J) [Nonempty.{1} I] {i : I} {j : J},\n  ¬F.link i j → LE.le.{0} (HPow.hPow.{0, 0, 0} (MaxSim.Frame.step I) 4) (F.eval i j)",
+  "MaxSim.Frame.gap_scale": "@MaxSim.Frame.gap_scale : ∀ {I : Type} [inst : Fintype.{0} I] [Nonempty.{1} I],\n  Eq.{1} (HMul.hMul.{0, 0, 0} (↑(Fintype.card.{0} I)) (HPow.hPow.{0, 0, 0} (MaxSim.Frame.eps I) 2))\n    (HDiv.hDiv.{0, 0, 0} (MaxSim.Frame.gap I) 128)",
+  "MaxSim.Four.row_degree": "@MaxSim.Four.row_degree : ∀ {n m : ℕ} [inst : NeZero.{0} m] (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A)\n  (i : MaxSim.Four.Row A), LE.le.{0} (Finset.card.{0} {p | (MaxSim.Four.model A w).edge (MaxSim.Four.cutoff A) i p}) 3",
+  "MaxSim.Four.column_degree": "@MaxSim.Four.column_degree : ∀ {n m : ℕ} [inst : NeZero.{0} m] (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A)\n  (p : MaxSim.Four.Col A), Eq.{1} (Finset.card.{0} {i | (MaxSim.Four.model A w).edge (MaxSim.Four.cutoff A) i p}) 3",
+  "MaxSim.Frame.query_bits": "@MaxSim.Frame.query_bits : ∀ {I J : Type} [inst : Fintype.{0} I] (F : MaxSim.Frame I J) [Nonempty.{1} I] (i : I),\n  MaxSim.Frame.height (F.model.q i) (MaxSim.Frame.sizeBound (Fintype.card.{0} I))",
+  "MaxSim.Frame.centre_bits": "@MaxSim.Frame.centre_bits : ∀ {I J : Type} [inst : Fintype.{0} I] (F : MaxSim.Frame I J) [Nonempty.{1} I] (j : J),\n  MaxSim.Frame.height (F.model.c j) (MaxSim.Frame.sizeBound (Fintype.card.{0} I))",
+  "MaxSim.Frame.target_bounds": "@MaxSim.Frame.target_bounds : ∀ {I J : Type} [inst : Fintype.{0} I] (F : MaxSim.Frame I J) [Nonempty.{1} I],\n  LE.le.{0} (HSub.hSub.{0, 0, 0} (MaxSim.Frame.barrier I) (HDiv.hDiv.{0, 0, 0} (MaxSim.Frame.gap I) 64)) F.target ∧\n    LE.le.{0} F.target (MaxSim.Frame.barrier I)",
+  "MaxSim.Frame.opp_bits": "@MaxSim.Frame.opp_bits : ∀ {I : Type} [inst : Fintype.{0} I] [Nonempty.{1} I],\n  MaxSim.Frame.height (MaxSim.Frame.opp I) (MaxSim.Frame.sizeBound (Fintype.card.{0} I))",
+  "MaxSim.Cubic.query_correct": "@MaxSim.Cubic.query_correct : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (i : MaxSim.Cubic.R n m),\n  (MaxSim.Cubic.queryPacket i).correct ((MaxSim.Cubic.gadget A).model.q i)\n    (MaxSim.Frame.sizeBound (MaxSim.Cubic.rows n m))",
+  "MaxSim.Cubic.centre_correct": "@MaxSim.Cubic.centre_correct : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (j : MaxSim.Cubic.C n m),\n  (MaxSim.Cubic.centrePacket A j).correct ((MaxSim.Cubic.gadget A).model.c j)\n    (MaxSim.Frame.sizeBound (MaxSim.Cubic.rows n m))",
+  "MaxSim.Cubic.rival_correct": "MaxSim.Cubic.rival_correct : ∀ (n m : ℕ),\n  (MaxSim.Cubic.rivalPacket n m).correct (MaxSim.Frame.opp (MaxSim.Cubic.R n m))\n    (MaxSim.Frame.sizeBound (MaxSim.Cubic.rows n m))",
+  "MaxSim.Tracks.geom": "@MaxSim.Tracks.geom : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (i : MaxSim.Cubic.R n m) (j : MaxSim.Cubic.C n m),\n  (MaxSim.Cubic.hit3 A i j →\n      Eq.{1} (inner.{0, 0} ℝ (MaxSim.Tracks.Q i) (MaxSim.Tracks.centre A j))\n        (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.width n m) 16)) ∧\n    (¬MaxSim.Cubic.hit3 A i j →\n      LE.le.{0} (inner.{0, 0} ℝ (MaxSim.Tracks.Q i) (MaxSim.Tracks.centre A j))\n        (HSub.hSub.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.width n m) 16) (MaxSim.Tracks.loss n m)))",
+  "MaxSim.Tracks.screen": "@MaxSim.Tracks.screen : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (i : MaxSim.Cubic.R n m) (j : MaxSim.Cubic.C n m),\n  (MaxSim.Tracks.instance5 A).edge (MaxSim.Tracks.threshold n m) i j ↔ MaxSim.Cubic.hit3 A i j",
+  "MaxSim.Tracks.degree": "@MaxSim.Tracks.degree : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (j : MaxSim.Cubic.C n m),\n  Eq.{1} (Finset.card.{0} ((MaxSim.Tracks.instance5 A).neighbours (MaxSim.Tracks.threshold n m) j)) 3",
+  "MaxSim.Tracks.degree_row": "@MaxSim.Tracks.degree_row : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (i : MaxSim.Cubic.R n m),\n  LE.le.{0} (Finset.card.{0} {j | (MaxSim.Tracks.instance5 A).edge (MaxSim.Tracks.threshold n m) i j}) 3",
+  "MaxSim.Tracks.yes": "@MaxSim.Tracks.yes : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m),\n  MaxSim.SAT.satisfiable A →\n    ∃ X,\n      (MaxSim.Tracks.instance5 A).feasible X ∧\n        LT.lt.{0} (HAdd.hAdd.{0, 0, 0} (MaxSim.Tracks.threshold n m) (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.loss n m) 4))\n          ((MaxSim.Tracks.instance5 A).score X)",
+  "MaxSim.Tracks.no": "@MaxSim.Tracks.no : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m),\n  ¬MaxSim.SAT.satisfiable A →\n    ∀ {X : MaxSim.Cubic.C n m → MaxSim.Tracks.W},\n      (MaxSim.Tracks.instance5 A).feasible X →\n        LT.lt.{0} ((MaxSim.Tracks.instance5 A).score X)\n          (HSub.hSub.{0, 0, 0} (MaxSim.Tracks.threshold n m) (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.loss n m) 4))",
+  "MaxSim.Tracks.reset": "@MaxSim.Tracks.reset : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {X : MaxSim.Cubic.C n m → MaxSim.Tracks.W},\n  (MaxSim.Tracks.instance5 A).feasible X →\n    ∀ (p : MaxSim.Cubic.C n m),\n      Eq.{1} (X p) (MaxSim.Tracks.centre A p) →\n        LT.lt.{0} ((MaxSim.Tracks.instance5 A).score X)\n          (HSub.hSub.{0, 0, 0} (MaxSim.Tracks.threshold n m) (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.loss n m) 4))",
+  "MaxSim.Tracks.packet_query": "@MaxSim.Tracks.packet_query : ∀ {n m : ℕ} (i : MaxSim.Cubic.R n m),\n  MaxSim.Tracks.correct n m (MaxSim.Tracks.emitQ i) (MaxSim.Tracks.Q i)",
+  "MaxSim.Tracks.packet_centre": "@MaxSim.Tracks.packet_centre : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (p : MaxSim.Cubic.C n m),\n  MaxSim.Tracks.correct n m (MaxSim.Tracks.emitC A p) (MaxSim.Tracks.centre A p)",
+  "MaxSim.Tracks.packet_rival": "@MaxSim.Tracks.packet_rival : ∀ {m : ℕ},\n  LT.lt.{0} 0 m → ∀ (n : ℕ), MaxSim.Tracks.correct n m (MaxSim.Tracks.emitR n m) (MaxSim.Tracks.opponent n m)",
+  "MaxSim.Tracks.five_reduction": "@MaxSim.Tracks.five_reduction : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m),\n  LT.lt.{0} 0 m →\n    have P := MaxSim.Tracks.instance5 A;\n    have M := Fintype.card.{0} (MaxSim.Cubic.R n m);\n    have t := ∑ i, inner.{0, 0} ℝ (P.q i) (MaxSim.Tracks.opponent n m);\n    have Δ := HDiv.hDiv.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} 524288 (HPow.hPow.{0, 0, 0} (↑M) 5));\n    Eq.{1} M\n        (HAdd.hAdd.{0, 0, 0}\n          (HMul.hMul.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} n 1) (HMul.hMul.{0, 0, 0} 8 (HAdd.hAdd.{0, 0, 0} m 1))) m) ∧\n      Eq.{1} (Fintype.card.{0} (MaxSim.Cubic.C n m))\n          (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 6 (HAdd.hAdd.{0, 0, 0} n 1)) (HAdd.hAdd.{0, 0, 0} m 1)) ∧\n        LT.lt.{0} 0 Δ ∧\n          (∀ (i : MaxSim.Cubic.R n m),\n              Eq.{1} (norm.{0} (P.q i)) 1 ∧ MaxSim.Tracks.correct n m (MaxSim.Tracks.emitQ i) (P.q i)) ∧\n            (∀ (j : MaxSim.Cubic.C n m),\n                Eq.{1} (P.r j) (1 / 4) ∧\n                  LE.le.{0} (norm.{0} (P.c j)) (1 / 4) ∧ MaxSim.Tracks.correct n m (MaxSim.Tracks.emitC A j) (P.c j)) ∧\n              (LE.le.{0} (norm.{0} (MaxSim.Tracks.opponent n m)) 1 ∧\n                  MaxSim.Tracks.correct n m (MaxSim.Tracks.emitR n m) (MaxSim.Tracks.opponent n m)) ∧\n                (∀ (j : MaxSim.Cubic.C n m), Eq.{1} (Finset.card.{0} (P.neighbours t j)) 3) ∧\n                  (∀ (i : MaxSim.Cubic.R n m), LE.le.{0} (Finset.card.{0} {j | P.edge t i j}) 3) ∧\n                    (∀ (i : MaxSim.Cubic.R n m) (j : MaxSim.Cubic.C n m), P.edge t i j ↔ MaxSim.Cubic.hit3 A i j) ∧\n                      (MaxSim.SAT.satisfiable A → ∃ X, P.feasible X ∧ LT.lt.{0} (HAdd.hAdd.{0, 0, 0} t Δ) (P.score X)) ∧\n                        (¬MaxSim.SAT.satisfiable A →\n                            ∀ (X : MaxSim.Cubic.C n m → MaxSim.Tracks.W),\n                              P.feasible X → LT.lt.{0} (P.score X) (HSub.hSub.{0, 0, 0} t Δ)) ∧\n                          (∀ (X : MaxSim.Cubic.C n m → MaxSim.Tracks.W),\n                              P.feasible X →\n                                ∀ (j : MaxSim.Cubic.C n m),\n                                  Eq.{1} (X j) (P.c j) → LT.lt.{0} (P.score X) (HSub.hSub.{0, 0, 0} t Δ)) ∧\n                            (∀ (j : MaxSim.Cubic.C n m),\n                                P.needed (fun x => LT.lt.{0} t x) j ↔ MaxSim.SAT.satisfiable A) ∧\n                              (∀ (j : MaxSim.Cubic.C n m),\n                                  (∃ i, P.prefixTest (fun x => LT.lt.{0} t x) i (P.upper i j)) ↔\n                                    MaxSim.SAT.satisfiable A) ∧\n                                ∀ (read : Set.{0} (MaxSim.Cubic.C n m)),\n                                  MaxSim.Tracks.knows A read ↔ MaxSim.SAT.satisfiable A → Eq.{1} read Set.univ.{0}",
+  "MaxSim.Tracks.world_score": "@MaxSim.Tracks.world_score : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {b : MaxSim.Cubic.C n m → Bool},\n  MaxSim.Cubic.solves A b →\n    ∀ {t : ℝ},\n      LE.le.{0} 0 t →\n        Eq.{1} ((MaxSim.Tracks.instance5 A).score (MaxSim.Tracks.world A b t))\n          (HMul.hMul.{0, 0, 0} (↑(MaxSim.Tracks.size n m))\n            (HAdd.hAdd.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.width n m) 16)\n              (HMul.hMul.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} t 4) (MaxSim.Tracks.north n m))))",
+  "MaxSim.Tracks.peak": "MaxSim.Tracks.peak : ∀ (n m : ℕ),\n  Eq.{1}\n    (HMul.hMul.{0, 0, 0} (↑(MaxSim.Tracks.size n m))\n      (HAdd.hAdd.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.width n m) 16)\n        (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.north n m) 4)))\n    (HAdd.hAdd.{0, 0, 0} (MaxSim.Tracks.threshold n m)\n      (HDiv.hDiv.{0, 0, 0} (HMul.hMul.{0, 0, 0} 15 (MaxSim.Tracks.loss n m)) 32))",
+  "MaxSim.Tracks.illegal": "@MaxSim.Tracks.illegal : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {b : MaxSim.Cubic.C n m → Bool},\n  ¬MaxSim.Cubic.solves A b →\n    LE.le.{0} ((MaxSim.Tracks.instance5 A).score (MaxSim.Tracks.world A b 1))\n      (HSub.hSub.{0, 0, 0} (MaxSim.Tracks.threshold n m)\n        (HDiv.hDiv.{0, 0, 0} (HMul.hMul.{0, 0, 0} 17 (MaxSim.Tracks.loss n m)) 32))",
+  "MaxSim.Tracks.discrete": "@MaxSim.Tracks.discrete : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (b : MaxSim.Cubic.C n m → Bool),\n  LE.le.{0} (MaxSim.Tracks.threshold n m) ((MaxSim.Tracks.instance5 A).score (MaxSim.Tracks.world A b 1)) ↔\n    MaxSim.Cubic.solves A b",
+  "MaxSim.Tracks.list_screen": "@MaxSim.Tracks.list_screen : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (i : MaxSim.Cubic.R n m) (p : MaxSim.Cubic.C n m),\n  MaxSim.Tracks.discreteEdge A i p ↔ (MaxSim.Tracks.instance5 A).edge (MaxSim.Tracks.threshold n m) i p",
+  "MaxSim.Tracks.assignment_perm": "@MaxSim.Tracks.assignment_perm : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {b : MaxSim.Cubic.C n m → Bool},\n  MaxSim.Cubic.solves A b → Function.Bijective.{1, 1} fun p => MaxSim.Cubic.resolve p (b p)",
+  "MaxSim.Tracks.perturb": "@MaxSim.Tracks.perturb : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {b d : MaxSim.Cubic.C n m → Bool},\n  LE.le.{0} (MaxSim.Tracks.threshold n m) ((MaxSim.Tracks.instance5 A).score (MaxSim.Tracks.world A b 1)) →\n    ∀ (p : MaxSim.Cubic.C n m),\n      (∀ (j : MaxSim.Cubic.C n m), Ne.{1} j p → Eq.{1} (b j) (d j)) →\n        Ne.{1} (b p) (d p) →\n          LE.le.{0} ((MaxSim.Tracks.instance5 A).score (MaxSim.Tracks.world A d 1))\n            (HSub.hSub.{0, 0, 0} (MaxSim.Tracks.threshold n m)\n              (HDiv.hDiv.{0, 0, 0} (HMul.hMul.{0, 0, 0} 17 (MaxSim.Tracks.loss n m)) 32))",
+  "MaxSim.Tracks.scale_ok": "MaxSim.Tracks.scale_ok : ∀ (n m : ℕ),\n  LT.lt.{0} 0 (MaxSim.Tracks.tieScale n m) ∧ LT.lt.{0} (MaxSim.Tracks.tieScale n m) 1",
+  "MaxSim.Tracks.exact_tie": "@MaxSim.Tracks.exact_tie : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {b : MaxSim.Cubic.C n m → Bool},\n  MaxSim.Cubic.solves A b →\n    (MaxSim.Tracks.instance5 A).feasible (MaxSim.Tracks.world A b (MaxSim.Tracks.tieScale n m)) ∧\n      Eq.{1} ((MaxSim.Tracks.instance5 A).score (MaxSim.Tracks.world A b (MaxSim.Tracks.tieScale n m)))\n        (MaxSim.Tracks.threshold n m)",
+  "MaxSim.Four.height_query": "@MaxSim.Four.height_query : ∀ {n m : ℕ} [NeZero.{0} m] (A : MaxSim.SAT.CNF n m) (i : MaxSim.Four.Row A),\n  MaxSim.Four.Represents (Fintype.card.{0} (MaxSim.Four.Row A)) (MaxSim.Four.inputQ A i) (MaxSim.Four.query A i)",
+  "MaxSim.Four.height_center": "@MaxSim.Four.height_center : ∀ {n m : ℕ} [NeZero.{0} m] (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A)\n  (p : MaxSim.Four.Col A),\n  MaxSim.Four.Represents (Fintype.card.{0} (MaxSim.Four.Row A)) (MaxSim.Four.inputC A w p) (MaxSim.Four.center A w p)",
+  "MaxSim.Four.height_rival": "@MaxSim.Four.height_rival : ∀ {n m : ℕ} [NeZero.{0} m] (A : MaxSim.SAT.CNF n m),\n  MaxSim.Four.Represents (Fintype.card.{0} (MaxSim.Four.Row A)) (MaxSim.Four.inputY A)\n    (MaxSim.Four.rival (MaxSim.Four.param A))",
+  "MaxSim.Four.four_reduction": "@MaxSim.Four.four_reduction : ∀ {n m : ℕ} [inst : NeZero.{0} m] (A : MaxSim.SAT.CNF n m),\n  have w := MaxSim.Four.wire A;\n  have P := MaxSim.Four.model A w;\n  have count := Fintype.card.{0} (MaxSim.Four.Row A);\n  have t := ∑ i, inner.{0, 0} ℝ (P.q i) (MaxSim.Four.rival (MaxSim.Four.param A));\n  have δ := HDiv.hDiv.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} 131072 (HPow.hPow.{0, 0, 0} (↑count) 5));\n  Eq.{1} count\n      (HAdd.hAdd.{0, 0, 0}\n        (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} 11 (Fintype.card.{0} (MaxSim.Four.Edge A)))\n          (HMul.hMul.{0, 0, 0} 9 (Fintype.card.{0} (MaxSim.Four.Pos m))))\n        m) ∧\n    Eq.{1} (Fintype.card.{0} (MaxSim.Four.Col A))\n        (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} 8 (Fintype.card.{0} (MaxSim.Four.Edge A)))\n          (HMul.hMul.{0, 0, 0} 7 (Fintype.card.{0} (MaxSim.Four.Pos m)))) ∧\n      LT.lt.{0} 0 δ ∧\n        (∀ (i : MaxSim.Four.Row A),\n            Eq.{1} (norm.{0} (P.q i)) 1 ∧ MaxSim.Four.Represents count (MaxSim.Four.inputQ A i) (P.q i)) ∧\n          (∀ (i k : MaxSim.Four.Row A), LT.lt.{0} (1 / 4) (inner.{0, 0} ℝ (P.q i) (P.q k))) ∧\n            (∀ (j : MaxSim.Four.Col A),\n                Eq.{1} (P.r j) (1 / 4) ∧\n                  LE.le.{0} (norm.{0} (P.c j)) (1 / 4) ∧\n                    MaxSim.Four.Represents count (MaxSim.Four.inputC A w j) (P.c j)) ∧\n              (LE.le.{0} (norm.{0} (MaxSim.Four.rival (MaxSim.Four.param A))) 1 ∧\n                  MaxSim.Four.Represents count (MaxSim.Four.inputY A) (MaxSim.Four.rival (MaxSim.Four.param A))) ∧\n                (∀ (i : MaxSim.Four.Row A), LE.le.{0} (Finset.card.{0} {j | P.edge t i j}) 3) ∧\n                  (∀ (j : MaxSim.Four.Col A), Eq.{1} (Finset.card.{0} {i | P.edge t i j}) 3) ∧\n                    (∀ (i : MaxSim.Four.Row A) (j : MaxSim.Four.Col A),\n                        P.edge t i j ↔ Membership.mem.{0, 0} (MaxSim.Four.members A w i) j) ∧\n                      (∀ (i : MaxSim.Four.Row A) (j : MaxSim.Four.Col A), MaxSim.Four.binEdge A w i j ↔ P.edge t i j) ∧\n                        (MaxSim.SAT.satisfiable A →\n                            ∃ b,\n                              P.feasible (MaxSim.Four.two A w b) ∧\n                                LT.lt.{0} (HAdd.hAdd.{0, 0, 0} t δ) (P.score (MaxSim.Four.two A w b))) ∧\n                          (¬MaxSim.SAT.satisfiable A →\n                              ∀ (X : MaxSim.Four.Col A → MaxSim.Four.Space),\n                                P.feasible X → LT.lt.{0} (P.score X) (HSub.hSub.{0, 0, 0} t δ)) ∧\n                            (∀ (X : MaxSim.Four.Col A → MaxSim.Four.Space),\n                                P.feasible X →\n                                  ∀ (j : MaxSim.Four.Col A),\n                                    Eq.{1} (X j) (P.c j) → LT.lt.{0} (P.score X) (HSub.hSub.{0, 0, 0} t δ)) ∧\n                              (∀ (b : MaxSim.Four.Col A → Bool),\n                                  LE.le.{0} t (P.score (MaxSim.Four.two A w b)) ↔ MaxSim.Four.legal A w b) ∧\n                                ∀ (j : MaxSim.Four.Col A) (b d : MaxSim.Four.Col A → Bool),\n                                  LE.le.{0} t (P.score (MaxSim.Four.two A w b)) →\n                                    (∀ (k : MaxSim.Four.Col A), Ne.{1} k j → Eq.{1} (b k) (d k)) →\n                                      Ne.{1} (b j) (d j) →\n                                        LT.lt.{0} (P.score (MaxSim.Four.two A w d)) (HSub.hSub.{0, 0, 0} t δ)",
+  "MaxSim.Four.rows": "@MaxSim.Four.rows : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) (i : MaxSim.Four.Row A),\n  Finset.Nonempty.{0} (MaxSim.Four.members A w i) ∧ LE.le.{0} (Finset.card.{0} (MaxSim.Four.members A w i)) 3",
+  "MaxSim.Four.legal_iff": "@MaxSim.Four.legal_iff : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) (b : MaxSim.Four.Col A → Bool),\n  MaxSim.Four.legal A w b ↔ MaxSim.Four.Rules A w b",
+  "MaxSim.Cubic.reduction": "@MaxSim.Cubic.reduction : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m),\n  have F := MaxSim.Cubic.gadget A;\n  have M := F.model;\n  have s := Fintype.card.{0} (MaxSim.Cubic.R n m);\n  have z := MaxSim.Frame.sizeBound s;\n  have d := MaxSim.Cubic.delta s;\n  have t := ∑ i, inner.{0, 0} ℝ (M.q i) (MaxSim.Frame.opp (MaxSim.Cubic.R n m));\n  Eq.{1} s\n      (HAdd.hAdd.{0, 0, 0}\n        (HMul.hMul.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} n 1) (HMul.hMul.{0, 0, 0} 8 (HAdd.hAdd.{0, 0, 0} m 1))) m) ∧\n    Eq.{1} (Fintype.card.{0} (MaxSim.Cubic.C n m))\n        (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 6 (HAdd.hAdd.{0, 0, 0} n 1)) (HAdd.hAdd.{0, 0, 0} m 1)) ∧\n      LT.lt.{0} 0 d ∧\n        (∀ (i : MaxSim.Cubic.R n m), Eq.{1} (norm.{0} (M.q i)) 1 ∧ MaxSim.Frame.height (M.q i) z) ∧\n          (∀ (j : MaxSim.Cubic.C n m),\n              Eq.{1} (M.r j) (1 / 4) ∧ LE.le.{0} (norm.{0} (M.c j)) (1 / 4) ∧ MaxSim.Frame.height (M.c j) z) ∧\n            (LE.le.{0} (norm.{0} (MaxSim.Frame.opp (MaxSim.Cubic.R n m))) 1 ∧\n                MaxSim.Frame.height (MaxSim.Frame.opp (MaxSim.Cubic.R n m)) z) ∧\n              (∀ (j : MaxSim.Cubic.C n m), Eq.{1} (Finset.card.{0} (M.neighbours t j)) 3) ∧\n                (∀ (i : MaxSim.Cubic.R n m), LE.le.{0} (Finset.card.{0} {j | M.edge t i j}) 3) ∧\n                  (∀ (i : MaxSim.Cubic.R n m) (j : MaxSim.Cubic.C n m), M.edge t i j ↔ MaxSim.Cubic.hit3 A i j) ∧\n                    (MaxSim.SAT.satisfiable A → ∃ X, M.feasible X ∧ LT.lt.{0} (HAdd.hAdd.{0, 0, 0} t d) (M.score X)) ∧\n                      (¬MaxSim.SAT.satisfiable A →\n                          ∀ (X : MaxSim.Cubic.C n m → MaxSim.Frame.V),\n                            M.feasible X → LT.lt.{0} (M.score X) (HSub.hSub.{0, 0, 0} t d)) ∧\n                        (∀ (X : MaxSim.Cubic.C n m → MaxSim.Frame.V),\n                            M.feasible X →\n                              ∀ (j : MaxSim.Cubic.C n m),\n                                Eq.{1} (X j) (M.c j) → LT.lt.{0} (M.score X) (HSub.hSub.{0, 0, 0} t d)) ∧\n                          ∀ (read : Set.{0} (MaxSim.Cubic.C n m)),\n                            MaxSim.Cubic.determines A read ↔ MaxSim.SAT.satisfiable A → Eq.{1} read Set.univ.{0}",
+  "MaxSim.Cubic.all_or_nothing": "@MaxSim.Cubic.all_or_nothing : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (read : Set.{0} (MaxSim.Cubic.C n m)),\n  MaxSim.Cubic.determines A read ↔ MaxSim.SAT.satisfiable A → Eq.{1} read Set.univ.{0}",
+  "MaxSim.Cubic.target_degree": "@MaxSim.Cubic.target_degree : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (j : MaxSim.Cubic.C n m),\n  Eq.{1} (Finset.card.{0} ((MaxSim.Cubic.gadget A).model.neighbours (MaxSim.Cubic.gadget A).target j)) 3",
+  "MaxSim.Four.minus_link": "@MaxSim.Four.minus_link : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) (i : MaxSim.Four.Minus A)\n  (p : MaxSim.Four.Col A), Membership.mem.{0, 0} (MaxSim.Four.negative A w i) p ↔ Eq.{1} i (MaxSim.Four.single A w p)",
+  "MaxSim.Four.plus_link": "@MaxSim.Four.plus_link : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (i : MaxSim.Four.Plus A) (p : MaxSim.Four.Col A),\n  Membership.mem.{0, 0} (MaxSim.Four.positive A i) p ↔\n    Eq.{1} i (MaxSim.Four.duo A p).1 ∨ Eq.{1} i (MaxSim.Four.duo A p).2",
+  "MaxSim.Four.list_bound": "@MaxSim.Four.list_bound : ∀ {m a b c : ℕ},\n  LT.lt.{0} 0 m →\n    LE.le.{0} a m →\n      LE.le.{0} b m →\n        LE.le.{0} c m → LE.le.{0} (HMul.hMul.{0, 0, 0} 5 (MaxSim.Four.emitC m a b c).den) (MaxSim.Four.bound m)",
+  "MaxSim.Four.listed": "@MaxSim.Four.listed : ∀ {m a b c : ℕ} {v : MaxSim.Four.Space} (s : Bool),\n  LT.lt.{0} 0 m →\n    LE.le.{0} a m →\n      LE.le.{0} b m →\n        LE.le.{0} c m →\n          MaxSim.Four.Represents m (MaxSim.Four.emitC m a b c) v →\n            LE.le.{0} (norm.{0} v) (1 / 4) →\n              MaxSim.Four.Represents m (MaxSim.Four.shifts m a b c s)\n                (HAdd.hAdd.{0, 0, 0} v (HSMul.hSMul.{0, 0, 0} (1 / 4) (MaxSim.Four.pole s)))",
+  "MaxSim.Four.height_list": "@MaxSim.Four.height_list : ∀ {m n : ℕ} [NeZero.{0} m] (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A)\n  (j : MaxSim.Four.Col A) (s : Bool),\n  MaxSim.Four.Represents (Fintype.card.{0} (MaxSim.Four.Row A)) (MaxSim.Four.inputList A w j s)\n    (MaxSim.Four.choice A w j s)",
+  "MaxSim.Four.adjusted": "@MaxSim.Four.adjusted : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [NeZero.{0} m]\n  (i : MaxSim.Four.Row A) (p : MaxSim.Four.Col A),\n  Eq.{1} (MaxSim.Four.binUpper A w i p)\n    (HSub.hSub.{0, 0, 0} ((MaxSim.Four.model A w).upper i p)\n      (HDiv.hDiv.{0, 0, 0}\n        (MaxSim.Four.singleLoss (MaxSim.Four.eps (Fintype.card.{0} (MaxSim.Four.Row A))) (MaxSim.Four.param A i)) 4))",
+  "MaxSim.Four.same_screen": "@MaxSim.Four.same_screen : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  (i : MaxSim.Four.Row A) (p : MaxSim.Four.Col A),\n  MaxSim.Four.binEdge A w i p ↔ (MaxSim.Four.model A w).edge (MaxSim.Four.cutoff A) i p",
+  "MaxSim.Four.binary_necessary": "@MaxSim.Four.binary_necessary : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  (b : MaxSim.Four.Col A → Bool),\n  LE.le.{0}\n      (HSub.hSub.{0, 0, 0} (MaxSim.Four.cutoff A)\n        (HDiv.hDiv.{0, 0, 0} (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))) 4))\n      ((MaxSim.Four.model A w).score (MaxSim.Four.two A w b)) →\n    MaxSim.Four.legal A w b",
+  "MaxSim.Four.flip_loses": "@MaxSim.Four.flip_loses : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  (p : MaxSim.Four.Col A) (b d : MaxSim.Four.Col A → Bool),\n  LE.le.{0} (MaxSim.Four.cutoff A) ((MaxSim.Four.model A w).score (MaxSim.Four.two A w b)) →\n    (∀ (j : MaxSim.Four.Col A), Ne.{1} j p → Eq.{1} (b j) (d j)) →\n      Ne.{1} (b p) (d p) →\n        LT.lt.{0} ((MaxSim.Four.model A w).score (MaxSim.Four.two A w d))\n          (HSub.hSub.{0, 0, 0} (MaxSim.Four.cutoff A)\n            (HDiv.hDiv.{0, 0, 0} (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))) 4))",
+  "MaxSim.Four.Rules.one": "@MaxSim.Four.Rules.one : ∀ {n m : ℕ} {A : MaxSim.SAT.CNF n m} {w : MaxSim.Four.Wiring A} {b : MaxSim.Four.Col A → Bool},\n  MaxSim.Four.Rules A w b →\n    ∀ (i : Fin m) (k j : Fin 3),\n      Eq.{1} (b (MaxSim.Four.term A (Prod.mk.{0, 0} i k))) false →\n        Eq.{1} (b (MaxSim.Four.term A (Prod.mk.{0, 0} i j))) false → Eq.{1} k j",
+  "MaxSim.Four.existence": "@MaxSim.Four.existence : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A),\n  (∃ b, MaxSim.Four.legal A w b) ↔ MaxSim.SAT.satisfiable A",
+  "MaxSim.Four.isolated": "@MaxSim.Four.isolated : ∀ {n m : ℕ} {A : MaxSim.SAT.CNF n m} {w : MaxSim.Four.Wiring A} {b : MaxSim.Four.Col A → Bool}\n  (p : MaxSim.Four.Col A) {b' : MaxSim.Four.Col A → Bool},\n  MaxSim.Four.legal A w b →\n    MaxSim.Four.legal A w b' → (∀ (j : MaxSim.Four.Col A), Ne.{1} j p → Eq.{1} (b j) (b' j)) → Eq.{1} (b p) (b' p)",
+  "MaxSim.Tracks.group_count": "@MaxSim.Tracks.group_count : ∀ {n m : ℕ} (f : MaxSim.Cubic.R n m → MaxSim.Cubic.C n m),\n  Eq.{1} (∑ p, ↑(Finset.card.{0} (MaxSim.Model.fibre f p))) ↑(MaxSim.Tracks.size n m)",
+  "MaxSim.Tracks.value_high": "@MaxSim.Tracks.value_high : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {X : MaxSim.Cubic.C n m → MaxSim.Tracks.W}\n  {f : MaxSim.Cubic.R n m → MaxSim.Cubic.C n m},\n  (MaxSim.Tracks.instance5 A).feasible X →\n    LE.le.{0} (HSub.hSub.{0, 0, 0} (MaxSim.Tracks.threshold n m) (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.loss n m) 4))\n        ((MaxSim.Tracks.instance5 A).score X) →\n      (∀ (i : MaxSim.Cubic.R n m),\n          Eq.{1} ((MaxSim.Tracks.instance5 A).row X i) (inner.{0, 0} ℝ (MaxSim.Tracks.Q i) (X (f i)))) →\n        Eq.{1} ((MaxSim.Tracks.instance5 A).value f) (MaxSim.Tracks.valueYes n m)",
+  "MaxSim.Tracks.enclose": "@MaxSim.Tracks.enclose : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {X : MaxSim.Cubic.C n m → MaxSim.Tracks.W},\n  (MaxSim.Tracks.instance5 A).feasible X →\n    LE.le.{0} (HSub.hSub.{0, 0, 0} (MaxSim.Tracks.threshold n m) (HDiv.hDiv.{0, 0, 0} (MaxSim.Tracks.loss n m) 4))\n        ((MaxSim.Tracks.instance5 A).score X) →\n      LE.le.{0} ((MaxSim.Tracks.instance5 A).score X) (MaxSim.Tracks.valueYes n m) ∧\n        ∃ Y,\n          (MaxSim.Tracks.instance5 A).feasible Y ∧\n            LE.le.{0} (MaxSim.Tracks.valueYes n m) ((MaxSim.Tracks.instance5 A).score Y)",
+  "MaxSim.Tracks.optimal": "@MaxSim.Tracks.optimal : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m),\n  MaxSim.SAT.satisfiable A →\n    IsGreatest.{0}\n      (Set.ofPred.{0} fun z =>\n        ∃ X, (MaxSim.Tracks.instance5 A).feasible X ∧ Eq.{1} ((MaxSim.Tracks.instance5 A).score X) z)\n      (HSub.hSub.{0, 0, 0} (HMul.hMul.{0, 0, 0} (↑(MaxSim.Tracks.size n m)) (MaxSim.Tracks.top n m))\n        (HMul.hMul.{0, 0, 0} (HSub.hSub.{0, 0, 0} ↑(MaxSim.Tracks.size n m) ↑(Fintype.card.{0} (MaxSim.Cubic.C n m)))\n          (HDiv.hDiv.{0, 0, 0}\n            (HSub.hSub.{0, 0, 0} 2\n              √(HAdd.hAdd.{0, 0, 0} 2 (HMul.hMul.{0, 0, 0} 2 (HPow.hPow.{0, 0, 0} (MaxSim.Tracks.north n m) 2))))\n            4)))",
+  "MaxSim.Four.number_rows": "@MaxSim.Four.number_rows : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m),\n  Eq.{1} (Fintype.card.{0} (MaxSim.Four.Row A))\n    (HAdd.hAdd.{0, 0, 0}\n      (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} 11 (Fintype.card.{0} (MaxSim.Four.Edge A)))\n        (HMul.hMul.{0, 0, 0} 9 (Fintype.card.{0} (MaxSim.Four.Pos m))))\n      m)",
+  "MaxSim.Four.number_cols": "@MaxSim.Four.number_cols : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m),\n  Eq.{1} (Fintype.card.{0} (MaxSim.Four.Col A))\n    (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} 8 (Fintype.card.{0} (MaxSim.Four.Edge A)))\n      (HMul.hMul.{0, 0, 0} 7 (Fintype.card.{0} (MaxSim.Four.Pos m))))",
+  "MaxSim.Four.label_inj": "@MaxSim.Four.label_inj : ∀ {α : Type} [inst : Fintype.{0} α] [inst_1 : Encodable.{0} α],\n  Function.Injective.{1, 1} MaxSim.Four.label",
+  "MaxSim.Four.order_inj": "@MaxSim.Four.order_inj : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m), Function.Injective.{1, 1} (MaxSim.Four.order A)",
+  "MaxSim.Four.consecutive": "@MaxSim.Four.consecutive : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (j : MaxSim.Four.Col A),\n  Eq.{1} (MaxSim.Four.order A (MaxSim.Four.duo A j).2)\n    (HAdd.hAdd.{0, 0, 0} (MaxSim.Four.order A (MaxSim.Four.duo A j).1) 1)",
+  "MaxSim.Four.num_lt": "@MaxSim.Four.num_lt : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (i : MaxSim.Four.Row A),\n  LT.lt.{0} (MaxSim.Four.num A i) (Fintype.card.{0} (MaxSim.Four.Row A))",
+  "MaxSim.Four.sep": "@MaxSim.Four.sep : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {i k : MaxSim.Four.Row A},\n  Eq.{1} (MaxSim.Four.sign A i) (MaxSim.Four.sign A k) → Eq.{1} (MaxSim.Four.num A i) (MaxSim.Four.num A k) → Eq.{1} i k",
+  "MaxSim.Four.query_packet": "@MaxSim.Four.query_packet : ∀ {m : ℕ},\n  LT.lt.{0} 0 m →\n    ∀ (a : ℕ),\n      LT.lt.{0} a m →\n        ∀ (s : Bool),\n          MaxSim.Four.Represents m (MaxSim.Four.emitQ m (HAdd.hAdd.{0, 0, 0} a 1) s)\n            (MaxSim.Four.arc s (HMul.hMul.{0, 0, 0} (MaxSim.Four.eps m) (MaxSim.Four.grid m a)))",
+  "MaxSim.Four.point_packet": "@MaxSim.Four.point_packet : ∀ {m a b c : ℕ},\n  LT.lt.{0} 0 m →\n    LT.lt.{0} a m →\n      LT.lt.{0} b m →\n        LT.lt.{0} c m →\n          MaxSim.Four.Represents m\n            (MaxSim.Four.emitC m (HAdd.hAdd.{0, 0, 0} a 1) (HAdd.hAdd.{0, 0, 0} b 1) (HAdd.hAdd.{0, 0, 0} c 1))\n            (MaxSim.Four.point (MaxSim.Four.eps m) (MaxSim.Four.grid m a) (MaxSim.Four.grid m b) (MaxSim.Four.grid m c))",
+  "MaxSim.Four.price_int": "@MaxSim.Four.price_int : ∀ {I : Type} [inst : Fintype.{0} I] [Nonempty.{1} I] (idx : I → ℕ),\n  Eq.{1}\n    (HMul.hMul.{0, 0, 0} (↑(MaxSim.Four.emitY (Fintype.card.{0} I) (MaxSim.Four.squares idx)).den)\n      (HMul.hMul.{0, 0, 0} (5 / 4) (MaxSim.Four.axis fun i => MaxSim.Four.grid (Fintype.card.{0} I) (idx i))))\n    (HMul.hMul.{0, 0, 0} 5\n      (HSub.hSub.{0, 0, 0}\n        (HAdd.hAdd.{0, 0, 0}\n          (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 16 ↑(MaxSim.Four.scale (Fintype.card.{0} I)))\n            (HPow.hPow.{0, 0, 0} (↑(Fintype.card.{0} I)) 3))\n          (HMul.hMul.{0, 0, 0} 8 ↑(MaxSim.Four.squares idx)))\n        1))",
+  "MaxSim.Four.rival_packet": "@MaxSim.Four.rival_packet : ∀ {I : Type} [inst : Fintype.{0} I] [Nonempty.{1} I] (idx : I → ℕ),\n  (∀ (i : I), LT.lt.{0} (idx i) (Fintype.card.{0} I)) →\n    MaxSim.Four.Represents (Fintype.card.{0} I) (MaxSim.Four.emitY (Fintype.card.{0} I) (MaxSim.Four.squares idx))\n      (MaxSim.Four.rival fun i => MaxSim.Four.grid (Fintype.card.{0} I) (idx i))",
+  "MaxSim.Model.needed_iff": "@MaxSim.Model.needed_iff : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} J] [inst_4 : Nonempty.{1} J] (M : MaxSim.Model I J E) (win : ℝ → Prop)\n  [Nontrivial.{0} J],\n  Monotone.{0, 0} win →\n    (∀ (i : I), Ne.{1} (M.q i) 0) →\n      (∀ (j : J), LT.lt.{0} 0 (M.r j)) → ∀ (j : J), M.needed win j ↔ ∃ i, M.prefixTest win i (M.upper i j)",
+  "MaxSim.Model.prefix_mono": "@MaxSim.Model.prefix_mono : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} J] [inst_4 : Nonempty.{1} J] (M : MaxSim.Model I J E) (win : ℝ → Prop)\n  (i : I), Monotone.{0, 0} (M.prefixTest win i)",
+  "MaxSim.Reads.price": "@MaxSim.Reads.price : ∀ {I J E : Type} [inst : DecidableEq.{1} J] [inst_1 : Fintype.{0} J] [inst_2 : Nonempty.{1} J]\n  [inst_3 : Fintype.{0} I] [inst_4 : NormedAddCommGroup.{0} E] [inst_5 : InnerProductSpace.{0, 0} ℝ E]\n  (D : MaxSim.Model I J E) (T : ℝ) (choices : (J → Bool) → J → E) (P : Prop),\n  (∀ (j : J), LE.le.{0} 0 (D.r j)) →\n    (∀ (b d : J → Bool) (j : J), Eq.{1} (b j) (d j) → Eq.{1} (choices b j) (choices d j)) →\n      (∀ (b : J → Bool), D.feasible (choices b)) →\n        (P → ∃ b, LE.le.{0} T (D.score (choices b))) →\n          (¬P → ∀ (X : J → E), D.feasible X → LT.lt.{0} (D.score X) T) →\n            (∀ (X : J → E), D.feasible X → ∀ (p : J), Eq.{1} (X p) (D.c p) → LT.lt.{0} (D.score X) T) →\n              (∀ (b : J → Bool),\n                  LE.le.{0} T (D.score (choices b)) →\n                    ∀ (p : J) (d : J → Bool),\n                      (∀ (j : J), Ne.{1} j p → Eq.{1} (b j) (d j)) →\n                        Ne.{1} (b p) (d p) → LT.lt.{0} (D.score (choices d)) T) →\n                ∀ {δ B : ℝ},\n                  LE.le.{0} 0 δ →\n                    LE.le.{0} δ (1 / 2) →\n                      LE.le.{0} 0 B →\n                        (MaxSim.Reads.Within (MaxSim.Reads.Accept D T) D.feasible δ B ↔\n                            P →\n                              LE.le.{0}\n                                (HMul.hMul.{0, 0, 0} (HSub.hSub.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} 2 δ))\n                                  ↑(Fintype.card.{0} J))\n                                B) ∧\n                          (MaxSim.Reads.Within (MaxSim.Reads.Accept D T) (MaxSim.Reads.Binary choices) δ B ↔\n                            P →\n                              LE.le.{0}\n                                (HMul.hMul.{0, 0, 0} (HSub.hSub.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} 2 δ))\n                                  ↑(Fintype.card.{0} J))\n                                B)",
+  "MaxSim.Reads.five_price": "@MaxSim.Reads.five_price : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {δ B : ℝ},\n  LE.le.{0} 0 δ →\n    LE.le.{0} δ (1 / 2) →\n      LE.le.{0} 0 B →\n        have D := MaxSim.Tracks.instance5 A;\n        have test := MaxSim.Reads.Accept D (MaxSim.Tracks.threshold n m);\n        have cond :=\n          MaxSim.SAT.satisfiable A →\n            LE.le.{0}\n              (HMul.hMul.{0, 0, 0} (HSub.hSub.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} 2 δ))\n                ↑(Fintype.card.{0} (MaxSim.Cubic.C n m)))\n              B;\n        (MaxSim.Reads.Within test D.feasible δ B ↔ cond) ∧\n          (MaxSim.Reads.Within test (MaxSim.Reads.Binary fun b => MaxSim.Tracks.world A b 1) δ B ↔ cond)",
+  "MaxSim.Reads.four_price": "@MaxSim.Reads.four_price : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) {δ B : ℝ} [inst : NeZero.{0} m],\n  LE.le.{0} 0 δ →\n    LE.le.{0} δ (1 / 2) →\n      LE.le.{0} 0 B →\n        have w := MaxSim.Four.wire A;\n        have D := MaxSim.Four.model A w;\n        have test := MaxSim.Reads.Accept D (MaxSim.Four.cutoff A);\n        have cond :=\n          MaxSim.SAT.satisfiable A →\n            LE.le.{0}\n              (HMul.hMul.{0, 0, 0} (HSub.hSub.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} 2 δ))\n                ↑(Fintype.card.{0} (MaxSim.Four.Col A)))\n              B;\n        (MaxSim.Reads.Within test D.feasible δ B ↔ cond) ∧\n          (MaxSim.Reads.Within test (MaxSim.Reads.Binary (MaxSim.Four.two A w)) δ B ↔ cond)",
+  "MaxSim.Model.promised_matching": "@MaxSim.Model.promised_matching : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E]\n  [inst_1 : InnerProductSpace.{0, 0} ℝ E] [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} J] [inst_4 : Nonempty.{1} J]\n  (M : MaxSim.Model I J E) [inst_5 : DecidableEq.{1} I] [inst_6 : DecidableEq.{1} J] {T δ : ℝ},\n  LT.lt.{0} 0 δ →\n    (∀ (j : J), LE.le.{0} 0 (M.r j)) →\n      M.light T 2 →\n        M.eitherSide T δ →\n          ∀ (u : I → J → ℝ),\n            (∀ (i : I) (j : J),\n                LE.le.{0} (abs.{0} (HSub.hSub.{0, 0, 0} (u i j) (M.filterScore i j))) (HDiv.hDiv.{0, 0, 0} δ 8)) →\n              ∀ (w : J → Finset.{0} I → ℝ),\n                (∀ (f : I → J),\n                    (∀ (i : I), MaxSim.Model.screen T δ u i (f i)) →\n                      LE.le.{0} (abs.{0} (HSub.hSub.{0, 0, 0} (∑ j, w j (MaxSim.Model.fibre f j)) (M.value f)))\n                        (HDiv.hDiv.{0, 0, 0} δ 4)) →\n                  have G := fun j => {i | MaxSim.Model.screen T δ u i j};\n                  (∀ (j : J), LE.le.{0} (Finset.card.{0} (G j)) 2) ∧\n                    ((∃ X, M.feasible X ∧ LE.le.{0} T (M.score X)) ↔\n                      ∃ A P,\n                        MaxSim.Branch.matching G (fun x => EmptyCollection.emptyCollection.{0}) A P ∧\n                          LT.lt.{0} T (MaxSim.Branch.weight w A P))",
+  "MaxSim.Model.screen_keep": "@MaxSim.Model.screen_keep : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} J] [inst_4 : Nonempty.{1} J] (M : MaxSim.Model I J E) {T δ : ℝ},\n  LT.lt.{0} 0 δ →\n    ∀ (u : I → J → ℝ),\n      (∀ (i : I) (j : J),\n          LE.le.{0} (abs.{0} (HSub.hSub.{0, 0, 0} (u i j) (M.filterScore i j))) (HDiv.hDiv.{0, 0, 0} δ 8)) →\n        ∀ {X : J → E},\n          M.feasible X →\n            LE.le.{0} (HAdd.hAdd.{0, 0, 0} T δ) (M.score X) →\n              ∀ {i : I} {j : J}, Eq.{1} (M.row X i) (inner.{0, 0} ℝ (M.q i) (X j)) → MaxSim.Model.screen T δ u i j",
+  "MaxSim.Radical.compare_roots": "@MaxSim.Radical.compare_roots : ∀ {n k : ℕ} (a : Fin n → ℕ) (B : ℕ) [inst : NeZero.{0} n],\n  (∀ (i : Fin n), LT.lt.{0} 0 (a i)) →\n    (∀ (i : Fin n), LE.le.{0} (a i) (HPow.hPow.{0, 0, 0} B 2)) →\n      LT.lt.{0} 0 B →\n        LT.lt.{0} (HPow.hPow.{0, 0, 0} B 2) (HPow.hPow.{0, 0, 0} 4 k) →\n          ∀ (K : ℕ),\n            LE.le.{0} K (HMul.hMul.{0, 0, 0} n B) →\n              have M := MaxSim.Radical.problem a k B;\n              have t := ∑ r, inner.{0, 0} ℝ (M.q r) (MaxSim.Radical.Y B k K);\n              (∀ (i : Prod.{0, 0} (Fin n) Bool), Eq.{1} (norm.{0} (M.q i)) 1) ∧\n                (∀ (j : Fin n), LE.le.{0} (norm.{0} (M.c j)) (1 / 4)) ∧\n                  LE.le.{0} (norm.{0} (MaxSim.Radical.Y B k K)) 1 ∧\n                    (∀ (i : Prod.{0, 0} (Fin n) Bool) (j : Fin n), M.edge t i j ↔ Eq.{1} i.1 j) ∧\n                      (∀ (j : Fin n), Eq.{1} (Finset.card.{0} (M.neighbours t j)) 2) ∧\n                        ((∃ X, M.feasible X ∧ LE.le.{0} t (M.score X)) ↔ LE.le.{0} (↑K) (∑ i, √↑(a i)))",
+  "MaxSim.Radical.sum_value": "@MaxSim.Radical.sum_value : ∀ {n k : ℕ} (a : Fin n → ℕ) (B : ℕ),\n  (∀ (i : Fin n), LT.lt.{0} 0 (a i)) →\n    (∀ (i : Fin n), LE.le.{0} (a i) (HPow.hPow.{0, 0, 0} B 2)) →\n      LT.lt.{0} 0 B →\n        LT.lt.{0} (HPow.hPow.{0, 0, 0} B 2) (HPow.hPow.{0, 0, 0} 4 k) →\n          Eq.{1} ((MaxSim.Radical.problem a k B).value Prod.fst.{0, 0}) (MaxSim.Radical.bound n B (∑ j, √↑(a j)))",
+  "MaxSim.Radical.edge_iff": "@MaxSim.Radical.edge_iff : ∀ {n k : ℕ} (a : Fin n → ℕ) (B : ℕ) [inst : NeZero.{0} n],\n  (∀ (i : Fin n), LT.lt.{0} 0 (a i)) →\n    (∀ (i : Fin n), LE.le.{0} (a i) (HPow.hPow.{0, 0, 0} B 2)) →\n      LT.lt.{0} 0 B →\n        LT.lt.{0} (HPow.hPow.{0, 0, 0} B 2) (HPow.hPow.{0, 0, 0} 4 k) →\n          ∀ {K : ℕ},\n            LE.le.{0} K (HMul.hMul.{0, 0, 0} n B) →\n              ∀ (i : Prod.{0, 0} (Fin n) Bool) (j : Fin n),\n                (MaxSim.Radical.problem a k B).edge (MaxSim.Radical.bound n B ↑K) i j ↔ Eq.{1} i.1 j",
+  "MaxSim.Radical.coord_size": "@MaxSim.Radical.coord_size : ∀ {n k : ℕ},\n  Eq.{1} (Fintype.card.{0} (Sum.{0, 0} (Fin n) (Sum.{0, 0} (MaxSim.Radical.Aux k) (MaxSim.Radical.Aux k))))\n    (HAdd.hAdd.{0, 0, 0} n (HMul.hMul.{0, 0, 0} 6 k))",
+  "MaxSim.Radical.expand": "MaxSim.Radical.expand : ∀ (a k : ℕ),\n  Eq.{1} (∑ t, ∑ j, HPow.hPow.{0, 0, 0} (MaxSim.Radical.part a (↑t) j) 2)\n    (HMod.hMod.{0, 0, 0} a (HPow.hPow.{0, 0, 0} 4 k))",
+  "MaxSim.Ranking.exact_batch": "@MaxSim.Ranking.exact_batch : ∀ {I E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  {D B : Type} {Cols : D → Type} [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} D] [inst_4 : LinearOrder.{0} D]\n  [inst_5 : (d : D) → Fintype.{0} (Cols d)] [inst_6 : ∀ (d : D), Nonempty.{1} (Cols d)]\n  (M : (d : D) → MaxSim.Model I (Cols d) E) [FiniteDimensional.{0, 0} ℝ E] [∀ (d : D), Nontrivial.{0} (Cols d)] (k : ℕ)\n  (block : (d : D) → Cols d → B),\n  (∀ (d : D) (i : I), Ne.{1} ((M d).q i) 0) →\n    (∀ (d : D) (j : Cols d), LT.lt.{0} 0 ((M d).r j)) →\n      ∃ v,\n        MaxSim.Ranking.floors M v ∧\n          ∀ (buy : Set.{0} B), MaxSim.Ranking.sufficient M k block buy ↔ MaxSim.Ranking.required M k block v ⊆ buy",
+  "MaxSim.Ranking.least_iff": "@MaxSim.Ranking.least_iff : ∀ {I E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  {D B : Type} {Cols : D → Type} [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} D] [inst_4 : LinearOrder.{0} D]\n  [inst_5 : (d : D) → Fintype.{0} (Cols d)] [inst_6 : ∀ (d : D), Nonempty.{1} (Cols d)]\n  (M : (d : D) → MaxSim.Model I (Cols d) E) [∀ (d : D), Nontrivial.{0} (Cols d)] (k : ℕ) (block : (d : D) → Cols d → B)\n  (buy : Set.{0} B) {v : D → ℝ},\n  MaxSim.Ranking.floors M v →\n    (∀ (d : D) (i : I), Ne.{1} ((M d).q i) 0) →\n      (∀ (d : D) (j : Cols d), LT.lt.{0} 0 ((M d).r j)) →\n        (MaxSim.Ranking.sufficient M k block buy ↔ MaxSim.Ranking.required M k block v ⊆ buy)",
+  "MaxSim.Ranking.floors_exist": "@MaxSim.Ranking.floors_exist : ∀ {I E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  {D : Type} {Cols : D → Type} [inst_2 : Fintype.{0} I] [inst_3 : (d : D) → Fintype.{0} (Cols d)]\n  [inst_4 : ∀ (d : D), Nonempty.{1} (Cols d)] (M : (d : D) → MaxSim.Model I (Cols d) E) [FiniteDimensional.{0, 0} ℝ E],\n  (∀ (d : D) (j : Cols d), LE.le.{0} 0 ((M d).r j)) → ∃ v, MaxSim.Ranking.floors M v",
+  "MaxSim.Reads.Strategy.transcript": "@MaxSim.Reads.Strategy.transcript : ∀ {J E : Type} [inst : DecidableEq.{1} J] (X Y : J → E)\n  (s : MaxSim.Reads.Strategy J E),\n  (∀ (j : J), Membership.mem.{0, 0} (MaxSim.Reads.Strategy.looks X s) j → Eq.{1} (X j) (Y j)) →\n    Eq.{1} (MaxSim.Reads.Strategy.answer X s) (MaxSim.Reads.Strategy.answer Y s)",
+  "MaxSim.Reads.charge": "@MaxSim.Reads.charge : ∀ {J E : Type} [inst : DecidableEq.{1} J] (win : (J → E) → Prop) {X Y : J → E},\n  win X →\n    ¬win Y →\n      ∀ (j : J),\n        (∀ (k : J), Ne.{1} k j → Eq.{1} (X k) (Y k)) →\n          ∀ (s : MaxSim.Reads.Strategy J E),\n            LE.le.{0} 1\n              (HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} (MaxSim.Reads.probed X j s) (MaxSim.Reads.error win X s))\n                (MaxSim.Reads.error win Y s))",
+  "MaxSim.Reads.lower": "@MaxSim.Reads.lower : ∀ {J E : Type} [inst : DecidableEq.{1} J] (win : (J → E) → Prop) [inst_1 : Fintype.{0} J]\n  (feas : (J → E) → Prop) {k : ℕ} (w : Fin k → ℝ),\n  (∀ (t : Fin k), LE.le.{0} 0 (w t)) →\n    Eq.{1} (∑ t, w t) 1 →\n      ∀ (s : Fin k → MaxSim.Reads.Strategy J E) (δ : ℝ),\n        (∀ (X : J → E), feas X → LE.le.{0} (∑ t, HMul.hMul.{0, 0, 0} (w t) (MaxSim.Reads.error win X (s t))) δ) →\n          ∀ {X : J → E},\n            feas X →\n              win X →\n                MaxSim.Reads.Sensitive win feas X →\n                  LE.le.{0}\n                    (HMul.hMul.{0, 0, 0} (HSub.hSub.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} 2 δ)) ↑(Fintype.card.{0} J))\n                    (∑ t, HMul.hMul.{0, 0, 0} (w t) ↑(Finset.card.{0} (MaxSim.Reads.Strategy.looks X (s t))))",
+  "MaxSim.Reads.cost_iff": "@MaxSim.Reads.cost_iff : ∀ {J E : Type} [inst : DecidableEq.{1} J] (win : (J → E) → Prop) [inst_1 : Fintype.{0} J]\n  (feas : (J → E) → Prop) [Nonempty.{1} E] (P : Prop),\n  (P ↔ ∃ X, feas X ∧ win X) →\n    (∀ (X : J → E), feas X → win X → MaxSim.Reads.Sensitive win feas X) →\n      ∀ {δ B : ℝ},\n        LE.le.{0} 0 δ →\n          LE.le.{0} δ (1 / 2) →\n            LE.le.{0} 0 B →\n              (MaxSim.Reads.Within win feas δ B ↔\n                P →\n                  LE.le.{0}\n                    (HMul.hMul.{0, 0, 0} (HSub.hSub.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} 2 δ)) ↑(Fintype.card.{0} J)) B)",
+  "MaxSim.Frame.complete": "@MaxSim.Frame.complete : ∀ {I J : Type} [inst : Fintype.{0} I] (F : MaxSim.Frame I J) [Nonempty.{1} I]\n  [inst_2 : Fintype.{0} J] [inst_3 : Nonempty.{1} J],\n  F.colourable →\n    ∃ X,\n      F.model.feasible X ∧\n        LT.lt.{0} (HAdd.hAdd.{0, 0, 0} (MaxSim.Frame.barrier I) (HDiv.hDiv.{0, 0, 0} (MaxSim.Frame.gap I) 4))\n          (F.model.score X)",
+  "MaxSim.Frame.sound": "@MaxSim.Frame.sound : ∀ {I J : Type} [inst : Fintype.{0} I] (F : MaxSim.Frame I J) [Nonempty.{1} I]\n  [inst_2 : Fintype.{0} J] [inst_3 : Nonempty.{1} J] {X : J → MaxSim.Frame.V},\n  F.model.feasible X →\n    LE.le.{0} (HSub.hSub.{0, 0, 0} (MaxSim.Frame.barrier I) (HDiv.hDiv.{0, 0, 0} (MaxSim.Frame.gap I) 4))\n        (F.model.score X) →\n      F.colourable",
+  "MaxSim.Frame.reset": "@MaxSim.Frame.reset : ∀ {I J : Type} [inst : Fintype.{0} I] (F : MaxSim.Frame I J) [Nonempty.{1} I]\n  [inst_2 : Fintype.{0} J] [inst_3 : Nonempty.{1} J],\n  F.anchors →\n    ∀ {X : J → MaxSim.Frame.V},\n      F.model.feasible X →\n        ∀ (j : J),\n          Eq.{1} (X j) (F.model.c j) →\n            LT.lt.{0} (F.model.score X)\n              (HSub.hSub.{0, 0, 0} (MaxSim.Frame.barrier I) (HDiv.hDiv.{0, 0, 0} (MaxSim.Frame.gap I) 4))",
+  "MaxSim.SAT.decision": "@MaxSim.SAT.decision : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m),\n  (∃ X,\n      (MaxSim.SAT.data A).model.feasible X ∧\n        LE.le.{0} (MaxSim.Frame.barrier (MaxSim.SAT.Row n m)) ((MaxSim.SAT.data A).model.score X)) ↔\n    MaxSim.SAT.satisfiable A",
+  "MaxSim.SAT.active_iff": "@MaxSim.SAT.active_iff : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (i : MaxSim.SAT.Row n m) (j : MaxSim.SAT.Col n m),\n  (MaxSim.SAT.data A).model.edge (MaxSim.Frame.barrier (MaxSim.SAT.Row n m)) i j ↔ MaxSim.SAT.hit A i j",
+  "MaxSim.SAT.kills": "@MaxSim.SAT.kills : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (j : MaxSim.SAT.Col n m)\n  {X : MaxSim.SAT.Col n m → MaxSim.Frame.V},\n  (MaxSim.SAT.data A).model.feasible X →\n    Eq.{1} (X j) ((MaxSim.SAT.data A).model.c j) →\n      LT.lt.{0} ((MaxSim.SAT.data A).model.score X)\n        (HSub.hSub.{0, 0, 0} (MaxSim.Frame.barrier (MaxSim.SAT.Row n m))\n          (HDiv.hDiv.{0, 0, 0} (MaxSim.Frame.gap (MaxSim.SAT.Row n m)) 4))",
+  "MaxSim.SAT.mustRead": "@MaxSim.SAT.mustRead : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (j : MaxSim.SAT.Col n m),\n  (MaxSim.SAT.data A).model.needed (fun s => LE.le.{0} (MaxSim.Frame.barrier (MaxSim.SAT.Row n m)) s) j ↔\n    MaxSim.SAT.satisfiable A",
+  "MaxSim.Model.relaxed_screen": "@MaxSim.Model.relaxed_screen : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E]\n  [inst_1 : InnerProductSpace.{0, 0} ℝ E] (M : MaxSim.Model I J E) [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} J]\n  [inst_4 : Nonempty.{1} J] [inst_5 : DecidableEq.{1} J],\n  (∀ (i : I), Eq.{1} (norm.{0} (M.q i)) 1) →\n    (∀ (j : J), LE.le.{0} 0 (M.r j)) →\n      ∀ {T : ℝ} (ρ : J → ℝ),\n        (∀ (j : J), M.correlation (M.neighbours T j) (ρ j)) →\n          ∀ {X : J → E},\n            M.feasible X →\n              LE.le.{0} T (M.score X) →\n                ∀ {a : I} {p : J},\n                  Eq.{1} (M.row X a) (inner.{0, 0} ℝ (M.q a) (X p)) →\n                    ∃ f,\n                      (∀ (i : I), M.edge T i (f i)) ∧\n                        Eq.{1} (f a) p ∧ LE.le.{0} (M.relaxed ρ f) (HSub.hSub.{0, 0, 0} M.totalHi T)",
+  "MaxSim.Model.penalty_lower": "@MaxSim.Model.penalty_lower : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  (M : MaxSim.Model I J E),\n  (∀ (i : I), Eq.{1} (norm.{0} (M.q i)) 1) →\n    ∀ {s : Finset.{0} I} {ρ : ℝ},\n      M.correlation s ρ →\n        ∀ (j : J), LE.le.{0} 0 (M.r j) → LE.le.{0} (MaxSim.penalty (M.r j) ρ ↑(Finset.card.{0} s)) (M.loss j s)",
+  "MaxSim.marginal": "@MaxSim.marginal : ∀ {r ρ t : ℝ},\n  LE.le.{0} 0 r →\n    LE.le.{0} ρ 1 →\n      LE.le.{0} 1 t →\n        LE.le.{0} 0 (MaxSim.rad ρ (HSub.hSub.{0, 0, 0} t 1)) →\n          LE.le.{0} 0 (MaxSim.rad ρ t) →\n            LE.le.{0} 0 (MaxSim.rad ρ (HAdd.hAdd.{0, 0, 0} t 1)) →\n              LE.le.{0} (HSub.hSub.{0, 0, 0} (MaxSim.penalty r ρ t) (MaxSim.penalty r ρ (HSub.hSub.{0, 0, 0} t 1)))\n                (HSub.hSub.{0, 0, 0} (MaxSim.penalty r ρ (HAdd.hAdd.{0, 0, 0} t 1)) (MaxSim.penalty r ρ t))",
+  "MaxSim.Four.periodic": "@MaxSim.Four.periodic : ∀ {S : Type} [Fintype.{0} S] (e : Equiv.Perm.{1} S) (b : S → Bool),\n  (∀ (t : S), Eq.{1} (b t) true → Eq.{1} (b (e t)) true) → ∀ (t : S), Eq.{1} (b (e t)) (b t)",
+  "MaxSim.Four.join_cycles": "@MaxSim.Four.join_cycles : ∀ {V S : Type} [inst : DecidableEq.{1} S] (p : S → V) (r : V → S),\n  (∀ (v : V), Eq.{1} (p (r v)) v) →\n    ∀ (w : List.{0} S),\n      List.Nodup.{0} w →\n        (∀ (x : S), Membership.mem.{0, 0} w x → Ne.{1} x (r (p x))) →\n          have e := MaxSim.Four.splice p r w;\n          (∀ (s : S), Eq.{1} (p (e s)) (p s)) ∧\n            (∀ s ∉ w, Ne.{1} s (r (p s)) → Eq.{1} (e s) s) ∧\n              ∀ (b : S → Bool),\n                (∀ (s : S), Eq.{1} (b (e s)) (b s)) → ∀ (s : S), Membership.mem.{0, 0} w s → Eq.{1} (b s) (b (r (p s)))",
+  "MaxSim.Four.enum_mem": "@MaxSim.Four.enum_mem : ∀ {S : Type} [inst : Fintype.{0} S] [inst_1 : Encodable.{0} S] (x : S),\n  Membership.mem.{0, 0} (MaxSim.Four.enumAll S) x",
+  "MaxSim.Four.enum_nodup": "@MaxSim.Four.enum_nodup : ∀ {S : Type} [inst : Fintype.{0} S] [inst_1 : Encodable.{0} S],\n  List.Nodup.{0} (MaxSim.Four.enumAll S)",
+  "MaxSim.Tracks.balance": "@MaxSim.Tracks.balance : ∀ {n m : ℕ}, Eq.{1} (∑ i, MaxSim.Frame.sg (MaxSim.Cubic.shade i)) ↑(MaxSim.Tracks.surplus n m)",
+  "MaxSim.Tracks.norm_rival": "@MaxSim.Tracks.norm_rival : ∀ {n m : ℕ}, LT.lt.{0} 0 m → LE.le.{0} (norm.{0} (MaxSim.Tracks.opponent n m)) 1",
+  "MaxSim.Tracks.score_rival": "@MaxSim.Tracks.score_rival : ∀ {n m : ℕ},\n  Eq.{1} (∑ i, inner.{0, 0} ℝ (MaxSim.Tracks.Q i) (MaxSim.Tracks.opponent n m)) (MaxSim.Tracks.threshold n m)",
+  "MaxSim.Tracks.all_needed": "@MaxSim.Tracks.all_needed : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (read : Set.{0} (MaxSim.Cubic.C n m)),\n  MaxSim.Tracks.knows A read ↔ MaxSim.SAT.satisfiable A → Eq.{1} read Set.univ.{0}",
+  "MaxSim.Tracks.necessary": "@MaxSim.Tracks.necessary : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (j : MaxSim.Cubic.C n m),\n  (MaxSim.Tracks.instance5 A).needed (fun x => LT.lt.{0} (MaxSim.Tracks.threshold n m) x) j ↔ MaxSim.SAT.satisfiable A",
+  "MaxSim.Tracks.prefix_sat": "@MaxSim.Tracks.prefix_sat : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (j : MaxSim.Cubic.C n m),\n  (∃ i,\n      (MaxSim.Tracks.instance5 A).prefixTest (fun x => LT.lt.{0} (MaxSim.Tracks.threshold n m) x) i\n        ((MaxSim.Tracks.instance5 A).upper i j)) ↔\n    MaxSim.SAT.satisfiable A",
+  "MaxSim.Four.actual": "@MaxSim.Four.actual : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [NeZero.{0} m]\n  (i : MaxSim.Four.Row A) (p : MaxSim.Four.Col A),\n  have W := MaxSim.Four.curve (MaxSim.Four.eps (Fintype.card.{0} (MaxSim.Four.Row A))) (MaxSim.Four.param A i);\n  have u := (MaxSim.Four.model A w).upper i p;\n  (Membership.mem.{0, 0} (MaxSim.Four.members A w i) p → Eq.{1} u W) ∧\n    (p ∉ MaxSim.Four.members A w i →\n      LE.le.{0} u (HSub.hSub.{0, 0, 0} W (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A)))))",
+  "MaxSim.Four.opening": "@MaxSim.Four.opening : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) [NeZero.{0} m] (i k : MaxSim.Four.Row A),\n  LT.lt.{0} (1 / 4) (inner.{0, 0} ℝ (MaxSim.Four.query A i) (MaxSim.Four.query A k))",
+  "MaxSim.Four.screen": "@MaxSim.Four.screen : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  (i : MaxSim.Four.Row A) (p : MaxSim.Four.Col A),\n  (MaxSim.Four.model A w).edge (MaxSim.Four.cutoff A) i p ↔ Membership.mem.{0, 0} (MaxSim.Four.members A w i) p",
+  "MaxSim.Model.winner_edge": "@MaxSim.Model.winner_edge : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  (M : MaxSim.Model I J E) [inst_2 : Fintype.{0} J] [inst_3 : Nonempty.{1} J] [inst_4 : Fintype.{0} I] {X : J → E}\n  {T : ℝ},\n  M.feasible X →\n    LE.le.{0} T (M.score X) → ∀ {i : I} {j : J}, Eq.{1} (M.row X i) (inner.{0, 0} ℝ (M.q i) (X j)) → M.edge T i j",
+  "MaxSim.Shape.smooth_iff": "@MaxSim.Shape.smooth_iff : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  (M : MaxSim.Shape I J E) (win : ℝ → Prop) [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} J] [inst_4 : Nonempty.{1} J]\n  [Nontrivial.{0} J],\n  Monotone.{0, 0} win →\n    (∀ (i : I), Ne.{1} (M.q i) 0) →\n      (∀ (j : J), (M.dom j).smooth) → ∀ (j : J), M.needed win j ↔ ∃ i, M.prefixTest win i (M.upper i j)",
+  "MaxSim.Shape.strict_iff": "@MaxSim.Shape.strict_iff : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  (M : MaxSim.Shape I J E) [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} J] [inst_4 : Nonempty.{1} J]\n  [Nontrivial.{0} J] (T : ℝ),\n  (∀ (i : I), Ne.{1} (M.q i) 0) →\n    ∀ (j : J), M.needed (fun x => LT.lt.{0} T x) j ↔ ∃ i, M.prefixTest (fun x => LT.lt.{0} T x) i (M.upper i j)",
+  "MaxSim.Frame.query_norm": "MaxSim.Frame.query_norm : ∀ (s : Bool) (e z : ℝ), Eq.{1} (norm.{0} (MaxSim.Frame.query s e z)) 1",
+  "MaxSim.Frame.mixed": "@MaxSim.Frame.mixed : ∀ {I J : Type} [inst : Fintype.{0} I] (F : MaxSim.Frame I J) [Nonempty.{1} I] {i k : I},\n  Ne.{1} (F.sign i) (F.sign k) → LT.lt.{0} (norm.{0} (HAdd.hAdd.{0, 0, 0} (F.model.q i) (F.model.q k))) (17 / 10)",
+  "MaxSim.Frame.inside": "@MaxSim.Frame.inside : ∀ {I J : Type} [inst : Fintype.{0} I] (F : MaxSim.Frame I J) [Nonempty.{1} I] {i : I} {j : J},\n  F.link i j →\n    LE.le.{0} 0 (inner.{0, 0} ℝ (F.model.q i) (F.model.c j)) ∧\n      LE.le.{0} (inner.{0, 0} ℝ (F.model.q i) (F.model.c j))\n        (HDiv.hDiv.{0, 0, 0} (HPow.hPow.{0, 0, 0} (MaxSim.Frame.eps I) 3) 8)",
+  "MaxSim.Frame.outside": "@MaxSim.Frame.outside : ∀ {I J : Type} [inst : Fintype.{0} I] (F : MaxSim.Frame I J) [Nonempty.{1} I] {i : I} {j : J},\n  ¬F.link i j → LE.le.{0} (inner.{0, 0} ℝ (F.model.q i) (F.model.c j)) (Neg.neg.{0} (MaxSim.Frame.gap I))",
+  "MaxSim.Four.interpolate_score": "@MaxSim.Four.interpolate_score : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {b : MaxSim.Four.Col A → Bool},\n  MaxSim.Four.legal A w b →\n    ∀ {a : ℝ},\n      LE.le.{0} 0 a →\n        Eq.{1} ((MaxSim.Four.model A w).score (MaxSim.Four.interpolate A w b a))\n          (HAdd.hAdd.{0, 0, 0}\n            (HSub.hSub.{0, 0, 0} (MaxSim.Four.ideal (MaxSim.Four.param A))\n              (HDiv.hDiv.{0, 0, 0} (↑(Fintype.card.{0} (MaxSim.Four.Row A))) 4))\n            (HMul.hMul.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} a 4)\n              (HSub.hSub.{0, 0, 0} (↑(Fintype.card.{0} (MaxSim.Four.Row A)))\n                (MaxSim.Four.drift (MaxSim.Four.param A)))))",
+  "MaxSim.Four.attained_list": "@MaxSim.Four.attained_list : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {b : MaxSim.Four.Col A → Bool},\n  MaxSim.Four.legal A w b →\n    Eq.{1} ((MaxSim.Four.model A w).score (MaxSim.Four.two A w b)) (∑ i, MaxSim.Four.binBest A w i)",
+  "MaxSim.Four.fraction_ok": "@MaxSim.Four.fraction_ok : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) [NeZero.{0} m],\n  LT.lt.{0} 0 (MaxSim.Four.fraction A) ∧ LT.lt.{0} (MaxSim.Four.fraction A) 1",
+  "MaxSim.Four.tie_world": "@MaxSim.Four.tie_world : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {b : MaxSim.Four.Col A → Bool},\n  MaxSim.Four.legal A w b →\n    have X := MaxSim.Four.interpolate A w b (MaxSim.Four.fraction A);\n    (MaxSim.Four.model A w).feasible X ∧ Eq.{1} ((MaxSim.Four.model A w).score X) (MaxSim.Four.cutoff A)",
+  "MaxSim.Four.list_margins": "@MaxSim.Four.list_margins : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m],\n  LE.le.{0} (HDiv.hDiv.{0, 0, 0} (HMul.hMul.{0, 0, 0} 27 (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A)))) 64)\n      (HSub.hSub.{0, 0, 0} (∑ i, MaxSim.Four.binBest A w i) (MaxSim.Four.cutoff A)) ∧\n    LE.le.{0} (HSub.hSub.{0, 0, 0} (∑ i, MaxSim.Four.binBest A w i) (MaxSim.Four.cutoff A))\n      (HDiv.hDiv.{0, 0, 0} (HMul.hMul.{0, 0, 0} 9 (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A)))) 16)",
+  "MaxSim.Four.illegal_loss": "@MaxSim.Four.illegal_loss : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {b : MaxSim.Four.Col A → Bool},\n  ¬MaxSim.Four.legal A w b →\n    LE.le.{0} ((MaxSim.Four.model A w).score (MaxSim.Four.two A w b))\n      (HSub.hSub.{0, 0, 0} (∑ i, MaxSim.Four.binBest A w i) (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))))",
+  "MaxSim.Four.separated": "@MaxSim.Four.separated : ∀ {M a b x : ℕ},\n  LT.lt.{0} 0 M →\n    LT.lt.{0} a M →\n      LT.lt.{0} b M →\n        LT.lt.{0} x M →\n          Eq.{1} b a ∨ Eq.{1} b (HAdd.hAdd.{0, 0, 0} a 1) →\n            Ne.{1} x a →\n              Ne.{1} x b →\n                LE.le.{0} (MaxSim.Four.gap M)\n                  (MaxSim.Four.delta (MaxSim.Four.eps M) (MaxSim.Four.grid M x) (MaxSim.Four.grid M a)\n                    (MaxSim.Four.grid M b))",
+  "MaxSim.Four.scales": "@MaxSim.Four.scales : ∀ {M : ℕ},\n  LT.lt.{0} 0 M →\n    Eq.{1} (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑M) (HPow.hPow.{0, 0, 0} (MaxSim.Four.eps M) 2))\n      (HDiv.hDiv.{0, 0, 0} (MaxSim.Four.gap M) 16)",
+  "MaxSim.Four.g_closed": "MaxSim.Four.g_closed : ∀ (M : ℕ),\n  Eq.{1} (HDiv.hDiv.{0, 0, 0} (MaxSim.Four.gap M) 4)\n    (HDiv.hDiv.{0, 0, 0} 1 (HMul.hMul.{0, 0, 0} 131072 (HPow.hPow.{0, 0, 0} (↑M) 5)))",
+  "MaxSim.Four.strong_hit": "@MaxSim.Four.strong_hit : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [NeZero.{0} m]\n  {X : MaxSim.Four.Col A → MaxSim.Four.Space},\n  (MaxSim.Four.model A w).feasible X →\n    ∀ {i : MaxSim.Four.Row A} {j : MaxSim.Four.Col A},\n      MaxSim.Four.strong A X i j →\n        Membership.mem.{0, 0} (MaxSim.Four.members A w i) j ∧\n          LT.lt.{0} (HSub.hSub.{0, 0, 0} (1 / 4) (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))))\n            (inner.{0, 0} ℝ (MaxSim.Four.query A i) (HSub.hSub.{0, 0, 0} (X j) (MaxSim.Four.center A w j)))",
+  "MaxSim.Four.strong_agree": "@MaxSim.Four.strong_agree : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [NeZero.{0} m]\n  {X : MaxSim.Four.Col A → MaxSim.Four.Space},\n  (MaxSim.Four.model A w).feasible X →\n    ∀ {i k : MaxSim.Four.Row A} {j : MaxSim.Four.Col A},\n      MaxSim.Four.strong A X i j → MaxSim.Four.strong A X k j → Eq.{1} (MaxSim.Four.sign A i) (MaxSim.Four.sign A k)",
+  "MaxSim.Four.extension": "@MaxSim.Four.extension : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {X : MaxSim.Four.Col A → MaxSim.Four.Space},\n  (MaxSim.Four.model A w).feasible X →\n    LT.lt.{0}\n        (HSub.hSub.{0, 0, 0} (MaxSim.Four.ideal (MaxSim.Four.param A))\n          (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))))\n        ((MaxSim.Four.model A w).score X) →\n      ∃ b,\n        MaxSim.Four.legal A w b ∧\n          ∀ (i : MaxSim.Four.Row A) (j : MaxSim.Four.Col A),\n            MaxSim.Four.strong A X i j → Eq.{1} (b j) (MaxSim.Four.sign A i)",
+  "MaxSim.Four.unique_strong": "@MaxSim.Four.unique_strong : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {X : MaxSim.Four.Col A → MaxSim.Four.Space},\n  (MaxSim.Four.model A w).feasible X →\n    LT.lt.{0}\n        (HSub.hSub.{0, 0, 0} (MaxSim.Four.ideal (MaxSim.Four.param A))\n          (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))))\n        ((MaxSim.Four.model A w).score X) →\n      ∀ (p : MaxSim.Four.Col A), ∃ i, ∀ (j : MaxSim.Four.Col A), MaxSim.Four.strong A X i j ↔ Eq.{1} j p",
+  "MaxSim.Four.decisive": "@MaxSim.Four.decisive : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {X : MaxSim.Four.Col A → MaxSim.Four.Space},\n  (MaxSim.Four.model A w).feasible X →\n    LE.le.{0}\n        (HSub.hSub.{0, 0, 0} (MaxSim.Four.cutoff A)\n          (HDiv.hDiv.{0, 0, 0} (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))) 4))\n        ((MaxSim.Four.model A w).score X) →\n      ∀ (p : MaxSim.Four.Col A),\n        ∃ i,\n          Eq.{1} ((MaxSim.Four.model A w).row X i) (inner.{0, 0} ℝ (MaxSim.Four.query A i) (X p)) ∧\n            ∀ (j : MaxSim.Four.Col A),\n              Ne.{1} j p →\n                LE.le.{0}\n                  (HAdd.hAdd.{0, 0, 0} (inner.{0, 0} ℝ (MaxSim.Four.query A i) (X j))\n                    (HDiv.hDiv.{0, 0, 0}\n                      (HMul.hMul.{0, 0, 0} 3 (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A)))) 16))\n                  (inner.{0, 0} ℝ (MaxSim.Four.query A i) (X p))",
+  "MaxSim.Four.no_sharp": "@MaxSim.Four.no_sharp : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {X : MaxSim.Four.Col A → MaxSim.Four.Space},\n  (MaxSim.Four.model A w).feasible X →\n    ¬MaxSim.SAT.satisfiable A →\n      LE.le.{0} ((MaxSim.Four.model A w).score X)\n        (HSub.hSub.{0, 0, 0} (MaxSim.Four.ideal (MaxSim.Four.param A))\n          (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))))",
+  "MaxSim.Four.reset_sharp": "@MaxSim.Four.reset_sharp : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (w : MaxSim.Four.Wiring A) [inst : NeZero.{0} m]\n  {X : MaxSim.Four.Col A → MaxSim.Four.Space},\n  (MaxSim.Four.model A w).feasible X →\n    ∀ (p : MaxSim.Four.Col A),\n      Eq.{1} (X p) (MaxSim.Four.center A w p) →\n        LE.le.{0} ((MaxSim.Four.model A w).score X)\n          (HSub.hSub.{0, 0, 0} (MaxSim.Four.ideal (MaxSim.Four.param A))\n            (MaxSim.Four.gap (Fintype.card.{0} (MaxSim.Four.Row A))))",
+  "MaxSim.Four.point_norm": "@MaxSim.Four.point_norm : ∀ {e x y u : ℝ},\n  LT.lt.{0} 0 e ∧ LE.le.{0} e (1 / 100) →\n    MaxSim.Four.unitSeg x →\n      MaxSim.Four.unitSeg y → MaxSim.Four.unitSeg u → LE.le.{0} (norm.{0} (MaxSim.Four.point e x y u)) (1 / 4)",
+  "MaxSim.Four.interpolation": "MaxSim.Four.interpolation : ∀ (e t : ℝ) {a b : ℝ},\n  MaxSim.Four.unitSeg a →\n    MaxSim.Four.unitSeg b →\n      Eq.{1}\n        (HSub.hSub.{0, 0, 0} (MaxSim.Four.curve e t)\n          (HAdd.hAdd.{0, 0, 0}\n            (HAdd.hAdd.{0, 0, 0}\n              (HMul.hMul.{0, 0, 0} (MaxSim.Four.cosine (HMul.hMul.{0, 0, 0} e t)) (MaxSim.Four.offset e a b))\n              (HMul.hMul.{0, 0, 0} (MaxSim.Four.sine (HMul.hMul.{0, 0, 0} e t)) (MaxSim.Four.slope e a b)))\n            (1 / 4)))\n        (MaxSim.Four.delta e t a b)",
+  "MaxSim.Four.deficit": "MaxSim.Four.deficit : ∀ (e t : ℝ) {x y u : ℝ},\n  MaxSim.Four.unitSeg x →\n    MaxSim.Four.unitSeg y →\n      MaxSim.Four.unitSeg u →\n        ∀ (s : Bool),\n          Eq.{1}\n            (HSub.hSub.{0, 0, 0} (MaxSim.Four.curve e t)\n              (HAdd.hAdd.{0, 0, 0}\n                (inner.{0, 0} ℝ (MaxSim.Four.arc s (HMul.hMul.{0, 0, 0} e t)) (MaxSim.Four.point e x y u)) (1 / 4)))\n            (ite.{1} (Eq.{1} s true) (MaxSim.Four.delta e t x y) (MaxSim.Four.delta e t u u))",
+  "MaxSim.Tracks.loc_inj": "@MaxSim.Tracks.loc_inj : ∀ {n m : ℕ} {i k : MaxSim.Cubic.R n m},\n  Eq.{1} (MaxSim.Tracks.lane i) (MaxSim.Tracks.lane k) → Eq.{1} (MaxSim.Tracks.loc i) (MaxSim.Tracks.loc k) → Eq.{1} i k",
+  "MaxSim.Tracks.pair_structure": "@MaxSim.Tracks.pair_structure : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (p : MaxSim.Cubic.C n m),\n  match MaxSim.Tracks.pair A p with\n  | Prod.mk.{0, 0} a (Prod.mk.{0, 0} b c) =>\n    Eq.{1} (MaxSim.Tracks.lane a) (MaxSim.Tracks.lane b) ∧\n      Ne.{1} (MaxSim.Tracks.lane b) (MaxSim.Tracks.lane c) ∧\n        (Eq.{1} (HAdd.hAdd.{0, 0, 0} (MaxSim.Tracks.loc a) 1) (MaxSim.Tracks.loc b) ∨\n          Eq.{1} (HAdd.hAdd.{0, 0, 0} (MaxSim.Tracks.loc b) 1) (MaxSim.Tracks.loc a))",
+  "MaxSim.Tracks.pair_graph": "@MaxSim.Tracks.pair_graph : ∀ {n m : ℕ} (A : MaxSim.SAT.CNF n m) (i : MaxSim.Cubic.R n m) (p : MaxSim.Cubic.C n m),\n  match MaxSim.Tracks.pair A p with\n  | Prod.mk.{0, 0} a (Prod.mk.{0, 0} b c) => MaxSim.Cubic.hit3 A i p ↔ Eq.{1} i a ∨ Eq.{1} i b ∨ Eq.{1} i c",
+  "MaxSim.Tracks.circle_off": "@MaxSim.Tracks.circle_off : ∀ {n m : ℕ} {a b i : MaxSim.Cubic.R n m},\n  MaxSim.Tracks.neighbours a b →\n    Eq.{1} (MaxSim.Tracks.lane i) (MaxSim.Tracks.lane a) →\n      Eq.{1} (MaxSim.Tracks.lane i) (MaxSim.Tracks.lane b) →\n        Ne.{1} i a →\n          Ne.{1} i b →\n            LE.le.{0} (MaxSim.Tracks.product (MaxSim.Tracks.z i) (MaxSim.Tracks.z a) (MaxSim.Tracks.z b))\n              (HSub.hSub.{0, 0, 0} 1 (HDiv.hDiv.{0, 0, 0} (HPow.hPow.{0, 0, 0} (MaxSim.Tracks.delta0 n m) 2) 2))",
+  "MaxSim.Model.two_slots": "@MaxSim.Model.two_slots : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E] [inst_1 : InnerProductSpace.{0, 0} ℝ E]\n  [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} J] [inst_4 : Nonempty.{1} J] (M : MaxSim.Model I J E) {T : ℝ},\n  (∀ (j : J), LE.le.{0} 0 (M.r j)) →\n    M.light T 2 →\n      ∀ (pass : ℝ → Prop),\n        Monotone.{0, 0} pass →\n          (∀ (s : ℝ), pass s → LE.le.{0} T s) →\n            ((∃ X, M.feasible X ∧ pass (M.score X)) ↔\n              ∃ f b, M.routing T f b ∧ pass (HSub.hSub.{0, 0, 0} M.totalHi (M.cost T f b)))",
+  "MaxSim.Model.active_assignment_iff": "@MaxSim.Model.active_assignment_iff : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E]\n  [inst_1 : InnerProductSpace.{0, 0} ℝ E] [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} J] [inst_4 : Nonempty.{1} J]\n  (M : MaxSim.Model I J E) [inst_5 : DecidableEq.{1} J] {T : ℝ} {pass : ℝ → Prop},\n  (∀ (j : J), LE.le.{0} 0 (M.r j)) →\n    Monotone.{0, 0} pass →\n      (∀ (s : ℝ), pass s → LE.le.{0} T s) →\n        ((∃ X, M.feasible X ∧ pass (M.score X)) ↔ ∃ f, (∀ (i : I), M.edge T i (f i)) ∧ pass (M.value f))",
+  "MaxSim.Model.value_decomposition": "@MaxSim.Model.value_decomposition : ∀ {I J E : Type} [inst : NormedAddCommGroup.{0} E]\n  [inst_1 : InnerProductSpace.{0, 0} ℝ E] [inst_2 : Fintype.{0} I] [inst_3 : Fintype.{0} J] [inst_4 : Nonempty.{1} J]\n  (M : MaxSim.Model I J E) [inst_5 : DecidableEq.{1} J] (f : I → J),\n  Eq.{1} (HSub.hSub.{0, 0, 0} M.totalHi (M.value f))\n    (∑ j,\n      HAdd.hAdd.{0, 0, 0} (∑ i ∈ MaxSim.Model.fibre f j, HSub.hSub.{0, 0, 0} (M.rowHi i) (M.upper i j))\n        (M.loss j (MaxSim.Model.fibre f j)))"
+ }
+}

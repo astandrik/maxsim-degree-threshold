@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Cite the paper for the results and this software release for the proofs, code and verification data."
+type: software
+title: "A Degree Threshold for Multi-Vector Search under Uncertainty — Lean proofs, encoders and verification data"
+authors:
+  - family-names: Standrik
+    given-names: Anton
+    orcid: "https://orcid.org/0009-0004-3091-4951"
+date-released: "2026-12-27"
+version: "1.0.0"
+doi: "10.5281/zenodo.25688659"
+repository-code: "https://github.com/astandrik/maxsim-degree-threshold"
+license: MIT
+keywords:
+  - MaxSim
+  - multi-vector retrieval
+  - query complexity
+  - computational complexity
+  - Lean 4
+references:
+  - type: article
+    title: "A Degree Threshold for Multi-Vector Search under Uncertainty"
+    authors:
+      - family-names: Standrik
+        given-names: Anton
+        orcid: "https://orcid.org/0009-0004-3091-4951"
+    year: 2026
+    date-published: "2026-12-27"
+    doi: "10.83249/rx83-yn21"
+    url: "https://www.alphaxiv.org/abs/2612.maxsim-degree-threshold"

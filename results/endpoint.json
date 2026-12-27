@@ -1,0 +1,110 @@
+[
+ {
+  "case": [
+   1,
+   0,
+   2
+  ],
+  "inputs": 1800,
+  "needed": 1177,
+  "ties": 85,
+  "closed_error": 90,
+  "first_wrong_closure": [
+   [
+    -2,
+    -1,
+    -1,
+    0
+   ],
+   "-2",
+   true
+  ]
+ },
+ {
+  "case": [
+   0,
+   2,
+   2
+  ],
+  "inputs": 3400,
+  "needed": 2269,
+  "ties": 85,
+  "closed_error": 170,
+  "first_wrong_closure": [
+   [
+    -1,
+    0,
+    -2,
+    -1
+   ],
+   "-4",
+   true
+  ]
+ },
+ {
+  "case": [
+   1,
+   1,
+   2
+  ],
+  "inputs": 3400,
+  "needed": 2892,
+  "ties": 100,
+  "first_wrong_closure": null
+ },
+ {
+  "case": [
+   1,
+   2,
+   2
+  ],
+  "inputs": 5000,
+  "needed": 4300,
+  "ties": 100,
+  "first_wrong_closure": null
+ },
+ {
+  "case": [
+   3,
+   2,
+   2
+  ],
+  "inputs": 8200,
+  "needed": 7092,
+  "ties": 100,
+  "first_wrong_closure": null
+ },
+ {
+  "case": [
+   2,
+   3,
+   2
+  ],
+  "inputs": 8200,
+  "needed": 7092,
+  "ties": 100,
+  "first_wrong_closure": null
+ },
+ {
+  "case": [
+   2,
+   1,
+   2
+  ],
+  "inputs": 5000,
+  "needed": 4300,
+  "ties": 100,
+  "first_wrong_closure": null
+ },
+ {
+  "case": [
+   2,
+   2,
+   2
+  ],
+  "inputs": 6600,
+  "needed": 5684,
+  "ties": 100,
+  "first_wrong_closure": null
+ }
+]
